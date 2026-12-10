@@ -201,23 +201,43 @@
     document.getElementById('ad-excerpt').textContent = a.excerpt;
     document.getElementById('ad-author').textContent = `${a.author} — ${data.firm.name}`;
     const bodyEl = document.getElementById('ad-body');
-    if (Array.isArray(a.sections) && a.sections.length) {
-      bodyEl.innerHTML = a.sections.map(sec => {
-        let html = '';
-        if (sec.heading) html += `<h2>${sec.heading}</h2>`;
-        if (Array.isArray(sec.paragraphs)) {
-          html += sec.paragraphs.map(p => `<p>${p}</p>`).join('');
-        }
-        if (Array.isArray(sec.list) && sec.list.length) {
-          html += `<ul>${sec.list.map(li => `<li><span>${li}</span></li>`).join('')}</ul>`;
-        }
-        if (sec.callout) {
-          html += `<div class="key-box"><strong>${sec.callout.title || 'Uygulamada Önemli Nokta'}</strong><p>${sec.callout.text}</p></div>`;
-        }
-        return html;
-      }).join('');
+
+    function renderFallback() {
+      if (Array.isArray(a.sections) && a.sections.length) {
+        bodyEl.innerHTML = a.sections.map(sec => {
+          let html = '';
+          if (sec.heading) html += `<h2>${sec.heading}</h2>`;
+          if (Array.isArray(sec.paragraphs)) html += sec.paragraphs.map(p => `<p>${p}</p>`).join('');
+          if (Array.isArray(sec.list) && sec.list.length) html += `<ul>${sec.list.map(li => `<li><span>${li}</span></li>`).join('')}</ul>`;
+          if (sec.callout) html += `<div class="key-box"><strong>${sec.callout.title || 'Uygulamada Önemli Nokta'}</strong><p>${sec.callout.text}</p></div>`;
+          return html;
+        }).join('');
+      } else if (Array.isArray(a.body)) {
+        bodyEl.innerHTML = a.body.map(p => `<p>${p}</p>`).join('');
+      }
+    }
+
+    if (a.externalFile) {
+      bodyEl.innerHTML = '<p>Makale yükleniyor...</p>';
+      fetch(`articles/${a.slug}.json?v=4`)
+        .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(full => {
+          let out = full.html || '';
+          if (Array.isArray(full.footnotes) && full.footnotes.length) {
+            out += `<section class="article-footnotes"><h2>Dipnotlar ve Atıflar (${full.footnotes.length})</h2><ol class="fn-list">` +
+              full.footnotes.map(fn => `<li id="fn-${fn.num}">${fn.text} <a class="fn-back" href="#fnref-${fn.num}" aria-label="Metne dön">↩</a></li>`).join('') +
+              `</ol></section>`;
+          }
+          if (Array.isArray(full.bibliography) && full.bibliography.length) {
+            out += `<section class="article-bibliography"><h2>Kaynakça</h2><ul class="bib-list">` +
+              full.bibliography.map(b => `<li>${b}</li>`).join('') +
+              `</ul></section>`;
+          }
+          bodyEl.innerHTML = out;
+        })
+        .catch(() => renderFallback());
     } else {
-      bodyEl.innerHTML = a.body.map(p => `<p>${p}</p>`).join('');
+      renderFallback();
     }
     const others = data.articles.filter(x => x.slug !== a.slug).slice(0, 3);
     document.getElementById('ad-more').innerHTML = others.map(o => `
