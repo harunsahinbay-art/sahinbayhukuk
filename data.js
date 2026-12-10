@@ -210,6 +210,42 @@ window.SITE_DATA = {
       ]
     },
     {
+      slug: "ihtiyati-tedbir-gecici-hukuki-koruma",
+      title: "Medeni Usul Hukukunda İhtiyati Tedbir: Geçici Hukuki Koruma ve Türleri",
+      category: "Yargılama",
+      date: "Makale Özeti · LL.M.",
+      readTime: "5 dk okuma",
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "HMK m. 389–391 kapsamında ihtiyati tedbirin amacı, geçicilik niteliği ve teminat, düzenleme ile eda amaçlı ihtiyati tedbir türleri.",
+      body: [
+        "Yargılama süreci tamamlanıncaya kadar geçen zaman, hak sahibinin dava sonunda elde edeceği hükmü işlevsiz bırakacak telafisi güç zararlara yol açabilir. İhtiyati tedbir, dava sonuçlanmadan önce menfaatleri tehlike altında bulunan tarafa geçici ve önleyici hukuki koruma sağlayan temel usul kurumudur.",
+        "İhtiyati tedbirin en belirgin özelliği geçiciliğidir; uyuşmazlığın esasını kesin biçimde çözmez ve bu yargılamada verilen kararlar maddi anlamda kesin hüküm oluşturmaz. Asıl amaç, kesin hukuki korumanın etkinliğini güvence altına almaktır.",
+        "Amaçlarına göre ihtiyati tedbirler üç ana grupta incelenir: (1) Teminat amaçlı ihtiyati tedbirler, para alacakları dışındaki hak ve talepleri dava sonuna kadar güvence altına alır. HMK m. 391 uyarınca mahkeme, tedbire konu mal veya hakkın muhafaza altına alınması, yediemine tevdii ya da bir şeyin yapılması veya yapılmaması gibi zararı engelleyecek her türlü tedbire karar verebilir.",
+        "(2) Düzenleme amaçlı ihtiyati tedbirler, çekişmeli hukuki ilişkinin yargılama süresince geçici olarak düzenlenmesini hedefler; örneğin ortaklıklarda haklı sebebin varlığı hâlinde yönetici ortağın yönetim ve temsil yetkisinin sınırlandırılması bu kapsamdadır. (3) Eda amaçlı ihtiyati tedbirler ise dava sırasında tedbir nafakasına hükmedilmesi örneğinde olduğu gibi, zorunlu hâllerde bir hakkın geçici olarak yerine getirilmesini sağlar ve cebri icraya elverişli nitelik taşır.",
+        "Uygulamada ihtiyati tedbir taleplerinde yaklaşık ispat koşulunun somut belgelerle desteklenmesi, talep edilen tedbirin ölçülü olması ve asıl davanın yerine geçmeyecek biçimde kurulması kararın kabulü açısından belirleyicidir.",
+        "Not: Bu metin, Av. Harun Şahinbay'ın Bahçeşehir Üniversitesi Özel Hukuk Yüksek Lisans Programı kapsamında hazırladığı çalışmanın özetidir."
+      ]
+    },
+    {
+      slug: "teslime-bagli-tasinir-rehni",
+      title: "Teslime Bağlı Taşınır Rehni: Kuruluşu, Kapsamı ve Alacaklının Hakları",
+      category: "Gayrimenkul ve Eşya",
+      date: "Makale Özeti · LL.M.",
+      readTime: "5 dk okuma",
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Taşınır rehninde sıkı teslim ve kamuya açıklık ilkesi, borçlandırıcı ve tasarruf işlemi ayrımı, eklenti ve bütünleyici parçaların kapsamı ile paraya çevirme hakkı.",
+      body: [
+        "Taşınır rehni, mevcut bir alacağı teminat altına almak amacıyla taşınır bir eşya üzerinde kurulan ve borç muaccel olduğu hâlde ödenmediğinde rehinli alacaklıya eşyayı paraya çevirerek alacağını tahsil etme yetkisi veren sınırlı bir aynî haktır.",
+        "Türk Medeni Kanunu, taşınır rehninin kuruluşunu sıkı bir teslim şartına bağlamıştır: rehin konusu taşınırın zilyetliğinin rehinli alacaklıya (veya kararlaştırılan üçüncü kişiye) devredilmesi zorunludur. Eşya fiilen yalnızca rehneden malikin hâkimiyetinde kaldığı sürece geçerli bir rehin hakkı doğmaz. Bu kuralın temel gerekçesi, üçüncü kişileri korumaya yönelik kamuya açıklık ilkesidir.",
+        "Yapısal olarak teslime bağlı taşınır rehni iki hukuki işlemden oluşur: ilki maliki zilyetliği devir borcu altına sokan borçlandırıcı işlem (çoğunlukla rehin sözleşmesi veya ölüme bağlı tasarruf), ikincisi ise tarafların rehin kurma iradesiyle eşyanın zilyetliğini malikin tek başına tasarruf alanından çıkaran tasarruf işlemidir.",
+        "Rehin hakkı, taraflar aksini kararlaştırmadıkça taşınır eşyanın bütünleyici parçalarını ve eklentilerini de kapsar. Güvence altına alınan alacak kapsamına ise asıl alacağın yanı sıra sözleşme faizleri ve takip masrafları da dâhildir.",
+        "Borç vadesinde ödenmezse rehinli alacaklı, rehin konusu taşınırın paraya çevrilmesini talep edebilir. Zilyetlik sözleşmeye rağmen devredilmemişse alacaklı, rehin sözleşmesine dayanarak zilyetliğin devrini talep etme hakkına sahiptir.",
+        "Not: Bu metin, Av. Harun Şahinbay'ın Bahçeşehir Üniversitesi Özel Hukuk Yüksek Lisans Programı kapsamında hazırladığı çalışmanın özetidir."
+      ]
+    },
+    {
       slug: "istifa-dilekcesi-yasal-haklarimi-alarak",
       title: "İstifa Dilekçesinde \"Yasal Haklarımı Alarak\" İfadesi ve Kıdem Tazminatı",
       category: "İş Hukuku",
