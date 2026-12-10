@@ -32,7 +32,7 @@
           <ul>${s.items.map(it => `<li>${it}</li>`).join('')}</ul>
         </div>
         <div>
-          <a class="btn btn-primary" href="calisma-alani.html?slug=${s.slug}">Alanı İncele →</a>
+          <a class="btn btn-primary" href="calisma-alani/${s.slug}">Alanı İncele →</a>
         </div>
       `;
     }
@@ -76,12 +76,12 @@
           <p>${lead.excerpt}</p>
         </div>
         <div style="margin-top:28px;">
-          <a class="btn btn-light" href="makale.html?slug=${lead.slug}">Yazıyı Oku →</a>
+          <a class="btn btn-light" href="makale/${lead.slug}">Yazıyı Oku →</a>
         </div>
       </article>
       <div class="mag-list">
         ${rest.map(a => `
-          <a class="mag-item" href="makale.html?slug=${a.slug}">
+          <a class="mag-item" href="makale/${a.slug}">
             <div class="article-meta">
               <span class="article-cat">${a.category}</span>
               <span>· ${a.date}</span>
@@ -120,7 +120,7 @@
         <ul style="margin:0 0 12px; padding-left:18px; color:var(--ink); font-size:0.94rem;">
           ${s.items.map(it => `<li style="margin-bottom:6px;">${it}</li>`).join('')}
         </ul>
-        <a class="card-link" href="calisma-alani.html?slug=${s.slug}">Sayfaya Git</a>
+        <a class="card-link" href="calisma-alani/${s.slug}">Sayfaya Git</a>
       </article>
     `).join('');
   }
@@ -137,7 +137,7 @@
         <h2>${feat.title}</h2>
         <p>${feat.excerpt}</p>
         <div class="btn-group">
-          <a class="btn btn-light" href="makale.html?slug=${feat.slug}">Yazıyı Oku →</a>
+          <a class="btn btn-light" href="makale/${feat.slug}">Yazıyı Oku →</a>
         </div>
       </div>
     `;
@@ -156,7 +156,7 @@
           </div>
           <h4>${a.title}</h4>
           <p>${a.excerpt}</p>
-          <a class="card-link" href="makale.html?slug=${a.slug}">Yazıyı Oku</a>
+          <a class="card-link" href="makale/${a.slug}">Yazıyı Oku</a>
         </article>
       `).join('');
     }
@@ -245,7 +245,7 @@
         <div class="article-meta"><span class="article-cat">${o.category}</span><span>· ${o.readTime}</span></div>
         <h4>${o.title}</h4>
         <p>${o.excerpt}</p>
-        <a class="card-link" href="makale.html?slug=${o.slug}">Yazıyı Oku</a>
+        <a class="card-link" href="makale/${o.slug}">Yazıyı Oku</a>
       </article>
     `).join('');
   }

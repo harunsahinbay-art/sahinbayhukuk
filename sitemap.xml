@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sahinbayhukuk.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://sahinbayhukuk.com/calisma-alanlari.html</loc><priority>0.9</priority></url>
-  <url><loc>https://sahinbayhukuk.com/hakkimizda.html</loc><priority>0.8</priority></url>
-  <url><loc>https://sahinbayhukuk.com/makaleler.html</loc><priority>0.9</priority></url>
-  <url><loc>https://sahinbayhukuk.com/iletisim.html</loc><priority>0.8</priority></url>
-  <url><loc>https://sahinbayhukuk.com/randevu.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sahinbayhukuk.com/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
+  <url><loc>https://sahinbayhukuk.com/calisma-alanlari.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://sahinbayhukuk.com/hakkimizda.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makaleler.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://sahinbayhukuk.com/iletisim.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sahinbayhukuk.com/randevu.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/sosyal-medyada-kisisel-verilerin-korunmasi-ve-riza.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/insaat-sozlesmesinde-temerrut-ve-muspet-zarar.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/insaat-sozlesmesinden-donme-ucuncu-kisiler.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/birden-cok-tasinmazin-rehni-toplu-rehin.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/haksiz-fiillerde-teselsul-tbk-61-62.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/ihtiyati-tedbir-gecici-hukuki-koruma.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/teslime-bagli-tasinir-rehni.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/saglik-hukukunda-sterilizasyon-ve-kastrasyon.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/istifa-dilekcesi-yasal-haklarimi-alarak.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/tacirlerde-cezai-sartin-indirilmesi.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/gizli-sorusturmaciya-kayit-izni-cmk-139.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/makale/bozma-sonrasi-direnme-karari-hmk-297.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/calisma-alani/is-hukuku.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/calisma-alani/ceza-hukuku.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/calisma-alani/icra-iflas-hukuku.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/calisma-alani/kat-mulkiyeti-gayrimenkul.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/calisma-alani/medya-telif-produksiyon.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
+  <url><loc>https://sahinbayhukuk.com/calisma-alani/tuketici-sozlesmeler.html</loc><lastmod>2026-12-10</lastmod><priority>0.85</priority></url>
 </urlset>
