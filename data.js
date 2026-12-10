@@ -122,13 +122,101 @@ window.SITE_DATA = {
   ],
   articles: [
     {
+      slug: "sosyal-medyada-kisisel-verilerin-korunmasi-ve-riza",
+      title: "Kişilik Hakkı Kapsamında Sosyal Medyada Kişisel Verilerin Korunması ve Veri Sahibinin Rızası",
+      category: "Medya ve KVKK",
+      date: "Makale Özeti · LL.M.",
+      readTime: "5 dk okuma",
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: true,
+      excerpt: "Sosyal medya platformlarında fotoğraf, ses ve kişisel bilgi paylaşımlarının kişilik hakkı boyutu; Anayasa m. 20/3, 6698 sayılı KVKK ve AB GDPR düzenlemeleri ışığında açık rıza ölçütü.",
+      body: [
+        "Sosyal medya mecralarında kişilerin kendi fotoğraf, ses, görüş ve günlük bilgilerini paylaşması ya da başkaları tarafından etiketlenmesi, bu verilerin üçüncü kişilerce izinsiz işlenmesi ve kişilik hakkı ihlalleri doğması riskini belirgin biçimde artırmıştır.",
+        "Türk hukukunda kişisel verilerin korunması, Anayasa m. 20/3 ile anayasal güvence altına alınmıştır. Herkes kendisiyle ilgili kişisel verilerin korunmasını isteme hakkına sahiptir. 2016 yılında yürürlüğe giren 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ile bu anayasal koruma kapsamlı bir yasal çerçeveye kavuşmuş, Türk Medeni Kanunu'nun kişilik hakkını koruyan hükümleriyle birlikte bütüncül bir koruma alanı oluşmuştur.",
+        "Avrupa Birliği hukukunda 95/46/EC ve 2002/58/EC sayılı direktiflerle başlayan süreç, Genel Veri Koruma Tüzüğü (GDPR) ile en geniş koruma düzeyine ulaşmıştır. Çevrimiçi sosyal ağlara ilişkin tavsiye raporları da veri sorumlularının ve platformların yükümlülüklerini ayrıntılandırmaktadır.",
+        "Sosyal medya ortamında veri işleme hukuka uygunluğunun merkezinde ilgili kişinin rızası yer alır. 6698 sayılı KVKK m. 5/1 uyarınca kişisel verilerin işlenmesi ve m. 8/1 uyarınca aktarılması, kural olarak veri sahibinin belirli bir konuya ilişkin, bilgilendirmeye dayanan ve özgür iradeyle açıklanan açık rızasına bağlıdır.",
+        "Uygulamada sosyal medya kullanıcılarının platforma üye olurken veya içerik paylaşırken örtülü rıza verdikleri varsayılmakta; ancak rızanın kapsamı dışına çıkan ticari kullanım, profil çıkarma ve izinsiz aktarımlar hukuka aykırılık doğurmaktadır. Bununla birlikte hem KVKK hem de GDPR kapsamında, temel hak ve özgürlüklere zarar vermemek kaydıyla veri sorumlusunun meşru menfaati gibi kanunda sınırlı sayılan istisna hâllerinde açık rıza aranmaksızın veri işlenebilmesi mümkündür.",
+        "Not: Bu metin, Av. Harun Şahinbay'ın Bahçeşehir Üniversitesi Özel Hukuk Yüksek Lisans Programı kapsamında hazırladığı çalışmanın özetidir."
+      ]
+    },
+    {
+      slug: "insaat-sozlesmesinde-temerrut-ve-muspet-zarar",
+      title: "Arsa Payı Karşılığı İnşaat Sözleşmelerinde Yüklenicinin Teslim Borcunda Temerrüdü ve Müspet Zararın Tazmini",
+      category: "İnşaat ve Gayrimenkul",
+      date: "Makale Özeti · LL.M.",
+      readTime: "5 dk okuma",
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "TBK m. 470 vd. ve borçlu temerrüdü hükümleri çerçevesinde yüklenicinin eseri süresinde teslim etmemesi hâlinde arsa sahibinin seçimlik hakları ile fark ve mübadele teorilerine göre müspet zararın hesabı.",
+      body: [
+        "Arsa payı karşılığı inşaat sözleşmeleri Türk Borçlar Kanunu'nda özel olarak düzenlenmemiş karma nitelikli sözleşmelerdir. Yüklenicinin üstlendiği bağımsız bölümleri kararlaştırılan sürede — süre kararlaştırılmamışsa işin niteliğine göre uygun zamanda — tamamlayıp teslim etmemesi hâlinde, TBK m. 470 vd. eser sözleşmesi hükümleri ile genel temerrüt kuralları uygulanır.",
+        "Yüklenicinin teslim borcunda temerrüde düşmesi için; teslim borcunun muaccel olması, gecikmeye rağmen ifanın hâlen mümkün bulunması, inşaatın henüz teslim edilmemiş olması ve kesin vade öngörülmemişse arsa sahibinin yükleniciye ihtarda bulunması gerekir.",
+        "Temerrüt gerçekleştiğinde arsa sahibi, karşılıklı borç yükleyen sözleşmelerde alacaklıya tanınan seçimlik hakları kullanabilir: aynen ifa ile birlikte gecikme tazminatı isteyebilir; aynen ifadan vazgeçerek müspet zararın tazminini talep edebilir ya da sözleşmeden dönerek menfi zararını isteyebilir.",
+        "Arsa sahibinin aynen ifadan vazgeçip müspet zararın tazminini seçmesi hâlinde zararın hesabında öğretide ve uygulamada iki yöntem öne çıkar: fark teorisi ve mübadele teorisi. Fark teorisinde alacaklı kendi karşı edimini (arsa payı devrini) ifa etmekten kurtulur ve iki edim arasındaki değer farkı ile gecikme zararını talep eder. Mübadele teorisinde ise alacaklı kendi edim yükümünü aynen yerine getirir ve yüklenicinin ifa etmediği edimin tam değeri ile gecikme zararının tazminini ister.",
+        "Hangi hesaplama yöntemi uygulanırsa uygulansın, yüklenicinin tazmin etmekle yükümlü olduğu toplam zarar kapsamı değişmez; müspet zarar her iki yöntemde de ifa edilmeyen edimin değeri ile gecikme zararlarının toplamından oluşur.",
+        "Not: Bu metin, Av. Harun Şahinbay'ın Bahçeşehir Üniversitesi Özel Hukuk Yüksek Lisans Programı kapsamında hazırladığı çalışmanın özetidir."
+      ]
+    },
+    {
+      slug: "insaat-sozlesmesinden-donme-ucuncu-kisiler",
+      title: "Arsa Payı Karşılığı İnşaat Sözleşmesinden Dönmenin Üçüncü Kişilerin Kazanımlarına Etkisi",
+      category: "İnşaat ve Gayrimenkul",
+      date: "Makale Özeti · LL.M.",
+      readTime: "4 dk okuma",
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "İnşaat başlamadan yükleniciye yapılan arsa payı devirlerinin \"avans\" niteliği, sözleşmeden dönmeye ilişkin öğreti görüşleri ve TMK m. 1023–1025 karşısında üçüncü kişilerin durumu.",
+      body: [
+        "Uygulamada arsa payı karşılığı inşaat sözleşmelerinde arsa sahipleri, finansman kolaylığı sağlamak amacıyla inşaat tamamlanmadan belirli arsa paylarını yükleniciye tapuda devredebilmekte; yükleniciler de bu payları üçüncü kişilere satabilmektedir.",
+        "Yargıtay'ın yerleşik içtihatlarında, inşaat tamamlanmadan yükleniciye yapılan bu devirler \"avans\" niteliğinde kabul edilmekte ve yüklenicinin inşaatı sözleşmeye uygun biçimde tamamlamadıkça bu payların kesin mülkiyetini kazanamayacağı vurgulanmaktadır. Bu yaklaşım uyarınca, yükleniciden arsa payı devralan üçüncü kişilerin ve onlardan pay devralan sonraki alıcıların kazanımlarının TMK m. 1023 kapsamında iyiniyetle korunması kural olarak kabul edilmemektedir.",
+        "Öğretide sözleşmeden dönmenin hukuki niteliğine ilişkin dört temel görüş bulunmaktadır: (1) Sebepsiz zenginleşme görüşü, sözleşmenin geçmişe etkili olarak ortadan kalktığını ve ifa edilmiş edimlerin sebepsiz zenginleşme hükümlerince iadesini savunur. (2) Kanuni borç ilişkisi görüşü, borçlandırıcı işlemin kalktığını ancak tasarruf işlemlerinin doğrudan etkilenmediğini ileri sürer. (3) Aynî etkili dönme (istihkak) görüşüne göre dönme ile hem borçlandırıcı işlem hem tasarruf işlemi geçmişe etkili biçimde ortadan kalkar; taşınmaz tescili TMK m. 1024 gereği yolsuz hâle gelir ve TMK m. 1025 uyarınca tapu sicilinin düzeltilmesi talep edilebilir. (4) Yeni dönme (dönüşüm) görüşü ise sözleşmenin sona ermeyip bir tasfiye ilişkisine dönüştüğünü kabul eder.",
+        "Yargıtay uygulamasının sonuçları itibarıyla aynî etkili dönme görüşüne yaklaştığı görülmektedir. Dolayısıyla arsa payı karşılığı inşaat projelerinden tapu devri veya satış vaadiyle bağımsız bölüm edinecek üçüncü kişilerin, arsa sahibi ile yüklenici arasındaki sözleşme şartlarını ve inşaatın fiilî seviyesini önceden hukuki incelemeye tabi tutması büyük önem taşır.",
+        "Not: Bu metin, Av. Harun Şahinbay'ın Bahçeşehir Üniversitesi Özel Hukuk Yüksek Lisans Programı kapsamında hazırladığı karar incelemesinin özetidir."
+      ]
+    },
+    {
+      slug: "birden-cok-tasinmazin-rehni-toplu-rehin",
+      title: "Aynı Alacak İçin Birden Çok Taşınmazın Rehni: Teminatın Bölünmesi ve Toplu Rehin",
+      category: "Gayrimenkul ve Eşya",
+      date: "Makale Özeti · LL.M.",
+      readTime: "5 dk okuma",
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Türk Medeni Kanunu m. 855, 873/3 ve 889 çerçevesinde birden çok taşınmaz üzerinde rehin kurulması, toplu rehin şartları ve paraya çevirme aşamasında ortaya çıkan hukuki sonuçlar.",
+      body: [
+        "Türk Medeni Kanunu, aynı alacağın bölünmeden tek bütün olarak birden fazla taşınmazla teminat altına alınmasına imkân tanımaktadır. Bu düzenlemede \"alacağın bütünlüğü\" korunurken, genel kural olarak \"teminatın bölünmesi\" esası benimsenmiş; her bir taşınmazın alacağın belirli bir bölümünü güvence altına alması öngörülmüştür.",
+        "Ancak TMK m. 855 iki istisna hâlinde teminatın bölünmesine gerek kalmaksızın \"toplu rehin\" kurulmasına izin verir: rehin konusu taşınmazların aynı malike ait olması veya farklı maliklere ait olmakla birlikte bu maliklerin borçtan müştereken ve müteselsilen sorumlu bulunmaları. Alman ve Fransız hukuklarında taraflara serbest seçim hakkı tanınırken, İsviçre-Türk hukuk sisteminde toplu rehin ancak bu kanuni şartların varlığı hâlinde kurulabilir.",
+        "Toplu rehinde birden fazla taşınmaz üzerinde tek bir rehin hakkı doğar. Alacaklı alacağının tamamını elde edinceye kadar tüm taşınmazlara başvurabilir; taşınmazlardan birinin değer kaybetmesi hâlinde diğer taşınmazlar teminat işlevini sürdürür. Buna karşılık alacaklı, tek olan rehin hakkını taşınmazlara bölerek farklı kişilere ayrı ayrı devredemez; tek bir taşınmazın satışıyla alacak tamamen karşılandığında diğer taşınmazlar üzerindeki rehin de sona erer.",
+        "Rehinli taşınmazın sonradan parsellenmesi veya aynı malike ait rehinli taşınmazlardan birinin üçüncü kişiye devredilmesi hâlinde TMK m. 889 devreye girer ve taraflar aksini kararlaştırmadıkça rehin yükü taşınmazların değerleri oranında dağıtılır.",
+        "Toplu rehnin paraya çevrilmesi aşamasında ise (TMK m. 873/3) taşınmazların aynı malike mi yoksa farklı maliklere mi ait olduğu belirleyicidir. Özellikle kredi ve faktoring uygulamalarında müşterek borçlu ve müteselsil kefil sıfatıyla birden fazla taşınmazın ipotek verildiği dosyalarda, toplu rehin şartlarının ve satış sırasının doğru denetlenmesi icra takibinin hukuka uygunluğu bakımından kritik rol oynar.",
+        "Not: Bu metin, Av. Harun Şahinbay'ın Bahçeşehir Üniversitesi Özel Hukuk Yüksek Lisans Programı kapsamında hazırladığı çalışmanın özetidir."
+      ]
+    },
+    {
+      slug: "haksiz-fiillerde-teselsul-tbk-61-62",
+      title: "Haksız Fiillerde Teselsül: 6098 Sayılı Türk Borçlar Kanunu Çerçevesinde İç ve Dış İlişki",
+      category: "Borçlar Hukuku",
+      date: "Makale Özeti · LL.M.",
+      readTime: "5 dk okuma",
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "TBK m. 49, 61 ve 62 kapsamında birden fazla kişinin aynı zarardan müteselsil sorumluluğu, 818 sayılı eski Kanun'daki tam-eksik teselsül ayrımının kaldırılması ve rücu esasları.",
+      body: [
+        "6098 sayılı Türk Borçlar Kanunu m. 49 kusurlu ve hukuka aykırı bir fiille başkasına zarar verenin tazminat yükümlülüğünü düzenlerken, m. 61 ve 62 aynı zarardan birden fazla kişinin sorumlu olması hâlindeki teselsül esaslarını belirlemektedir.",
+        "Haksız fiilde müteselsil sorumluluk iki düzlemde incelenir: dış ilişki ve iç ilişki. Dış ilişkide zarar gören, tazminatın tamamını müteselsil sorumluların herhangi birinden veya hepsinden talep edebilir. İç ilişkide ise kendi payına düşenden fazlasını ödeyen borçlu, diğer sorumlulara rücu hakkına sahiptir.",
+        "818 sayılı mülga Borçlar Kanunu'nun 50. ve 51. maddeleri, ortak kusurla zarar verenler için \"tam teselsül\", farklı hukuki sebeplerle aynı zarardan sorumlu olanlar için \"eksik teselsül\" ayrımı yapmaktaydı. Bu ayrım uygulamada, kusuru hafif olan ya da yalnızca yardım eden kişilerin eşit paylaştırma baskısı altında kalması ve rücu davalarında adaletsiz sonuçlar doğması yönünden eleştiriliyordu.",
+        "6098 sayılı TBK m. 61 ve 62 bu ikili ayrımı kaldırarak, birden fazla kişinin birlikte veya çeşitli sebeplerle aynı zarardan sorumlu olmasını tek çatı altında müteselsil sorumluluk olarak düzenlemiştir. Yeni sistemde tazminatın iç ilişkide paylaştırılmasında her bir sorumlunun kusur ağırlığı ve yarattığı tehlike durumu gözetilir; böylece rücu aşamasında hakkaniyete uygun bir dağılım hedeflenir.",
+        "Not: Bu metin, Av. Harun Şahinbay'ın Bahçeşehir Üniversitesi Özel Hukuk Yüksek Lisans Programı kapsamında hazırladığı çalışmanın özetidir."
+      ]
+    },
+    {
       slug: "istifa-dilekcesi-yasal-haklarimi-alarak",
       title: "İstifa Dilekçesinde \"Yasal Haklarımı Alarak\" İfadesi ve Kıdem Tazminatı",
       category: "İş Hukuku",
       date: "8 Aralık 2026",
       readTime: "3 dk okuma",
       author: "Av. Harun Şahinbay, LL.M.",
-      featured: true,
+      featured: false,
       excerpt: "Yargıtay 9. HD'nin 2025/6890 E., 2026/406 K. sayılı kararında, savunma sonrası verilen el yazılı istifa dilekçesindeki \"yasal haklarımı alarak\" ibaresinin tek başına ikale icabı sayılmadığı vurgulandı.",
       body: [
         "İstifa dilekçesine \"yasal haklarımı alarak\" yazılması, kıdem ve ihbar tazminatını kendiliğinden doğurmamaktadır.",
