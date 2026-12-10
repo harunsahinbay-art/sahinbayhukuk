@@ -200,7 +200,25 @@
     document.getElementById('ad-title').textContent = a.title;
     document.getElementById('ad-excerpt').textContent = a.excerpt;
     document.getElementById('ad-author').textContent = `${a.author} — ${data.firm.name}`;
-    document.getElementById('ad-body').innerHTML = a.body.map(p => `<p>${p}</p>`).join('');
+    const bodyEl = document.getElementById('ad-body');
+    if (Array.isArray(a.sections) && a.sections.length) {
+      bodyEl.innerHTML = a.sections.map(sec => {
+        let html = '';
+        if (sec.heading) html += `<h2>${sec.heading}</h2>`;
+        if (Array.isArray(sec.paragraphs)) {
+          html += sec.paragraphs.map(p => `<p>${p}</p>`).join('');
+        }
+        if (Array.isArray(sec.list) && sec.list.length) {
+          html += `<ul>${sec.list.map(li => `<li><span>${li}</span></li>`).join('')}</ul>`;
+        }
+        if (sec.callout) {
+          html += `<div class="key-box"><strong>${sec.callout.title || 'Uygulamada Önemli Nokta'}</strong><p>${sec.callout.text}</p></div>`;
+        }
+        return html;
+      }).join('');
+    } else {
+      bodyEl.innerHTML = a.body.map(p => `<p>${p}</p>`).join('');
+    }
     const others = data.articles.filter(x => x.slug !== a.slug).slice(0, 3);
     document.getElementById('ad-more').innerHTML = others.map(o => `
       <article class="card">
