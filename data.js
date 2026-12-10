@@ -517,6 +517,18 @@ window.SITE_DATA = {
       ]
     },
     {
+      slug: "saglik-hukukunda-sterilizasyon-ve-kastrasyon",
+      title: "Sağlık Hukukunda Sterilizasyon ve Kastrasyon",
+      category: "Sağlık Hukuku",
+      date: "Makale",
+      readTime: "7 dk okuma",
+      externalFile: true,
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "2827 sayılı Nüfus Planlaması Hakkında Kanun m. 2/4 ve m. 4, TCK m. 101 ile m. 87/2-c çerçevesinde sterilizasyon, cerrahi ve kimyasal kastrasyon, rıza şartı ve AİHM yaklaşımı.",
+      body: []
+    },
+    {
       slug: "istifa-dilekcesi-yasal-haklarimi-alarak",
       title: "İstifa Dilekçesinde \"Yasal Haklarımı Alarak\" İfadesi ve Kıdem Tazminatı",
       category: "İş Hukuku",
