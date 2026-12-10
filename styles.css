@@ -420,17 +420,21 @@ p { margin: 0; color: var(--muted); }
 .mag-item:hover h4 { color: var(--navy); }
 
 /* Founder Editorial Spread */
-.founder-spread {
+.founder-spread,
+.founder-card {
   display: grid;
-  grid-template-columns: 320px 1fr;
-  gap: 56px;
-  align-items: center;
+  grid-template-columns: 230px 1fr;
+  gap: 44px;
+  align-items: start;
 }
 .founder-photo {
-  width: 100%;
-  aspect-ratio: 1 / 1;
+  width: 230px;
+  height: 230px;
+  max-width: 100%;
   object-fit: cover;
+  object-position: center top;
   border: 1px solid var(--rule);
+  image-rendering: -webkit-optimize-contrast;
 }
 .founder-role {
   font-size: 0.9rem;
