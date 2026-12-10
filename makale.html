@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makale | Şahinbay Hukuk ve Danışmanlık</title>
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-logo" href="index.html"><img src="assets/yatay-lacivert.png" alt="Şahinbay Hukuk ve Danışmanlık" /></a>
+      <nav><ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="calisma-alanlari.html">Çalışma Alanları</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a class="active" href="makaleler.html">Makaleler</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul></nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary" href="randevu.html">Randevu Talebi</a>
+        <button class="menu-toggle" type="button">Menü</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="article-detail-page">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <a href="makaleler.html" style="display:inline-block; font-size:0.9rem; font-weight:600; color:var(--primary); margin-bottom:18px;">← Tüm Makaleler</a>
+        <div class="eyebrow" id="ad-meta" style="display:flex;"></div>
+        <h1 id="ad-title" style="font-size:clamp(2rem, 3.8vw, 3.1rem);"></h1>
+        <p class="lead" id="ad-excerpt"></p>
+        <p id="ad-author" style="margin-top:16px; font-weight:600; color:var(--primary);"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="prose" id="ad-body"></div>
+        <div class="disclaimer-box prose">
+          <strong>Bilgilendirme:</strong> Bu yazı yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımaz. Mevzuat ve içtihatlar zaman içinde değişebilir; her somut olay kendi koşulları içinde değerlendirilmelidir.
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Diğer Yazılar</span>
+            <h2>Okumaya devam edin.</h2>
+          </div>
+          <a class="btn btn-outline" href="makaleler.html">Tüm Makaleler</a>
+        </div>
+        <div class="grid-3" id="ad-more"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 Şahinbay Hukuk ve Danışmanlık. Tüm hakları saklıdır.</span>
+        <span><a href="iletisim.html">İletişim</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

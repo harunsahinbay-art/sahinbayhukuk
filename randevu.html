@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Randevu Talebi | Şahinbay Hukuk ve Danışmanlık</title>
+  <meta name="description" content="Şahinbay Hukuk ve Danışmanlık ön görüşme ve randevu talebi." />
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-logo" href="index.html"><img src="assets/yatay-lacivert.png" alt="Şahinbay Hukuk ve Danışmanlık" /></a>
+      <nav><ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="calisma-alanlari.html">Çalışma Alanları</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="makaleler.html">Makaleler</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul></nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary" href="randevu.html">Randevu Talebi</a>
+        <button class="menu-toggle" type="button">Menü</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <span class="eyebrow">Randevu Talebi</span>
+        <h1>Ön görüşme için tarih talep edin.</h1>
+        <p class="lead">Bilgilerinizi ve kısa konu özetini paylaşın; uygun gün ve saat belirlenerek dönüş yapılsın.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="align-items:start;">
+        <div class="card" style="padding:32px; gap:20px;">
+          <h3>Üç adımda randevu</h3>
+          <div><span class="step-num step-num--dark">01</span><h4>Bilgilerinizi paylaşın</h4><p>İletişim bilgilerinizi ve konunun kısa özetini iletin.</p></div>
+          <div><span class="step-num step-num--dark">02</span><h4>Konuyu değerlendirelim</h4><p>Ön inceleme yapılarak uygun görüşme şekli (ofis veya çevrim içi) belirlenir.</p></div>
+          <div><span class="step-num step-num--dark">03</span><h4>Tarih ve saati netleştirelim</h4><p>Seçtiğiniz iletişim kanalından randevu teyidi paylaşılır.</p></div>
+        </div>
+
+        <div class="form-card">
+          <h3 style="margin-bottom:20px;">Randevu Formu</h3>
+          <form data-mailto="true" data-subject="Şahinbay Hukuk — Randevu Talebi">
+            <div class="field"><label>Ad Soyad</label><input name="Ad Soyad" required placeholder="Adınız Soyadınız" /></div>
+            <div class="form-grid">
+              <div class="field"><label>E-posta</label><input type="email" name="E-posta" required placeholder="ornek@eposta.com" /></div>
+              <div class="field"><label>Telefon</label><input name="Telefon" required placeholder="+90 5xx xxx xx xx" /></div>
+            </div>
+            <div class="form-grid">
+              <div class="field"><label>Tercih Edilen Tarih</label><input type="date" name="Tercih Edilen Tarih" /></div>
+              <div class="field"><label>Tercih Edilen Saat</label><input type="time" name="Tercih Edilen Saat" /></div>
+            </div>
+            <div class="field">
+              <label>Çalışma Alanı</label>
+              <select name="Çalışma Alanı">
+                <option>İş Hukuku</option>
+                <option>Ceza Hukuku</option>
+                <option>İcra ve İflas Hukuku</option>
+                <option>Kat Mülkiyeti ve Gayrimenkul Hukuku</option>
+                <option>Medya, Telif ve Prodüksiyon Hukuku</option>
+                <option>Tüketici ve Sözleşmeler Hukuku</option>
+                <option>Diğer / Emin değilim</option>
+              </select>
+            </div>
+            <div class="field"><label>Kısa Özet</label><textarea name="Kısa Özet" rows="4" required placeholder="Görüşmek istediğiniz konuyu kısaca yazınız..."></textarea></div>
+            <button class="btn btn-primary" type="submit" style="width:100%;">Randevu Talep Et</button>
+            <div class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 Şahinbay Hukuk ve Danışmanlık. Tüm hakları saklıdır.</span>
+        <span><a href="tel:+905494895834">+90 (549) 489 58 34</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

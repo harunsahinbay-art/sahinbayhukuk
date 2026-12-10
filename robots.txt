@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sahinbayhukuk.com/sitemap.xml

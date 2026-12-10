@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Çalışma Alanı | Şahinbay Hukuk ve Danışmanlık</title>
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-logo" href="index.html"><img src="assets/yatay-lacivert.png" alt="Şahinbay Hukuk ve Danışmanlık" /></a>
+      <nav><ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a class="active" href="calisma-alanlari.html">Çalışma Alanları</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="makaleler.html">Makaleler</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul></nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary" href="randevu.html">Randevu Talebi</a>
+        <button class="menu-toggle" type="button">Menü</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="service-detail-page">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <span class="eyebrow" id="sd-name">Çalışma Alanı</span>
+        <h1 id="sd-headline"></h1>
+        <p class="lead" id="sd-intro"></p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="randevu.html">Randevu Talebi</a>
+          <a class="btn btn-outline" href="calisma-alanlari.html">Tüm Çalışma Alanları</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card">
+          <span class="eyebrow">Kapsam</span>
+          <h3>Nasıl yardımcı oluyoruz</h3>
+          <ul id="sd-items" style="margin:12px 0 0; padding-left:20px; color:var(--text-primary); line-height:1.9;"></ul>
+        </div>
+        <div class="card">
+          <span class="eyebrow">Süreç</span>
+          <h3>İlk görüşmeden takibe dört adım</h3>
+          <ol style="margin:12px 0 0; padding-left:20px; color:var(--text-secondary); line-height:1.85;">
+            <li><strong style="color:var(--text-primary);">Belge ve süre incelemesi:</strong> Hak düşürücü süreler ve olgular incelenir.</li>
+            <li><strong style="color:var(--text-primary);">Hukuki değerlendirme:</strong> Mevzuat ve güncel Yargıtay kararlarıyla seçenekler belirlenir.</li>
+            <li><strong style="color:var(--text-primary);">Uygulama:</strong> Dava, icra, arabuluculuk veya sözleşme süreci yürütülür.</li>
+            <li><strong style="color:var(--text-primary);">Bilgilendirme:</strong> Her aşama yazılı olarak paylaşılır.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Sık Sorulan Sorular</span>
+            <h2>Bu alanda sık yöneltilen sorular.</h2>
+          </div>
+        </div>
+        <div class="faq-list" id="sd-faqs"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <span class="eyebrow eyebrow--light">İletişim</span>
+            <h2 id="sd-cta-title">Konunuzu birlikte değerlendirelim.</h2>
+            <p>Mevcut durumu kısaca paylaşın; seçenekleri ve izlenecek adımları netleştirelim.</p>
+          </div>
+          <a class="btn btn-light" href="randevu.html">Randevu Talebi</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 Şahinbay Hukuk ve Danışmanlık. Tüm hakları saklıdır.</span>
+        <span>Bu sitedeki içerikler genel bilgilendirme amaçlıdır; hukuki danışmanlık niteliği taşımaz.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

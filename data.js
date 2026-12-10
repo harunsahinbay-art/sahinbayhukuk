@@ -1,0 +1,215 @@
+window.SITE_DATA = {
+  firm: {
+    name: "Şahinbay Hukuk ve Danışmanlık",
+    founder: "Av. Harun Şahinbay, LL.M.",
+    role: "Kurucu Avukat · Bilirkişi · İflas İdare Memuru · Uzlaştırmacı",
+    email: "harunsahinbay@gmail.com",
+    phone: "+90 (549) 489 58 34",
+    phoneHref: "tel:+905494895834",
+    address: "Hüseyinağa Mah. İstiklal Cd. No: 56/58 Kat: 3 Daire: 5, Beyoğlu / İstanbul",
+    hours: "Pazartesi–Cuma, 09:00–18:00",
+    linkedin: "https://www.linkedin.com/in/harun-%C5%9Fahinbay-32a99615a/"
+  },
+  services: [
+    {
+      slug: "is-hukuku",
+      name: "İş Hukuku",
+      summary: "İş sözleşmeleri, fesih süreçleri, işçilik alacakları ve kurumsal iş hukuku danışmanlığı.",
+      headline: "İş ilişkilerinde hak ve yükümlülüklerin netleştirilmesi.",
+      intro: "Şirketlere, kurumlara ve çalışanlara iş sözleşmelerinin hazırlanması, fesih süreçlerinin yönetimi, işçilik alacakları ve zorunlu arabuluculuk aşamalarında hukuki destek sunulmaktadır.",
+      items: [
+        "İş sözleşmeleri ve ek protokollerin hazırlanması ile revizyonu",
+        "Fesih ve savunma süreçlerinin hukuki değerlendirmesi",
+        "Kıdem, ihbar, fazla mesai ve yıllık izin alacakları",
+        "İşe iade ve hizmet tespiti davaları",
+        "İş hukuku nitelikli hesaplamaları ve zorunlu arabuluculuk"
+      ],
+      faqs: [
+        { q: "İşçilik alacağı davasından önce arabuluculuk zorunlu mudur?", a: "Evet. İş sözleşmesinden kaynaklanan alacak ve işe iade davalarında dava açılmadan önce zorunlu arabuluculuk sürecinin tamamlanması gerekir." },
+        { q: "İşe iade davasında süre nedir?", a: "Fesih bildiriminin tebliğinden itibaren bir ay içinde arabulucuya başvurulması, anlaşma sağlanamazsa son tutanağın düzenlenmesinden itibaren iki hafta içinde dava açılması gerekir." }
+      ]
+    },
+    {
+      slug: "ceza-hukuku",
+      name: "Ceza Hukuku",
+      summary: "Soruşturma ve kovuşturma aşamalarında müdafilik, müşteki vekilliği ve uzlaştırma.",
+      headline: "Soruşturma ve kovuşturma aşamalarında usule uygun savunma ve temsil.",
+      intro: "Ceza yargılamasının her aşamasında şüpheli, sanık veya müşteki sıfatıyla hukuki temsil, koruma tedbirlerine itiraz ve uzlaştırma süreçleri yürütülmektedir.",
+      items: [
+        "İfade ve sorgu işlemlerinde hukuki temsil",
+        "Tutuklama ve adli kontrol kararlarına itiraz",
+        "Asliye ceza ve ağır ceza mahkemesi yargılamaları",
+        "İstinaf ve temyiz başvuruları",
+        "Ceza muhakemesinde uzlaştırma süreçleri"
+      ],
+      faqs: [
+        { q: "Soruşturma aşamasında avukatla ifade vermenin önemi nedir?", a: "Soruşturma aşamasındaki ilk ifade ve delil talepleri, yargılamanın ilerleyen safhalarının çerçevesini doğrudan etkiler." },
+        { q: "Hangi suçlarda uzlaştırma uygulanır?", a: "CMK m. 253 kapsamında şikâyete bağlı suçlar ile kanunda açıkça sayılan belirli suçlarda uzlaştırma prosedürü uygulanır." }
+      ]
+    },
+    {
+      slug: "icra-iflas-hukuku",
+      name: "İcra ve İflas Hukuku",
+      summary: "Alacak takibi, haciz ve faktoring süreçleri, iflas ve konkordato hukuku.",
+      headline: "Alacak takibi ve cebri icra süreçlerinde planlı takip.",
+      intro: "İlâmlı ve ilâmsız icra takipleri, faktoring ve ticari alacakların tahsili, itiraz davaları ile iflas ve konkordato süreçlerinde hukuki danışmanlık verilmektedir.",
+      items: [
+        "İlâmlı, ilâmsız ve kambiyo senetlerine özgü takipler",
+        "Ödeme emrine itiraz ve itirazın iptali davaları",
+        "Haciz, kıymet takdiri ve satış süreçleri",
+        "Menfi tespit ve istirdat davaları",
+        "İflas ve konkordato süreçlerinde hukuki danışmanlık"
+      ],
+      faqs: [
+        { q: "Ödeme emrine itiraz süresi kaç gündür?", a: "Genel haciz yoluyla takipte ödeme emrinin tebliğinden itibaren 7 gün, kambiyo senetlerine özgü takipte ise icra mahkemesine başvuru süresi 5 gündür." },
+        { q: "İcra işlemine karşı şikâyet nereye yapılır?", a: "İİK m. 16 uyarınca icra dairesinin kanuna aykırı işlemlerine karşı, kural olarak öğrenme tarihinden itibaren 7 gün içinde icra mahkemesine şikâyet yoluna gidilir." }
+      ]
+    },
+    {
+      slug: "kat-mulkiyeti-gayrimenkul",
+      name: "Kat Mülkiyeti ve Gayrimenkul Hukuku",
+      summary: "Site ve apartman yönetimlerine hukuki danışmanlık, kira ve tahliye uyuşmazlıkları.",
+      headline: "Site yönetimleri ve gayrimenkul ilişkilerinde düzenli hukuki altyapı.",
+      intro: "Site ve apartman yönetimlerinin günlük ve yıllık hukuki süreçlerinin yanı sıra kira tespiti, uyarlama ve tahliye uyuşmazlıklarında dava ve arabuluculuk takibi yapılmaktadır.",
+      items: [
+        "Site ve apartman yönetimlerine sürekli hukuki danışmanlık",
+        "Genel kurul kararları ve yönetim planı değerlendirmesi",
+        "Aidat ve ortak gider alacaklarının icra takibi",
+        "Kira tespiti, uyarlama ve tahliye davaları",
+        "Kira uyuşmazlıklarında zorunlu arabuluculuk süreçleri"
+      ],
+      faqs: [
+        { q: "Kira davalarında arabuluculuk zorunlu mudur?", a: "Evet. İcra yoluyla tahliye istisnası hariç, kira ilişkisinden doğan uyuşmazlıklarda dava şartı arabuluculuk uygulanmaktadır." },
+        { q: "Site genel kurul kararlarının iptali için süre nedir?", a: "Kat Mülkiyeti Kanunu m. 33 uyarınca toplantıya katılanlar karar tarihinden itibaren 1 ay, katılmayanlar öğrenme tarihinden itibaren 1 ay ve her hâlde 6 ay içinde dava açabilir." }
+      ]
+    },
+    {
+      slug: "medya-telif-produksiyon",
+      name: "Medya, Telif ve Prodüksiyon Hukuku",
+      summary: "Reklam ajansları ve yapım şirketleri için sözleşmeler, telif hakları ve çekim izinleri.",
+      headline: "Set pratiğiyle uyumlu sözleşme, telif ve prodüksiyon hukuku.",
+      intro: "10 yılı aşkın set ve prodüksiyon deneyimiyle reklam ajansları, yapım şirketleri ve içerik üreticileri için sözleşme, telif ve marka süreçlerinde danışmanlık sunulmaktadır.",
+      items: [
+        "Yapım, yönetmen, oyuncu ve ekip sözleşmeleri",
+        "FSEK kapsamında telif ve mali hak devirleri",
+        "Mekân, kullanım ve çekim izinlerinin düzenlenmesi",
+        "Reklam ve sosyal medya mevzuatına uyum",
+        "Ticari marka tescil ve koruma süreçleri"
+      ],
+      faqs: [
+        { q: "Yapım sözleşmelerinde telif devri nasıl düzenlenmelidir?", a: "FSEK m. 52 gereğince mali hakların devri yazılı olmalı ve devredilen haklar (işleme, çoğaltma, yayma, umuma iletim vb.) tek tek açıkça belirtilmelidir." },
+        { q: "Reklam çekimlerinde mekân ve kişi izinleri neden önemlidir?", a: "Yazılı muvafakat ve kullanım süresi/mecrası tanımlanmadığında yayın sonrası tazminat ve yayının durdurulması riskleri doğabilir." }
+      ]
+    },
+    {
+      slug: "tuketici-sozlesmeler",
+      name: "Tüketici ve Sözleşmeler Hukuku",
+      summary: "Tüketici uyuşmazlıkları, borçlar hukuku sözleşmeleri ve ticari danışmanlık.",
+      headline: "Sözleşme ilişkilerinde ve tüketici uyuşmazlıklarında açık çözüm yolları.",
+      intro: "Tüketici Hakem Heyeti ve Tüketici Mahkemesi süreçleri ile ticari ve bireysel sözleşmelerin hazırlanması, incelenmesi ve uyuşmazlık takibi yürütülmektedir.",
+      items: [
+        "Tüketici Hakem Heyeti ve Tüketici Mahkemesi başvuruları",
+        "Ayıplı mal ve hizmet kaynaklı tazminat talepleri",
+        "Ticari ve bireysel sözleşmelerin hazırlanması ve revizyonu",
+        "Tüketici ve borçlar mevzuatı nitelikli hesaplamaları",
+        "Aile ve miras hukukundan doğan uyuşmazlıklar"
+      ],
+      faqs: [
+        { q: "Tüketici uyuşmazlıklarında hangi merci görevlidir?", a: "Uyuşmazlık bedeline göre her yıl güncellenen parasal sınırlar dâhilinde Tüketici Hakem Heyetleri, sınırın üzerindeki uyuşmazlıklarda ise zorunlu arabuluculuk sonrası Tüketici Mahkemeleri görevlidir." },
+        { q: "İmzalanmadan önce sözleşme incelemesi yapılabilir mi?", a: "Evet. Cezai şart, fesih, yetki ve sorumluluk hükümlerinin imza öncesinde gözden geçirilmesi olası uyuşmazlık risklerini azaltır." }
+      ]
+    }
+  ],
+  articles: [
+    {
+      slug: "istifa-dilekcesi-yasal-haklarimi-alarak",
+      title: "İstifa Dilekçesinde \"Yasal Haklarımı Alarak\" İfadesi ve Kıdem Tazminatı",
+      category: "İş Hukuku",
+      date: "8 Aralık 2026",
+      readTime: "3 dk okuma",
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: true,
+      excerpt: "Yargıtay 9. HD'nin 2025/6890 E., 2026/406 K. sayılı kararında, savunma sonrası verilen el yazılı istifa dilekçesindeki \"yasal haklarımı alarak\" ibaresinin tek başına ikale icabı sayılmadığı vurgulandı.",
+      body: [
+        "İstifa dilekçesine \"yasal haklarımı alarak\" yazılması, kıdem ve ihbar tazminatını kendiliğinden doğurmamaktadır.",
+        "Yargıtay 9. Hukuk Dairesi'nin incelediği olayda işçiden belirli bir eylemi nedeniyle savunma istenmiş, işçi birkaç gün sonra el yazısıyla istifa dilekçesi sunmuştur. Bölge adliye mahkemesi, dilekçedeki bu ifadeyi ikale (bozma sözleşmesi) icabı olarak değerlendirmiştir.",
+        "Daire bu değerlendirmeye katılmamıştır: işçinin iradesinin baskı altında feshedildiği ispatlanmamış; eylem, savunma ve tüm dosya kapsamı birlikte değerlendirildiğinde söz konusu ifadenin sonuca etkisi bulunmadığı kabul edilerek kıdem ve ihbar tazminatı taleplerinin reddi gerektiği belirtilmiştir.",
+        "Uygulamada bu karar her benzer dilekçeye otomatik olarak genellenmemeli; ancak tazminat beklentisinin tek bir cümleye bağlanmasının riskli olduğu gözetilmelidir. Asıl belirleyici unsur, feshin gerçekte hangi iradeyle ve hangi olgusal zeminde gerçekleştiğinin somut delillerle ortaya konmasıdır.",
+        "Kaynak Karar: Yargıtay 9. Hukuk Dairesi, 2025/6890 E., 2026/406 K., 20.01.2026"
+      ]
+    },
+    {
+      slug: "tacirlerde-cezai-sartin-indirilmesi",
+      title: "Tacirlerde Cezai Şartın İndirilmesi: \"İktisaden Mahvolma\" Ölçütü",
+      category: "Sözleşmeler",
+      date: "8 Aralık 2026",
+      readTime: "3 dk okuma",
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Yargıtay 3. HD, tacirler arasında kararlaştırılan cezai şartın tenkisi için malvarlığının bir bütün olarak uzman bilirkişilerce incelenmesi gerektiğini hatırlattı.",
+      body: [
+        "Tacir sıfatını haiz taraflar bakımından \"cezai şart fahiş\" savunması tek başına indirim için yeterli kabul edilmemektedir.",
+        "Yargıtay 3. Hukuk Dairesi'nin incelediği geç tahliye cezasına ilişkin dosyada ilk derece mahkemesi indirim yapmış, bölge adliye mahkemesi ise indirimi kaldırarak davayı reddetmiştir.",
+        "Daire ölçütü açıkça ortaya koymuştur: kararlaştırılan cezai şart, dava tarihi itibarıyla tacir şirketi iktisaden mahvedecek ve ticari hayatını eskisi gibi sürdüremeyecek hâle getirecek kadar ağır mıdır? Bu hususun tespiti için şirketin malvarlığı bir bütün olarak uzman bilirkişilerce incelenmelidir. Yapılan incelemede bu ağırlık tespit edilmediğinden davanın reddi kararı onanmıştır.",
+        "Uygulamada bu yöndeki savunmaların mali tablolar ve bilanço verileri hazırlanmadan kurulmaması; daha koruyucu bir yöntem olarak ceza hükümlerinin sözleşme imzalanmadan önce müzakere edilmesi önem taşır.",
+        "Kaynak Karar: Yargıtay 3. Hukuk Dairesi, 2026/526 E., 2026/2532 K., 28.04.2026"
+      ]
+    },
+    {
+      slug: "gizli-sorusturmaciya-kayit-izni-cmk-139",
+      title: "Gizli Soruşturmacıya Ses ve Görüntü Kaydı İzni: Kanuni Dayanak Şartı",
+      category: "Ceza Hukuku",
+      date: "9 Aralık 2026",
+      readTime: "3 dk okuma",
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Yargıtay Ceza Genel Kurulu, karar tarihinde yürürlükte olmayan hükme dayanılarak yorumla verilen ses ve görüntü kaydı iznini hukuka aykırı buldu.",
+      body: [
+        "Gizli soruşturmacıya ses ve görüntü kaydı izni, açık kanuni dayanak bulunmaksızın yorum yoluyla verilemez.",
+        "Yargıtay Ceza Genel Kurulu'nun incelediği dosyada sulh ceza hâkimliği 2021 yılında CMK m. 139 uyarınca gizli soruşturmacı görevlendirmiş, kayıt iznini de aynı maddenin 4. ve 7. fıkralarını yorumlayarak vermiştir.",
+        "Ceza Genel Kurulu bu kaydı hukuka aykırı bulmuştur: kayıt iznine açık dayanak oluşturan düzenleme 7445 sayılı Kanun m. 19 ile 2023 yılında yürürlüğe girmiş olup, dosyada CMK m. 140 kapsamında alınmış ayrı bir hâkim kararı da bulunmamaktadır. Bu nedenle kayıt hükme esas alınamamıştır.",
+        "Koruma tedbiri kararlarının denetiminde ilk kontrol edilmesi gereken husus, dayanak gösterilen kanun hükmünün tedbir kararının verildiği tarihte yürürlükte olup olmadığıdır.",
+        "Kaynak Karar: Yargıtay Ceza Genel Kurulu, 2025/632 E., 2026/253 K., 22.04.2026 (Oy çokluğuyla)"
+      ]
+    },
+    {
+      slug: "bozma-sonrasi-direnme-karari-hmk-297",
+      title: "Bozma Sonrası Direnme Kararında Hüküm Fıkrasının Usule Uygunluğu (HMK m. 297)",
+      category: "Yargılama",
+      date: "9 Aralık 2026",
+      readTime: "3 dk okuma",
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Yargıtay Hukuk Genel Kurulu, direnme kararında önceki hükme atıfla yetinilmesini HMK m. 297'ye aykırı bularak kararı usulden bozdu.",
+      body: [
+        "Bozma kararından sonra yalnızca önceki kararda direnildiğinin belirtilmesi yeterli değildir; hüküm fıkrası da usulüne uygun şekilde yeniden kurulmalıdır.",
+        "Bir boşanma dosyasında Yargıtay 2. Hukuk Dairesi'nin bozma ilamının ardından ilk derece mahkemesi direnme kararı vermiş, ancak hüküm fıkrasında önceki karara atıf yapmakla yetinmiştir.",
+        "Hukuk Genel Kurulu bunu geçerli bir hüküm saymamıştır: bozmayla birlikte ilk hüküm hayatiyetini yitirdiğinden, taraflara yüklenen borç ve tanınan hakların HMK m. 297 uyarınca sıra numarasıyla, açık ve tereddütsüz biçimde yeniden yazılması gerekmektedir.",
+        "Direnme sonrası verilen kısa ve gerekçeli kararlarda hüküm fıkrasının kalem kalem incelenmesi, kanun yolu başvurularında öncelikli kontrol noktalarından biridir.",
+        "Kaynak Karar: Yargıtay Hukuk Genel Kurulu, 2026/249 E., 2026/236 K., 08.04.2026"
+      ]
+    }
+  ],
+  faqs: [
+    {
+      q: "İlk görüşme nasıl planlanır?",
+      a: "İletişim veya randevu sayfasından konuyu kısaca iletebilirsiniz. Uygun gün ve saat belirlenerek yüz yüze ya da çevrim içi ön görüşme yapılır."
+    },
+    {
+      q: "Hangi şehirlerdeki dosyalarla ilgileniyorsunuz?",
+      a: "Merkezimiz İstanbul Beyoğlu'ndadır. Başta İstanbul olmak üzere ihtiyaç hâlinde farklı illerdeki dava ve süreçlerin takibi de yürütülmektedir."
+    },
+    {
+      q: "Sözleşme incelemesi veya önleyici danışmanlık alabilir miyim?",
+      a: "Evet. Uyuşmazlık doğmadan önce iş sözleşmeleri, ticari sözleşmeler, kira kontratları ile medya ve prodüksiyon sözleşmeleri hukuki açıdan incelenir ve hazırlanır."
+    },
+    {
+      q: "Avukatlık ücreti nasıl belirlenir?",
+      a: "Ücret, Türkiye Barolar Birliği Avukatlık Asgari Ücret Tarifesi esas alınarak işin niteliği, kapsamı ve harcanacak emeğe göre karşılıklı avukatlık sözleşmesiyle belirlenir."
+    },
+    {
+      q: "Medya ve prodüksiyon projeleri için hangi konularda danışmanlık veriyorsunuz?",
+      a: "Reklam ajansları, yapım şirketleri ve içerik üreticileri için yapım ve oyuncu sözleşmeleri, telif ve kullanım hakları, çekim izinleri ile marka süreçlerinde hukuki destek sunulmaktadır."
+    }
+  ]
+};
