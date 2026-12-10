@@ -9,15 +9,93 @@
     toggle.addEventListener('click', () => nav.classList.toggle('open'));
   }
 
-  // Sticky header elevation on scroll
+  // Sticky header
   const header = document.querySelector('.site-header');
   if (header) {
-    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 18);
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 24);
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
   }
 
-  // Render FAQ list
+  // DYNAMIC Interactive Practice Areas Explorer (Home)
+  const practiceList = document.getElementById('practice-list');
+  const practicePanel = document.getElementById('practice-panel');
+  if (practiceList && practicePanel) {
+    let activeIdx = 0;
+    function renderPanel(idx) {
+      const s = data.services[idx];
+      practicePanel.innerHTML = `
+        <div>
+          <span class="kicker">0${idx + 1} · Çalışma Alanı</span>
+          <h3>${s.name}</h3>
+          <p>${s.intro}</p>
+          <ul>${s.items.map(it => `<li>${it}</li>`).join('')}</ul>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="calisma-alani.html?slug=${s.slug}">Alanı İncele →</a>
+        </div>
+      `;
+    }
+    practiceList.innerHTML = data.services.map((s, idx) => `
+      <button type="button" class="practice-row${idx === 0 ? ' active' : ''}" data-idx="${idx}">
+        <span class="practice-row__left">
+          <span class="practice-row__num">0${idx + 1}</span>
+          <span class="practice-row__name">${s.name}</span>
+        </span>
+        <span class="practice-row__arrow">→</span>
+      </button>
+    `).join('');
+    practiceList.querySelectorAll('.practice-row').forEach(btn => {
+      const select = () => {
+        const idx = Number(btn.dataset.idx);
+        if (idx === activeIdx) return;
+        activeIdx = idx;
+        practiceList.querySelectorAll('.practice-row').forEach((b, i) => b.classList.toggle('active', i === idx));
+        renderPanel(idx);
+      };
+      btn.addEventListener('click', select);
+      btn.addEventListener('mouseenter', select);
+    });
+    renderPanel(0);
+  }
+
+  // Asymmetric Magazine Articles Layout (Home)
+  const magRoot = document.getElementById('mag-articles');
+  if (magRoot) {
+    const lead = data.articles[0];
+    const rest = data.articles.slice(1, 4);
+    magRoot.innerHTML = `
+      <article class="mag-lead">
+        <div>
+          <div class="article-meta" style="color:var(--silver);">
+            <span style="color:var(--cream);">${lead.category}</span>
+            <span>· ${lead.date}</span>
+            <span>· ${lead.readTime}</span>
+          </div>
+          <h3>${lead.title}</h3>
+          <p>${lead.excerpt}</p>
+        </div>
+        <div style="margin-top:28px;">
+          <a class="btn btn-light" href="makale.html?slug=${lead.slug}">Yazıyı Oku →</a>
+        </div>
+      </article>
+      <div class="mag-list">
+        ${rest.map(a => `
+          <a class="mag-item" href="makale.html?slug=${a.slug}">
+            <div class="article-meta">
+              <span class="article-cat">${a.category}</span>
+              <span>· ${a.date}</span>
+              <span>· ${a.readTime}</span>
+            </div>
+            <h4>${a.title}</h4>
+            <p>${a.excerpt}</p>
+          </a>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  // FAQ Accordion
   const faqRoot = document.getElementById('faq-list');
   if (faqRoot) {
     faqRoot.innerHTML = data.faqs.map((item, idx) => `
@@ -27,33 +105,19 @@
       </div>
     `).join('');
     faqRoot.querySelectorAll('.faq-q').forEach(btn => {
-      btn.addEventListener('click', () => {
-        btn.parentElement.classList.toggle('open');
-      });
+      btn.addEventListener('click', () => btn.parentElement.classList.toggle('open'));
     });
   }
 
-  // Render Services grid (Home or Services page)
-  const servicesRoot = document.getElementById('services-grid');
-  if (servicesRoot) {
-    servicesRoot.innerHTML = data.services.map(s => `
-      <article class="card">
-        <h4>${s.name}</h4>
-        <p>${s.summary}</p>
-        <a class="card-link" href="calisma-alani.html?slug=${s.slug}">Detaylı Bilgi</a>
-      </article>
-    `).join('');
-  }
-
-  // Render detailed Services list on calisma-alanlari.html
+  // Detailed Services list on calisma-alanlari.html
   const servicesDetailRoot = document.getElementById('services-detail-list');
   if (servicesDetailRoot) {
-    servicesDetailRoot.innerHTML = data.services.map(s => `
-      <article class="card" style="padding:32px;">
-        <span class="eyebrow" style="margin-bottom:8px;">Çalışma Alanı</span>
+    servicesDetailRoot.innerHTML = data.services.map((s, idx) => `
+      <article class="card">
+        <span class="kicker">0${idx + 1} · Çalışma Alanı</span>
         <h3>${s.name}</h3>
         <p style="margin:6px 0 12px;">${s.intro}</p>
-        <ul style="margin:0 0 12px; padding-left:18px; color:var(--text-primary); font-size:0.94rem;">
+        <ul style="margin:0 0 12px; padding-left:18px; color:var(--ink); font-size:0.94rem;">
           ${s.items.map(it => `<li style="margin-bottom:6px;">${it}</li>`).join('')}
         </ul>
         <a class="card-link" href="calisma-alani.html?slug=${s.slug}">Sayfaya Git</a>
@@ -61,24 +125,7 @@
     `).join('');
   }
 
-  // Render Latest Articles (Home - first 3)
-  const latestRoot = document.getElementById('latest-articles');
-  if (latestRoot) {
-    latestRoot.innerHTML = data.articles.slice(0, 3).map(a => `
-      <article class="card">
-        <div class="article-meta">
-          <span class="article-cat">${a.category}</span>
-          <span>${a.readTime}</span>
-          <span>· ${a.date}</span>
-        </div>
-        <h4>${a.title}</h4>
-        <p>${a.excerpt}</p>
-        <a class="card-link" href="makale.html?slug=${a.slug}">Yazıyı Oku</a>
-      </article>
-    `).join('');
-  }
-
-  // Render Insights page with category filter
+  // Insights page with category filter
   const insightsRoot = document.getElementById('all-articles');
   const featuredRoot = document.getElementById('featured-article');
   const filterBar = document.getElementById('article-filters');
@@ -86,11 +133,11 @@
     const feat = data.articles.find(a => a.featured) || data.articles[0];
     featuredRoot.innerHTML = `
       <div class="featured-article">
-        <span class="eyebrow eyebrow--light">Öne Çıkan Yazı · ${feat.category}</span>
+        <span class="kicker kicker--light">Öne Çıkan Yazı · ${feat.category}</span>
         <h2>${feat.title}</h2>
         <p>${feat.excerpt}</p>
         <div class="btn-group">
-          <a class="btn btn-light" href="makale.html?slug=${feat.slug}">Yazıyı Oku</a>
+          <a class="btn btn-light" href="makale.html?slug=${feat.slug}">Yazıyı Oku →</a>
         </div>
       </div>
     `;
@@ -104,7 +151,7 @@
         <article class="card">
           <div class="article-meta">
             <span class="article-cat">${a.category}</span>
-            <span>${a.readTime}</span>
+            <span>· ${a.readTime}</span>
             <span>· ${a.date}</span>
           </div>
           <h4>${a.title}</h4>
@@ -124,7 +171,7 @@
     renderArticles();
   }
 
-  // Single Service Detail page (calisma-alani.html)
+  // Single Service Detail page
   const servicePage = document.getElementById('service-detail-page');
   if (servicePage) {
     const slug = new URLSearchParams(window.location.search).get('slug');
@@ -143,7 +190,7 @@
     document.getElementById('sd-cta-title').textContent = `${s.name} hakkında görüşelim.`;
   }
 
-  // Single Article Detail page (makale.html)
+  // Single Article Detail page
   const articlePage = document.getElementById('article-detail-page');
   if (articlePage) {
     const slug = new URLSearchParams(window.location.search).get('slug');
@@ -157,7 +204,7 @@
     const others = data.articles.filter(x => x.slug !== a.slug).slice(0, 3);
     document.getElementById('ad-more').innerHTML = others.map(o => `
       <article class="card">
-        <div class="article-meta"><span class="article-cat">${o.category}</span><span>${o.readTime}</span></div>
+        <div class="article-meta"><span class="article-cat">${o.category}</span><span>· ${o.readTime}</span></div>
         <h4>${o.title}</h4>
         <p>${o.excerpt}</p>
         <a class="card-link" href="makale.html?slug=${o.slug}">Yazıyı Oku</a>
@@ -165,7 +212,7 @@
     `).join('');
   }
 
-  // Forms (mailto fallback so it works out of the box with zero backend cost)
+  // Mailto forms
   document.querySelectorAll('form[data-mailto]').forEach(form => {
     form.addEventListener('submit', e => {
       e.preventDefault();
@@ -176,20 +223,16 @@
       const mailto = `mailto:${data.firm.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
       const status = form.querySelector('.form-status');
       if (status) {
-        status.textContent = 'E-posta uygulamanız açılıyor. Açılmazsa doğrudan harunsahinbay@gmail.com adresine yazabilir veya +90 (549) 489 58 34 numarasından ulaşabilirsiniz.';
+        status.textContent = 'E-posta uygulamanız açılıyor. Açılmazsa harunsahinbay@gmail.com adresine yazabilir veya +90 (549) 489 58 34 numarasından ulaşabilirsiniz.';
         status.classList.add('show');
       }
       window.location.href = mailto;
     });
   });
 
-  // Framer-style subtle scroll reveal
-  const targets = document.querySelectorAll('.card, .founder-card, .cta-banner, .section-header, .about-visual, .featured-article');
-  if ('IntersectionObserver' in window && targets.length) {
-    targets.forEach((el, idx) => {
-      el.classList.add('reveal');
-      el.style.transitionDelay = `${(idx % 3) * 65}ms`;
-    });
+  // Clean scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && reveals.length) {
     const io = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -197,7 +240,9 @@
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 });
-    targets.forEach(el => io.observe(el));
+    }, { threshold: 0.1 });
+    reveals.forEach(el => io.observe(el));
+  } else {
+    reveals.forEach(el => el.classList.add('is-visible'));
   }
 })();
