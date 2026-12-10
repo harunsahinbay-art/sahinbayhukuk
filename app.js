@@ -9,6 +9,14 @@
     toggle.addEventListener('click', () => nav.classList.toggle('open'));
   }
 
+  // Sticky header elevation on scroll
+  const header = document.querySelector('.site-header');
+  if (header) {
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 18);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
   // Render FAQ list
   const faqRoot = document.getElementById('faq-list');
   if (faqRoot) {
@@ -174,4 +182,22 @@
       window.location.href = mailto;
     });
   });
+
+  // Framer-style subtle scroll reveal
+  const targets = document.querySelectorAll('.card, .founder-card, .cta-banner, .section-header, .about-visual, .featured-article');
+  if ('IntersectionObserver' in window && targets.length) {
+    targets.forEach((el, idx) => {
+      el.classList.add('reveal');
+      el.style.transitionDelay = `${(idx % 3) * 65}ms`;
+    });
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    targets.forEach(el => io.observe(el));
+  }
 })();
