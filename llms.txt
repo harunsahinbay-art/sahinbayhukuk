@@ -1,0 +1,34 @@
+# Şahinbay Hukuk ve Danışmanlık
+
+> Av. Harun Şahinbay, LL.M. — İş, ceza, icra-iflas, kat mülkiyeti, medya ve tüketici hukuku alanlarında avukatlık ve hukuki danışmanlık. Beyoğlu, İstanbul.
+
+Site dili Türkçedir. Makaleler genel bilgilendirme amaçlıdır; hukuki danışmanlık yerine geçmez.
+
+## Temel sayfalar
+- [Hakkımızda](https://sahinbayhukuk.com/hakkimizda.html): Av. Harun Şahinbay, LL.M. ve Şahinbay Hukuk ve Danışmanlık hakkında eğitim, sicil ve çalışma ilkeleri.
+- [Çalışma Alanları](https://sahinbayhukuk.com/calisma-alanlari.html): Şahinbay Hukuk ve Danışmanlık çalışma alanları: İş, Ceza, İcra-İflas, Kat Mülkiyeti, Medya ve Telif, Tüketici ve Sözleşmeler Hukuku.
+- [Makaleler](https://sahinbayhukuk.com/makaleler.html): Güncel Yargıtay kararları ve hukuki bilgilendirme notları — Şahinbay Hukuk ve Danışmanlık.
+- [İletişim](https://sahinbayhukuk.com/iletisim.html): Şahinbay Hukuk ve Danışmanlık iletişim bilgileri: Beyoğlu İstanbul adres, telefon ve e-posta.
+- [Randevu Talebi](https://sahinbayhukuk.com/randevu.html): Şahinbay Hukuk ve Danışmanlık ön görüşme ve randevu talebi.
+
+## Çalışma alanları
+- [Ceza Hukuku](https://sahinbayhukuk.com/calisma-alani/ceza-hukuku.html): Soruşturma ve kovuşturma aşamalarında müdafilik, müşteki vekilliği ve uzlaştırma. Beyoğlu, İstanbul — Av. Harun Şahinbay, LL.M.
+- [İcra ve İflas Hukuku](https://sahinbayhukuk.com/calisma-alani/icra-iflas-hukuku.html): Alacak takibi, haciz ve faktoring süreçleri, iflas ve konkordato hukuku. Beyoğlu, İstanbul — Av. Harun Şahinbay, LL.M.
+- [İş Hukuku](https://sahinbayhukuk.com/calisma-alani/is-hukuku.html): İş sözleşmeleri, fesih süreçleri, işçilik alacakları ve kurumsal iş hukuku danışmanlığı. Beyoğlu, İstanbul — Av. Harun Şahinbay, LL.M.
+- [Kat Mülkiyeti ve Gayrimenkul Hukuku](https://sahinbayhukuk.com/calisma-alani/kat-mulkiyeti-gayrimenkul.html): Site ve apartman yönetimlerine hukuki danışmanlık, kira ve tahliye uyuşmazlıkları. Beyoğlu, İstanbul — Av. Harun Şahinbay, LL.M.
+- [Medya, Telif ve Prodüksiyon Hukuku](https://sahinbayhukuk.com/calisma-alani/medya-telif-produksiyon.html): Reklam ajansları ve yapım şirketleri için sözleşmeler, telif hakları ve çekim izinleri. Beyoğlu, İstanbul — Av. Harun Şahinbay, LL.M.
+- [Tüketici ve Sözleşmeler Hukuku](https://sahinbayhukuk.com/calisma-alani/tuketici-sozlesmeler.html): Tüketici uyuşmazlıkları, borçlar hukuku sözleşmeleri ve ticari danışmanlık. Beyoğlu, İstanbul — Av. Harun Şahinbay, LL.M.
+
+## Makaleler
+- [Aynı Alacak İçin Birden Çok Taşınmazın Rehni: Teminatın Bölünmesi, Toplu Rehin ve Paraya Çevirme](https://sahinbayhukuk.com/makale/birden-cok-tasinmazin-rehni-toplu-rehin.html): TMK m. 855, 873/3 ve 889 kapsamında birden fazla taşınmaz üzerinde ipotek kurulması, bölünme veya üçüncü kişiye devir hâlinde rehin yükünün dağıtımı ve icra takibinde satış sırası.
+- [Bozma Sonrası Direnme Kararında Hüküm Fıkrasının Usule Uygunluğu (HMK m. 297)](https://sahinbayhukuk.com/makale/bozma-sonrasi-direnme-karari-hmk-297.html): Yargıtay Hukuk Genel Kurulu, direnme kararında önceki hükme atıfla yetinilmesini HMK m. 297'ye aykırı bularak kararı usulden bozdu.
+- [Gizli Soruşturmacıya Ses ve Görüntü Kaydı İzni: Kanuni Dayanak Şartı](https://sahinbayhukuk.com/makale/gizli-sorusturmaciya-kayit-izni-cmk-139.html): Yargıtay Ceza Genel Kurulu, karar tarihinde yürürlükte olmayan hükme dayanılarak yorumla verilen ses ve görüntü kaydı iznini hukuka aykırı buldu.
+- [Haksız Fiillerde Müteselsil Sorumluluk (TBK m. 61–62): Dış İlişki, Def'iler ve Rücu Esasları](https://sahinbayhukuk.com/makale/haksiz-fiillerde-teselsul-tbk-61-62.html): Birden fazla kişinin aynı zarardan sorumlu olması hâlinde 6098 sayılı TBK'nın getirdiği tek çatı düzeni, ortak kusur ve çeşitli sebeplerle sorumluluk, dış ilişkide savunmalar ve iç ilişkide rücu paylaşımı.
+- [Medeni Usul Hukukunda İhtiyati Tedbir (HMK m. 389–399): Şartlar, Türler ve Sona Erme](https://sahinbayhukuk.com/makale/ihtiyati-tedbir-gecici-hukuki-koruma.html): Dava sonuçlanmadan önce hak kaybını önleyen ihtiyati tedbirin şartları, yaklaşık ispat, teminat–düzenleme–eda tedbirleri, 1 hafta / 2 hafta hak düşürücü süreleri ve itiraz yolları.
+- [Arsa Payı Karşılığı İnşaat Sözleşmesinde Yüklenicinin Teslimde Temerrüdü ve Müspet Zararın Hesabı](https://sahinbayhukuk.com/makale/insaat-sozlesmesinde-temerrut-ve-muspet-zarar.html): Müteahhit inşaatı süresinde teslim etmediğinde ihtar, ek süre (TBK m. 123–124), gecikme tazminatı (kira kaybı), zamanaşımı ile fark ve mübadele teorilerine göre müspet zarar hesabı.
+- [Arsa Payı Karşılığı İnşaat Sözleşmesinden Dönmenin Üçüncü Kişilerin Tapu Kazanımlarına Etkisi](https://sahinbayhukuk.com/makale/insaat-sozlesmesinden-donme-ucuncu-kisiler.html): Müteahhite inşaat bitmeden devredilen 'avans' arsa paylarını satın alan üçüncü kişilerin tapuları neden iptal edilebiliyor? TMK m. 1023, öğretideki 4 dönme görüşü ve Yargıtay uygulaması.
+- [İstifa Dilekçesinde "Yasal Haklarımı Alarak" İfadesi ve Kıdem Tazminatı](https://sahinbayhukuk.com/makale/istifa-dilekcesi-yasal-haklarimi-alarak.html): Yargıtay 9. HD'nin 2025/6890 E., 2026/406 K. sayılı kararında, savunma sonrası verilen el yazılı istifa dilekçesindeki "yasal haklarımı alarak" ibaresinin tek başına ikale icabı sayılmadığı vurgulandı.
+- [Sağlık Hukukunda Sterilizasyon ve Kastrasyon](https://sahinbayhukuk.com/makale/saglik-hukukunda-sterilizasyon-ve-kastrasyon.html): 2827 sayılı Nüfus Planlaması Hakkında Kanun m. 2/4 ve m. 4, TCK m. 101 ile m. 87/2-c çerçevesinde sterilizasyon, cerrahi ve kimyasal kastrasyon, rıza şartı ve AİHM yaklaşımı.
+- [Sosyal Medyada Kişilik Hakkı, Kişisel Verilerin Korunması ve Veri Sahibinin Rızası](https://sahinbayhukuk.com/makale/sosyal-medyada-kisisel-verilerin-korunmasi-ve-riza.html): Sosyal medyada izinsiz paylaşım, etiketleme, çerezler, 'ailevi istisna'nın sınırları, opt-in / opt-out rıza ayrımı ve KVKK ile TCK kapsamındaki yaptırımlar.
+- [Tacirlerde Cezai Şartın İndirilmesi: "İktisaden Mahvolma" Ölçütü](https://sahinbayhukuk.com/makale/tacirlerde-cezai-sartin-indirilmesi.html): Yargıtay 3. HD, tacirler arasında kararlaştırılan cezai şartın tenkisi için malvarlığının bir bütün olarak uzman bilirkişilerce incelenmesi gerektiğini hatırlattı.
+- [Teslime Bağlı Taşınır Rehni (TMK m. 939–949): Kuruluşu, Kapsamı, Haklar ve Sona Erme](https://sahinbayhukuk.com/makale/teslime-bagli-tasinir-rehni.html): Taşınır rehninde sıkı teslim ve kamuya açıklık ilkesi, hükmen teslimin neden geçersiz olduğu, art rehin, Lex Commissoria yasağı, alacaklının saklama–kullanmama borçları ve sona erme hâlleri.
