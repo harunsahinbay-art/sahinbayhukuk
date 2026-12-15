@@ -601,11 +601,26 @@ window.SITE_DATA = {
       title: "Boşanmada Nafaka ve Mal Paylaşımı: 2026 Güncel Rehber",
       category: "Aile Hukuku",
       date: "15 Aralık 2026",
+      lastmod: "2026-12-15",
       readTime: "5 dk okuma",
       externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
       excerpt: "Yoksulluk, iştirak ve tedbir nafakası nedir, nasıl kalkar? Boşanmada mal paylaşımı nasıl yapılır? Anayasa Mahkemesi'nin \"süresiz nafaka\" iptal kararı dahil güncel rehber.",
+      body: []
+    },
+    {
+      slug: "icra-takibine-itiraz-suresi",
+      title: "İcra Takibine İtiraz Süresi Kaç Gün? Nasıl Yapılır?",
+      seoTitle: "İcra Takibine İtiraz Süresi: Kaç Gün?",
+      category: "İcra ve İflas Hukuku",
+      date: "15 Aralık 2026",
+      lastmod: "2026-12-15",
+      readTime: "5 dk okuma",
+      externalFile: true,
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Genel kural 7 gündür, kambiyo takibinde 5 gün. İtirazın nasıl yapıldığı, sonuçları ve alacaklının başvurabileceği yollar İİK'ya göre anlatılıyor.",
       body: []
     }
   ],
