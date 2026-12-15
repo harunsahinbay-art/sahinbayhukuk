@@ -616,7 +616,7 @@ window.SITE_DATA = {
       category: "İcra ve İflas Hukuku",
       date: "15 Aralık 2026",
       lastmod: "2026-12-15",
-      readTime: "5 dk okuma",
+      readTime: "7 dk okuma",
       externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
