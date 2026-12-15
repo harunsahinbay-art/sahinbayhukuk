@@ -595,6 +595,18 @@ window.SITE_DATA = {
         "Direnme sonrası verilen kısa ve gerekçeli kararlarda hüküm fıkrasının kalem kalem incelenmesi, kanun yolu başvurularında öncelikli kontrol noktalarından biridir.",
         "Kaynak Karar: Yargıtay Hukuk Genel Kurulu, 2026/249 E., 2026/236 K., 08.04.2026"
       ]
+    },
+    {
+      slug: "bosanmada-nafaka-ve-mal-paylasimi",
+      title: "Boşanmada Nafaka ve Mal Paylaşımı: 2026 Güncel Rehber",
+      category: "Aile Hukuku",
+      date: "15 Aralık 2026",
+      readTime: "5 dk okuma",
+      externalFile: true,
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Yoksulluk, iştirak ve tedbir nafakası nedir, nasıl kalkar? Boşanmada mal paylaşımı nasıl yapılır? Anayasa Mahkemesi'nin \"süresiz nafaka\" iptal kararı dahil güncel rehber.",
+      body: []
     }
   ],
   faqs: [
