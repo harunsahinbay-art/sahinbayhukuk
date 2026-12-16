@@ -622,6 +622,20 @@ window.SITE_DATA = {
       featured: false,
       excerpt: "Genel kural 7 gündür, kambiyo takibinde 5 gün. İtirazın nasıl yapıldığı, sonuçları ve alacaklının başvurabileceği yollar İİK'ya göre anlatılıyor.",
       body: []
+    },
+    {
+      slug: "mirasin-reddi-suresi",
+      title: "Mirasın Reddi Süresi: 3 Ay Ne Zaman Başlar?",
+      seoTitle: "Mirasın Reddi Süresi: 3 Ay",
+      category: "Miras Hukuku",
+      date: "16 Aralık 2026",
+      lastmod: "2026-12-16",
+      readTime: "5 dk okuma",
+      externalFile: true,
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Mirasın reddi süresi 3 aydır. Süre ne zaman başlar, ret nereye yapılır, süre kaçarsa ne olur, borca batık mirasta durum nedir? Sade anlatım.",
+      body: []
     }
   ],
   faqs: [
