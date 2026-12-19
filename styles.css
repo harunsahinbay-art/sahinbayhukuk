@@ -792,3 +792,9 @@ p { margin: 0; color: var(--muted); }
 .konu-kutu span { font-size: 0.82rem; opacity: 0.7; }
 .konu-kutu:hover { border-color: var(--navy); }
 .konu-kutu.active { background: var(--navy); border-color: var(--navy); color: var(--white); }
+
+/* Sıkça sorulan sorular */
+.sss details { border-bottom: 1px solid var(--rule); }
+.sss summary { cursor: pointer; padding: 16px 0; font-weight: 600; color: var(--navy-deep); font-size: 1.05rem; line-height: 1.5; }
+.sss details p { margin: 0 0 18px; }
+.sss-git a { font-weight: 600; color: var(--navy); }
