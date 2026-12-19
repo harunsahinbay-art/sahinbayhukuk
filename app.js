@@ -143,11 +143,33 @@
     `;
   }
   if (insightsRoot && filterBar) {
-    const cats = ['Tümü', ...new Set(data.articles.map(a => a.category))];
-    let activeCat = 'Tümü';
+    const groups = [
+      ['Tümü', null],
+      ['İş Hukuku', ['İş Hukuku']],
+      ['İcra, Borçlar ve Sözleşmeler', ['İcra ve İflas Hukuku', 'Borçlar Hukuku', 'Sözleşmeler']],
+      ['Gayrimenkul ve İnşaat', ['Gayrimenkul ve Eşya', 'İnşaat ve Gayrimenkul']],
+      ['Aile ve Miras', ['Aile Hukuku', 'Miras Hukuku']],
+      ['Ceza ve Yargılama', ['Ceza Hukuku', 'Yargılama']],
+      ['Medya, KVKK ve Sağlık', ['Medya ve KVKK', 'Sağlık Hukuku']]
+    ];
+    const rest = data.articles.filter(a => !groups.some(g => g[1] && g[1].includes(a.category))).map(a => a.category);
+    if (rest.length) groups.push(['Diğer', [...new Set(rest)]]);
+    const inGroup = (a, g) => !g[1] || g[1].includes(a.category);
+    const fold = s => (s || '').toLocaleLowerCase('tr');
+    let active = groups[0];
+    const search = document.createElement('input');
+    search.type = 'search';
+    search.className = 'makale-ara';
+    search.placeholder = 'Makalelerde ara (ör. kıdem, miras, itiraz)';
+    search.setAttribute('aria-label', 'Makalelerde ara');
+    filterBar.before(search);
+    filterBar.className = 'konu-kutulari';
     function renderArticles() {
-      const list = activeCat === 'Tümü' ? data.articles : data.articles.filter(a => a.category === activeCat);
-      insightsRoot.innerHTML = list.map(a => `
+      const words = fold(search.value).split(/\s+/).filter(Boolean);
+      const list = data.articles.filter(a => inGroup(a, active) &&
+        words.every(w => fold(a.title + ' ' + a.excerpt + ' ' + a.category).includes(w)));
+      if (featuredRoot) featuredRoot.hidden = words.length > 0 || active !== groups[0];
+      insightsRoot.innerHTML = list.length ? list.map(a => `
         <article class="card">
           <div class="article-meta">
             <span class="article-cat">${a.category}</span>
@@ -158,16 +180,23 @@
           <p>${a.excerpt}</p>
           <a class="card-link" href="makale/${a.slug}">Yazıyı Oku</a>
         </article>
-      `).join('');
+      `).join('') : '<p>Aramanızla eşleşen yazı bulunamadı.</p>';
     }
-    filterBar.innerHTML = cats.map(c => `<button type="button" class="filter-btn${c === 'Tümü' ? ' active' : ''}" data-cat="${c}">${c}</button>`).join('');
-    filterBar.querySelectorAll('.filter-btn').forEach(btn => {
+    filterBar.innerHTML = groups.map((g, i) => {
+      const n = data.articles.filter(a => inGroup(a, g)).length;
+      return `<button type="button" class="konu-kutu${i ? '' : ' active'}" data-i="${i}" aria-pressed="${!i}"><strong>${g[0]}</strong><span>${n} yazı</span></button>`;
+    }).join('');
+    filterBar.querySelectorAll('.konu-kutu').forEach(btn => {
       btn.addEventListener('click', () => {
-        activeCat = btn.dataset.cat;
-        filterBar.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b === btn));
+        active = groups[btn.dataset.i];
+        filterBar.querySelectorAll('.konu-kutu').forEach(b => {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-pressed', b === btn);
+        });
         renderArticles();
       });
     });
+    search.addEventListener('input', renderArticles);
     renderArticles();
   }
 
