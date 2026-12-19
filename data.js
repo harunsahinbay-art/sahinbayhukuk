@@ -636,6 +636,20 @@ window.SITE_DATA = {
       featured: false,
       excerpt: "Mirasın reddi süresi 3 aydır. Süre ne zaman başlar, ret nereye yapılır, süre kaçarsa ne olur, borca batık mirasta durum nedir? Sade anlatım.",
       body: []
+    },
+    {
+      slug: "kidem-tazminati-tavani-2027",
+      title: "Kıdem Tazminatı Tavanı 2027: Ocak Beklenmeli mi?",
+      seoTitle: "Kıdem Tazminatı Tavanı 2027",
+      category: "İş Hukuku",
+      date: "19 Aralık 2026",
+      lastmod: "2026-12-19",
+      readTime: "7 dk okuma",
+      externalFile: true,
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Kıdem tazminatında hangi tarihin tavanı uygulanır? İhbar süresi, derhal fesih ve ocak ayını beklemenin riskleri, örnek hesaplarla sade anlatım.",
+      body: []
     }
   ],
   faqs: [
