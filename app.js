@@ -146,8 +146,8 @@
     const groups = [
       ['Tümü', null],
       ['İş Hukuku', ['İş Hukuku']],
-      ['İcra, Borçlar ve Sözleşmeler', ['İcra ve İflas Hukuku', 'Borçlar Hukuku', 'Sözleşmeler']],
-      ['Gayrimenkul ve İnşaat', ['Gayrimenkul ve Eşya', 'İnşaat ve Gayrimenkul']],
+      ['İcra, Borçlar ve Sözleşmeler', ['İcra ve İflas Hukuku', 'Borçlar Hukuku', 'Sözleşmeler', 'Tüketici Hukuku']],
+      ['Gayrimenkul, Kira ve İnşaat', ['Gayrimenkul ve Eşya', 'İnşaat ve Gayrimenkul', 'Kira Hukuku']],
       ['Aile ve Miras', ['Aile Hukuku', 'Miras Hukuku']],
       ['Ceza ve Yargılama', ['Ceza Hukuku', 'Yargılama']],
       ['Medya, KVKK ve Sağlık', ['Medya ve KVKK', 'Sağlık Hukuku']]
