@@ -44,7 +44,7 @@ window.SITE_DATA = {
       ],
       faqs: [
         { q: "Soruşturma aşamasında avukatla ifade vermenin önemi nedir?", a: "Soruşturma aşamasındaki ilk ifade ve delil talepleri, yargılamanın ilerleyen safhalarının çerçevesini doğrudan etkiler." },
-        { q: "Hangi suçlarda uzlaştırma uygulanır?", a: "CMK m. 253 kapsamında şikâyete bağlı suçlar ile kanunda açıkça sayılan belirli suçlarda uzlaştırma prosedürü uygulanır." }
+        { q: "Hangi suçlarda uzlaştırma uygulanır?", a: "CMK m. 253 kapsamında şikayete bağlı suçlar ile kanunda açıkça sayılan belirli suçlarda uzlaştırma prosedürü uygulanır." }
       ]
     },
     {
@@ -52,9 +52,9 @@ window.SITE_DATA = {
       name: "İcra ve İflas Hukuku",
       summary: "Alacak takibi, haciz ve faktoring süreçleri, iflas ve konkordato hukuku.",
       headline: "Alacak takibi ve cebri icra süreçlerinde planlı takip.",
-      intro: "İlâmlı ve ilâmsız icra takipleri, faktoring ve ticari alacakların tahsili, itiraz davaları ile iflas ve konkordato süreçlerinde hukuki danışmanlık verilmektedir.",
+      intro: "İlamlı ve ilamsız icra takipleri, faktoring ve ticari alacakların tahsili, itiraz davaları ile iflas ve konkordato süreçlerinde hukuki danışmanlık verilmektedir.",
       items: [
-        "İlâmlı, ilâmsız ve kambiyo senetlerine özgü takipler",
+        "İlamlı, ilamsız ve kambiyo senetlerine özgü takipler",
         "Ödeme emrine itiraz ve itirazın iptali davaları",
         "Haciz, kıymet takdiri ve satış süreçleri",
         "Menfi tespit ve istirdat davaları",
@@ -62,7 +62,7 @@ window.SITE_DATA = {
       ],
       faqs: [
         { q: "Ödeme emrine itiraz süresi kaç gündür?", a: "Genel haciz yoluyla takipte ödeme emrinin tebliğinden itibaren 7 gün, kambiyo senetlerine özgü takipte ise icra mahkemesine başvuru süresi 5 gündür." },
-        { q: "İcra işlemine karşı şikâyet nereye yapılır?", a: "İİK m. 16 uyarınca icra dairesinin kanuna aykırı işlemlerine karşı, kural olarak öğrenme tarihinden itibaren 7 gün içinde icra mahkemesine şikâyet yoluna gidilir." }
+        { q: "İcra işlemine karşı şikayet nereye yapılır?", a: "İİK m. 16 uyarınca icra dairesinin kanuna aykırı işlemlerine karşı, kural olarak öğrenme tarihinden itibaren 7 gün içinde icra mahkemesine şikayet yoluna gidilir." }
       ]
     },
     {
@@ -80,7 +80,7 @@ window.SITE_DATA = {
       ],
       faqs: [
         { q: "Kira davalarında arabuluculuk zorunlu mudur?", a: "Evet. İcra yoluyla tahliye istisnası hariç, kira ilişkisinden doğan uyuşmazlıklarda dava şartı arabuluculuk uygulanmaktadır." },
-        { q: "Site genel kurul kararlarının iptali için süre nedir?", a: "Kat Mülkiyeti Kanunu m. 33 uyarınca toplantıya katılanlar karar tarihinden itibaren 1 ay, katılmayanlar öğrenme tarihinden itibaren 1 ay ve her hâlde 6 ay içinde dava açabilir." }
+        { q: "Site genel kurul kararlarının iptali için süre nedir?", a: "Kat Mülkiyeti Kanunu m. 33 uyarınca toplantıya katılanlar karar tarihinden itibaren 1 ay, katılmayanlar öğrenme tarihinden itibaren 1 ay ve her halde 6 ay içinde dava açabilir." }
       ]
     },
     {
@@ -92,13 +92,13 @@ window.SITE_DATA = {
       items: [
         "Yapım, yönetmen, oyuncu ve ekip sözleşmeleri",
         "FSEK kapsamında telif ve mali hak devirleri",
-        "Mekân, kullanım ve çekim izinlerinin düzenlenmesi",
+        "Mekan, kullanım ve çekim izinlerinin düzenlenmesi",
         "Reklam ve sosyal medya mevzuatına uyum",
         "Ticari marka tescil ve koruma süreçleri"
       ],
       faqs: [
         { q: "Yapım sözleşmelerinde telif devri nasıl düzenlenmelidir?", a: "FSEK m. 52 gereğince mali hakların devri yazılı olmalı ve devredilen haklar (işleme, çoğaltma, yayma, umuma iletim vb.) tek tek açıkça belirtilmelidir." },
-        { q: "Reklam çekimlerinde mekân ve kişi izinleri neden önemlidir?", a: "Yazılı muvafakat ve kullanım süresi/mecrası tanımlanmadığında yayın sonrası tazminat ve yayının durdurulması riskleri doğabilir." }
+        { q: "Reklam çekimlerinde mekan ve kişi izinleri neden önemlidir?", a: "Yazılı muvafakat ve kullanım süresi/mecrası tanımlanmadığında yayın sonrası tazminat ve yayının durdurulması riskleri doğabilir." }
       ]
     },
     {
@@ -115,7 +115,7 @@ window.SITE_DATA = {
         "Aile ve miras hukukundan doğan uyuşmazlıklar"
       ],
       faqs: [
-        { q: "Tüketici uyuşmazlıklarında hangi merci görevlidir?", a: "Uyuşmazlık bedeline göre her yıl güncellenen parasal sınırlar dâhilinde Tüketici Hakem Heyetleri, sınırın üzerindeki uyuşmazlıklarda ise zorunlu arabuluculuk sonrası Tüketici Mahkemeleri görevlidir." },
+        { q: "Tüketici uyuşmazlıklarında hangi merci görevlidir?", a: "Uyuşmazlık bedeline göre her yıl güncellenen parasal sınırlar dahilinde Tüketici Hakem Heyetleri, sınırın üzerindeki uyuşmazlıklarda ise zorunlu arabuluculuk sonrası Tüketici Mahkemeleri görevlidir." },
         { q: "İmzalanmadan önce sözleşme incelemesi yapılabilir mi?", a: "Evet. Cezai şart, fesih, yetki ve sorumluluk hükümlerinin imza öncesinde gözden geçirilmesi olası uyuşmazlık risklerini azaltır." }
       ]
     }
@@ -136,7 +136,7 @@ window.SITE_DATA = {
           heading: "1. Sosyal Medyada Kişilik Hakkı ve Kişisel Veri Kavramı",
           paragraphs: [
             "Sosyal medya platformları, kullanıcıların fotoğraf, ses, görüş, meslek, konum ve gündelik yaşam bilgilerini geniş kitlelerle paylaşmasını kolaylaştırmış; ancak aynı hız, izinsiz paylaşım, kopyalama ve etiketleme yoluyla kişilik hakkı ihlallerini de yaygınlaştırmıştır.",
-            "Türk hukukunda kişilik hakkı, kişinin maddi ve manevi değerleri üzerindeki mutlak hakkını ifade eder. Anayasa m. 20/1 özel hayatın ve aile hayatının gizliliğini, m. 22 haberleşmenin gizliliğini güvence altına alır. Türk Medeni Kanunu (TMK) m. 24 kişilik hakkına saldırıya karşı hâkimden koruma talep etme imkânı tanırken; Türk Borçlar Kanunu (TBK) m. 49 vd. haksız fiil tazminat davalarının dayanağını oluşturur ve TBK m. 27 kişilik haklarına aykırı sözleşmeleri kesin hükümsüz sayar.",
+            "Türk hukukunda kişilik hakkı, kişinin maddi ve manevi değerleri üzerindeki mutlak hakkını ifade eder. Anayasa m. 20/1 özel hayatın ve aile hayatının gizliliğini, m. 22 haberleşmenin gizliliğini güvence altına alır. Türk Medeni Kanunu (TMK) m. 24 kişilik hakkına saldırıya karşı hakimden koruma talep etme imkanı tanırken; Türk Borçlar Kanunu (TBK) m. 49 vd. haksız fiil tazminat davalarının dayanağını oluşturur ve TBK m. 27 kişilik haklarına aykırı sözleşmeleri kesin hükümsüz sayar.",
             "Kişisel veri ise bir gerçek kişinin şahsi, ailevi veya mesleki özelliklerini belirlenebilir kılan her türlü bilgidir. 2010 yılında Anayasa m. 20/3'e eklenen hükümle kişisel verilerin korunması anayasal hak statüsü kazanmış; 2016 yılında yürürlüğe giren 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ile usul ve esaslar ayrıntılı biçimde düzenlenmiştir."
           ],
           list: [
@@ -148,12 +148,12 @@ window.SITE_DATA = {
           heading: "2. Avrupa Birliği Düzenlemeleri ve Sosyal Ağlarda 'Ailevi İstisna'",
           paragraphs: [
             "Kişisel verilerin korunmasında uluslararası çerçeveyi 95/46/EC sayılı Veri Koruma Direktifi, 2002/58/EC sayılı E-Gizlilik Direktifi (özellikle çerezler için açık bilgilendirme ve onay şartı getiren 2009/136/EC değişikliği) ve günümüzde Genel Veri Koruma Tüzüğü (GDPR) belirlemektedir. Bu düzenlemeler yalnızca işletmesi AB içinde olan platformları değil, çerez ve izleme araçlarıyla kullanıcı verisi işleyen sınır ötesi platformları da kapsayacak genişlikte yorumlanmıştır.",
-            "29. Madde Veri Koruma Grubu'nun çevrimiçi sosyal ağlara ilişkin 5/2009 sayılı Tavsiye Raporu, sosyal medya kullanıcılarının yalnızca kişisel ve ailevi amaçlı paylaşımlarını veri sorumlusu yükümlülüklerinin dışında tutan 'ailevi istisna'yı tanımlar. Ancak uygulamada bu istisna üç hâlde ortadan kalkar:"
+            "29. Madde Veri Koruma Grubu'nun çevrimiçi sosyal ağlara ilişkin 5/2009 sayılı Tavsiye Raporu, sosyal medya kullanıcılarının yalnızca kişisel ve ailevi amaçlı paylaşımlarını veri sorumlusu yükümlülüklerinin dışında tutan 'ailevi istisna'yı tanımlar. Ancak uygulamada bu istisna üç halde ortadan kalkar:"
           ],
           list: [
             "Ticari, kurumsal veya politik kullanım: Hesap bir şirket, marka, bağış kampanyası veya ticari tanıtım amacıyla kullanılıyorsa ailevi istisna uygulanmaz.",
             "Kamuya açık ve geniş erişimli hesaplar: Özellikle kamuya mal olmuş kişilerin veya herkese açık biçimde geniş kitlelere yayın yapan hesapların paylaşımlarında veri sorumluluğu doğabilir.",
-            "Üçüncü kişiye ait hassas veriler: Ailevi nitelikte görünen bir paylaşımda dahi üçüncü bir kişinin sağlık, inanç veya özel hayatına ilişkin verilerinin izinsiz ifşası hâlinde medeni ve cezai sorumluluk gündeme gelir."
+            "Üçüncü kişiye ait hassas veriler: Ailevi nitelikte görünen bir paylaşımda dahi üçüncü bir kişinin sağlık, inanç veya özel hayatına ilişkin verilerinin izinsiz ifşası halinde medeni ve cezai sorumluluk gündeme gelir."
           ]
         },
         {
@@ -171,7 +171,7 @@ window.SITE_DATA = {
           heading: "4. Opt-in ve Opt-out Rıza Modelleri",
           paragraphs: [
             "Dijital platformlarda ve reklam hukukunda rızanın alınış biçimi iki temel modele ayrılır. Opt-in modelinde veri işleme başlamadan önce kullanıcının aktif ve olumlu bir onay beyanı (örneğin işaretlenmemiş bir onay kutusunu kendisinin işaretlemesi) gerekir. Opt-out modelinde ise kullanıcının rıza gösterdiği varsayılır ve veri işleme başlatılır; kullanıcı istemiyorsa sonradan aktif biçimde itiraz ederek işlemi durdurmak zorundadır.",
-            "Özellikle istenmeyen ticari e-postalar, doğrudan pazarlama, reklam hedeflemesi ve hassas verilerin işlenmesi bakımından çağdaş veri koruma hukuku ve KVKK açıkça opt-in (önceden aktif onay) sistemini esas almakta; ayrıca kullanıcıya istediği anda ücretsiz olarak pazarlama iletilerini reddetme (opt-out) imkânı sunulmasını zorunlu kılmaktadır."
+            "Özellikle istenmeyen ticari e-postalar, doğrudan pazarlama, reklam hedeflemesi ve hassas verilerin işlenmesi bakımından çağdaş veri koruma hukuku ve KVKK açıkça opt-in (önceden aktif onay) sistemini esas almakta; ayrıca kullanıcıya istediği anda ücretsiz olarak pazarlama iletilerini reddetme (opt-out) imkanı sunulmasını zorunlu kılmaktadır."
           ]
         },
         {
@@ -182,7 +182,7 @@ window.SITE_DATA = {
           list: [
             "Aydınlatma ve açık rızayı ayırın: Üyelik veya hizmet sözleşmesinin içine gömülü, genel ve ön-işaretli onay metinleri KVKK anlamında geçerli açık rıza sayılmaz.",
             "Etiketleme ve görsel kullanımında izin alın: Üçüncü kişilerin yüzünün veya özel bilgilerinin yer aldığı içeriklerin ticari/tanıtım amaçlı paylaşımında yazılı muvafakat alınmalıdır.",
-            "İhlal hâlinde hızlı başvuru yolları: İzinsiz paylaşım durumunda veri sorumlusuna başvuru, KVKK şikâyeti, TMK m. 24–25 kapsamında saldırının durdurulması ve tazminat davası ile şartları varsa TCK m. 134–136 kapsamında savcılık başvurusu birlikte değerlendirilmelidir."
+            "İhlal halinde hızlı başvuru yolları: İzinsiz paylaşım durumunda veri sorumlusuna başvuru, KVKK şikayeti, TMK m. 24–25 kapsamında saldırının durdurulması ve tazminat davası ile şartları varsa TCK m. 134–136 kapsamında savcılık başvurusu birlikte değerlendirilmelidir."
           ]
         }
       ]
@@ -202,31 +202,31 @@ window.SITE_DATA = {
           heading: "1. Yüklenicinin Teslim Borcunda Temerrüde Düşmesinin Şartları",
           paragraphs: [
             "Arsa payı karşılığı inşaat sözleşmeleri, yüklenicinin bağımsız bölüm inşa edip teslim etme borcu karşılığında arsa sahibinin belirli arsa paylarını devretmeyi üstlendiği karma nitelikli sözleşmelerdir. Türk Borçlar Kanunu'nun eser sözleşmesine ilişkin maddelerinde (TBK m. 470–486) teslimde temerrüde dair özel bir düzenleme bulunmadığından, borçlu temerrüdüne ilişkin genel hükümler (TBK m. 117–126) kıyasen uygulanır.",
-            "Yüklenicinin teslim borcunda temerrüde düşmesi için dört şartın birlikte gerçekleşmesi gerekir: teslim borcunun muaccel (vadesi gelmiş) olması, gecikmeye rağmen inşaatın tamamlanmasının hâlen mümkün bulunması, eserin henüz teslim edilmemiş olması ve sözleşmede kesin vade kararlaştırılmamışsa arsa sahibinin yükleniciye ihtarda bulunması. Sözleşmede esas teslim süresine ek olarak bir opsiyon süresi öngörülmüşse, gecikme süresi bu opsiyonun bitiminden itibaren hesaplanır."
+            "Yüklenicinin teslim borcunda temerrüde düşmesi için dört şartın birlikte gerçekleşmesi gerekir: teslim borcunun muaccel (vadesi gelmiş) olması, gecikmeye rağmen inşaatın tamamlanmasının halen mümkün bulunması, eserin henüz teslim edilmemiş olması ve sözleşmede kesin vade kararlaştırılmamışsa arsa sahibinin yükleniciye ihtarda bulunması. Sözleşmede esas teslim süresine ek olarak bir opsiyon süresi öngörülmüşse, gecikme süresi bu opsiyonun bitiminden itibaren hesaplanır."
           ]
         },
         {
-          heading: "2. Gecikme Tazminatı: Fiilî Zarar, Kira Kaybı ve Zamanaşımı",
+          heading: "2. Gecikme Tazminatı: Fiili Zarar, Kira Kaybı ve Zamanaşımı",
           paragraphs: [
             "Yüklenici temerrüde düştüğünde arsa sahibi aynen ifayı beklerken TBK m. 118 uyarınca gecikme tazminatı talep edebilir. Bunun için yüklenicinin gecikmede kusurlu olması (kusursuzluğunu ispat yükü yüklenicidedir), arsa sahibinin zarara uğraması ve gecikme ile zarar arasında uygun illiyet bağı bulunması gerekir. Arsa sahibi, inşaat geç teslim edilmiş olsa da henüz hiç teslim edilmemiş olsa da gecikme tazminatı davası açabilir.",
-            "Gecikme tazminatı iki kalemden oluşur: fiilî zarar (inşaat zamanında bitmediği için arsa sahibinin kendi dairesine geçemeyip fazladan ödediği kira, üçüncü kişilere ödenen cezai şart, ek masraflar) ve yoksun kalınan kazanç (bağımsız bölümlerin zamanında teslim edilmemesi nedeniyle mahrum kalınan rayiç kira geliri veya fırsat kaybı).",
-            "Gecikme tazminatı aynen ifaya bağlı bir alacak olduğundan, eser sözleşmesinin zamanaşımına tabidir: yüklenicinin hafif kusurunda 5 yıl, ağır kusur veya kastı hâlinde 10 yıllık zamanaşımı uygulanır."
+            "Gecikme tazminatı iki kalemden oluşur: fiili zarar (inşaat zamanında bitmediği için arsa sahibinin kendi dairesine geçemeyip fazladan ödediği kira, üçüncü kişilere ödenen cezai şart, ek masraflar) ve yoksun kalınan kazanç (bağımsız bölümlerin zamanında teslim edilmemesi nedeniyle mahrum kalınan rayiç kira geliri veya fırsat kaybı).",
+            "Gecikme tazminatı aynen ifaya bağlı bir alacak olduğundan, eser sözleşmesinin zamanaşımına tabidir: yüklenicinin hafif kusurunda 5 yıl, ağır kusur veya kastı halinde 10 yıllık zamanaşımı uygulanır."
           ]
         },
         {
           heading: "3. Seçimlik Haklar ve Ek Süre (Mehil) Verilmesi",
           paragraphs: [
             "Arsa sahibi yalnızca gecikme tazminatıyla yetinmek zorunda değildir; TBK m. 123 uyarınca yükleniciye uygun bir ek süre tanıyarak (veya mahkemeden süre tayin ettirerek) aynen ifadan vazgeçip müspet zararın tazminini ya da sözleşmeden dönüp menfi zararın tazminini seçebilir. Ek süre açık ve net olmalı; 'uygun bir zamanda teslim ediniz' gibi belirsiz ifadeler kullanılmamalıdır. Şekil şartı olmasa da ispat kolaylığı açısından noter ihtarnamesi tercih edilir. Ek süre boyunca yüklenicinin temerrüdü ve gecikme zararından sorumluluğu devam eder.",
-            "TBK m. 124 uyarınca üç istisna hâlinde ek süre verilmesine gerek kalmadan seçimlik haklar kullanılabilir:"
+            "TBK m. 124 uyarınca üç istisna halinde ek süre verilmesine gerek kalmadan seçimlik haklar kullanılabilir:"
           ],
           list: [
             "Yüklenicinin tutumundan ek sürenin yararsız olacağının anlaşılması (örneğin şantiyeyi terk etmesi, işi açıkça reddetmesi veya teslim tarihine rağmen inşaata hiç başlamamış olması).",
-            "Gecikmiş ifanın arsa sahibi açısından artık faydasız hâle gelmesi.",
+            "Gecikmiş ifanın arsa sahibi açısından artık faydasız hale gelmesi.",
             "Sözleşmede teslim tarihinin 'en geç', 'mutlaka' gibi ifadelerle kesin vade olarak kararlaştırılmış olması."
           ],
           callout: {
             title: "Uygulamada Sık Yapılan Hata",
-            text: "Ek sürenin bitiminde aynen ifadan vazgeçip müspet zarar veya dönme seçeneğine geçecek olan arsa sahibi, bu tercihini derhâl ve açık biçimde bildirmelidir. 'Sözleşmeden dönülerek müspet zararların istenmesi' gibi birbiriyle çelişen ifadeler dava aşamasında ciddi hak kayıplarına yol açmaktadır."
+            text: "Ek sürenin bitiminde aynen ifadan vazgeçip müspet zarar veya dönme seçeneğine geçecek olan arsa sahibi, bu tercihini derhal ve açık biçimde bildirmelidir. 'Sözleşmeden dönülerek müspet zararların istenmesi' gibi birbiriyle çelişen ifadeler dava aşamasında ciddi hak kayıplarına yol açmaktadır."
           }
         },
         {
@@ -273,7 +273,7 @@ window.SITE_DATA = {
           ],
           callout: {
             title: "Daire Alıcıları İçin Kritik Uyarı",
-            text: "Devam eden bir kat karşılığı inşaat projesinden müteahhitten veya müteahhitten almış bir aracıdan tapu devri yaparken, yalnızca tapunun temiz görünmesine güvenmek yeterli değildir. Arsa sahibi ile yapılan inşaat sözleşmesi, yapı ruhsatı, inşaatın fiilî tamamlanma oranı ve arsa sahibinin muvafakati mutlaka önceden incelenmelidir."
+            text: "Devam eden bir kat karşılığı inşaat projesinden müteahhitten veya müteahhitten almış bir aracıdan tapu devri yaparken, yalnızca tapunun temiz görünmesine güvenmek yeterli değildir. Arsa sahibi ile yapılan inşaat sözleşmesi, yapı ruhsatı, inşaatın fiili tamamlanma oranı ve arsa sahibinin muvafakati mutlaka önceden incelenmelidir."
           }
         },
         {
@@ -282,16 +282,16 @@ window.SITE_DATA = {
             "Yüklenicinin temerrüdü nedeniyle sözleşmeden dönüldüğünde iadenin hukuki niteliği ve zamanaşımı konusunda öğretide dört temel görüş öne çıkmaktadır:"
           ],
           list: [
-            "Sebepsiz zenginleşme (klâsik dönme) görüşü: Dönme beyanıyla sözleşme geçmişe etkili olarak sona erer; ifa edilmiş edimler hukuki sebepten yoksun kalır ve TBK m. 79–80 uyarınca sebepsiz zenginleşme davasıyla geri istenir. Zamanaşımı TBK m. 82 gereği dönme beyanının ulaştığı tarihten itibaren 2 yıldır; talep nisbi olduğundan üçüncü kişilere yöneltilemez.",
+            "Sebepsiz zenginleşme (klasik dönme) görüşü: Dönme beyanıyla sözleşme geçmişe etkili olarak sona erer; ifa edilmiş edimler hukuki sebepten yoksun kalır ve TBK m. 79–80 uyarınca sebepsiz zenginleşme davasıyla geri istenir. Zamanaşımı TBK m. 82 gereği dönme beyanının ulaştığı tarihten itibaren 2 yıldır; talep nisbi olduğundan üçüncü kişilere yöneltilemez.",
             "Kanuni borç ilişkisi görüşü: Borçlandırıcı işlem geçmişe etkili kalksa da tasarruf işlemleri doğrudan etkilenmez; iade borcu TBK m. 125'ten doğan kanuni bir borç ilişkisidir. Zamanaşımı TBK m. 146 gereği 10 yıldır ve talep yine nisbi nitelik taşır.",
-            "Aynî etkili dönme (istihkak) görüşü: Dönme ile hem borçlandırıcı işlem hem tasarruf işlemi geçmişe etkili ortadan kalkar. Taşınmaz tescili TMK m. 1024 uyarınca yolsuz hâle gelir ve TMK m. 1025 gereği tapu iptali ve tescil davası açılır. Aynî hakka dayandığı için zamanaşımına tabi değildir.",
+            "Ayni etkili dönme (istihkak) görüşü: Dönme ile hem borçlandırıcı işlem hem tasarruf işlemi geçmişe etkili ortadan kalkar. Taşınmaz tescili TMK m. 1024 uyarınca yolsuz hale gelir ve TMK m. 1025 gereği tapu iptali ve tescil davası açılır. Ayni hakka dayandığı için zamanaşımına tabi değildir.",
             "Yeni dönme (dönüşüm) görüşü: Sözleşme ortadan kalkmaz, bir tasfiye ilişkisine dönüşür. Tescil kendiliğinden yolsuz olmaz; uzlaşma olmazsa TMK m. 716 uyarınca hükmen tescil istenir (10 yıl zamanaşımı) ve iade anına kadar malikten iktisap eden üçüncü kişinin kazanımı korunur."
           ]
         },
         {
           heading: "4. Değerlendirme ve Uygulama Sonucu",
           paragraphs: [
-            "Yargıtay'ın yerleşik kararları, sonuçları itibarıyla aynî etkili dönme görüşüyle örtüşmektedir. Sözleşmeden geriye etkili dönüldüğünde, inşaat tamamlanmadığı için hak edilmemiş avans tapuların arsa sahibine iadesi ve üçüncü kişiler üzerindeki yolsuz tescillerin iptali yoluna gidilmektedir.",
+            "Yargıtay'ın yerleşik kararları, sonuçları itibarıyla ayni etkili dönme görüşüyle örtüşmektedir. Sözleşmeden geriye etkili dönüldüğünde, inşaat tamamlanmadığı için hak edilmemiş avans tapuların arsa sahibine iadesi ve üçüncü kişiler üzerindeki yolsuz tescillerin iptali yoluna gidilmektedir.",
             "Hem arsa sahipleri hem de projeden konut edinen alıcılar bakımından bu riskin yönetimi, sözleşmede aşamalı tapu devri (hakedişe bağlı devir) öngörülmesi ve alıcıların ödeme planını inşaatın gerçek ilerleme seviyesine bağlamasıyla mümkündür."
           ]
         }
@@ -306,27 +306,27 @@ window.SITE_DATA = {
       externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
-      excerpt: "TMK m. 855, 873/3 ve 889 kapsamında birden fazla taşınmaz üzerinde ipotek kurulması, bölünme veya üçüncü kişiye devir hâlinde rehin yükünün dağıtımı ve icra takibinde satış sırası.",
+      excerpt: "TMK m. 855, 873/3 ve 889 kapsamında birden fazla taşınmaz üzerinde ipotek kurulması, bölünme veya üçüncü kişiye devir halinde rehin yükünün dağıtımı ve icra takibinde satış sırası.",
       sections: [
         {
           heading: "1. Temel Kural: Teminatın Bölünmesi ve Toplu Rehin İstisnası",
           paragraphs: [
             "Türk Medeni Kanunu (TMK m. 855), tek bir alacağın bölünmeksizin birden çok taşınmazla teminat altına alınmasına olanak tanır. Burada 'alacağın bütünlüğü' korunmakla birlikte, kural olarak 'rehnin bölünmezliği' ilkesi terk edilmiş ve rehin yükünün taşınmazlar arasında paylaştırılması (teminatın bölünmesi) esas alınmıştır. Yani her taşınmaz, alacağın yalnızca belirli bir bölümünü güvence altına alır ve taşınmaz sayısı kadar ayrı rehin hakkı doğar.",
-            "Buna karşılık iki istisnai hâlde teminat bölünmeksizin her taşınmazın borcun tamamından sorumlu olduğu 'toplu rehin' kurulabilir: (1) taşınmazların tamamının aynı malike ait olması veya (2) taşınmazlar farklı maliklere aitse bu maliklerin borçtan müştereken ve müteselsilen sorumlu bulunmaları. Alman ve Fransız hukukları taraflara serbest seçim hakkı tanırken, İsviçre-Türk hukuku yalnızca bu iki şart gerçekleştiğinde toplu rehne izin verir."
+            "Buna karşılık iki istisnai halde teminat bölünmeksizin her taşınmazın borcun tamamından sorumlu olduğu 'toplu rehin' kurulabilir: (1) taşınmazların tamamının aynı malike ait olması veya (2) taşınmazlar farklı maliklere aitse bu maliklerin borçtan müştereken ve müteselsilen sorumlu bulunmaları. Alman ve Fransız hukukları taraflara serbest seçim hakkı tanırken, İsviçre-Türk hukuku yalnızca bu iki şart gerçekleştiğinde toplu rehne izin verir."
           ]
         },
         {
           heading: "2. Toplu Rehnin Hukuki Sonuçları ve Alacaklı–Borçlu Dengesi",
           paragraphs: [
             "Toplu rehinde birden fazla taşınmaz üzerinde tek bir rehin hakkı mevcuttur. Bu tekliğin üç önemli sonucu vardır: alacaklı alacağının tamamını tahsil edinceye kadar tüm taşınmazlara başvurabilir; tek bir taşınmazın satışıyla borç kapandığında diğer taşınmazlar üzerindeki rehin sona erer; alacaklı tek olan rehin hakkını taşınmazlara bölerek farklı kişilere ayrı ayrı devredemez ve tüm taşınmazlarda aynı rehin türünün (örneğin ipotek) kurulması gerekir.",
-            "Teminatın bölünmesinde malik, taşınmazın rehinle yüklenmeyen kalan değeri üzerinden yeni kredi temin edebilirken; toplu rehinde tüm taşınmazlar borcun tamamıyla yüklendiğinden malikin kredi imkânı daralır. Buna karşılık alacaklı, taşınmazlardan birinin değer kaybetmesi riskine karşı çok güçlü bir koruma elde eder."
+            "Teminatın bölünmesinde malik, taşınmazın rehinle yüklenmeyen kalan değeri üzerinden yeni kredi temin edebilirken; toplu rehinde tüm taşınmazlar borcun tamamıyla yüklendiğinden malikin kredi imkanı daralır. Buna karşılık alacaklı, taşınmazlardan birinin değer kaybetmesi riskine karşı çok güçlü bir koruma elde eder."
           ]
         },
         {
           heading: "3. Taşınmazın Sonradan Bölünmesi veya Üçüncü Kişiye Devri (TMK m. 889)",
           paragraphs: [
             "Toplu rehin kurulduktan sonra rehinli taşınmazın parsellenmesi (bölünmesi), bir parçasının ayrılması veya aynı malike ait rehinli taşınmazlardan birinin üçüncü kişiye devredilmesi önemli sonuçlar doğurur. TMK m. 889 uyarınca, ayrılan parçanın değeri toplam değerin 1/20'sinden azsa ve buna orantılı ödeme yapılmışsa ya da kalan kısım yeterli teminat oluşturuyorsa alacaklı ayrılan parça üzerindeki rehni kaldırmaktan kaçınamaz.",
-            "Rehinli taşınmazlardan birinin üçüncü kişiye devredilmesi hâlinde, devralan borçtan müteselsilen sorumlu olmayı kabul etmedikçe toplu rehin şartı ortadan kalkar ve teminatın bölünmesi kuralına geçilir. Paylaştırmada öncelik tarafların anlaşmasındadır; anlaşma yoksa tapu müdürü rehin yükünü taşınmazların değerleri oranında paylaştırır."
+            "Rehinli taşınmazlardan birinin üçüncü kişiye devredilmesi halinde, devralan borçtan müteselsilen sorumlu olmayı kabul etmedikçe toplu rehin şartı ortadan kalkar ve teminatın bölünmesi kuralına geçilir. Paylaştırmada öncelik tarafların anlaşmasındadır; anlaşma yoksa tapu müdürü rehin yükünü taşınmazların değerleri oranında paylaştırır."
           ],
           list: [
             "İtiraz süresi: Tapu müdürünün yaptığı rehin yükü paylaştırmasına ilgililer 30 gün içinde itiraz edebilir; kesinleşen mahkeme kararına göre işlem tamamlanır.",
@@ -360,26 +360,26 @@ window.SITE_DATA = {
       externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
-      excerpt: "Birden fazla kişinin aynı zarardan sorumlu olması hâlinde 6098 sayılı TBK'nın getirdiği tek çatı düzeni, ortak kusur ve çeşitli sebeplerle sorumluluk, dış ilişkide savunmalar ve iç ilişkide rücu paylaşımı.",
+      excerpt: "Birden fazla kişinin aynı zarardan sorumlu olması halinde 6098 sayılı TBK'nın getirdiği tek çatı düzeni, ortak kusur ve çeşitli sebeplerle sorumluluk, dış ilişkide savunmalar ve iç ilişkide rücu paylaşımı.",
       sections: [
         {
           heading: "1. Müteselsil Borçluluğun Hukuki Niteliği: Teklik ve Çokluk Görüşleri",
           paragraphs: [
             "Haksız fiil sonucu doğan bir zarardan birden fazla kişi sorumluysa (TBK m. 49, 61, 62), zarar gören kişi tazminatın tamamını bu sorumlulardan dilediği birinden, birkaçından veya hepsinden talep edebilir. Borçlulardan birinin yaptığı ödeme ölçüsünde diğer borçlular da borçtan kurtulur.",
-            "Öğretide müteselsil borçluluğu açıklayan iki temel görüş vardır: Teklik görüşü borcun konusunda birlik ve karşılıklı temsil fikrine dayanırken; Türk-İsviçre hukukunda hâkim olan çokluk görüşü, alacaklı ile her bir borçlu arasında aynı ifa amacına bağlı, ancak birbirinden bağımsız ayrı borç ilişkileri bulunduğunu kabul eder. 6098 sayılı TBK ağırlıklı olarak çokluk görüşünü benimsemiş (örneğin şahsi ve ortak def'iler m. 164, borcun bireysel sona ermesi m. 166/2), ancak zamanaşımının bir borçluya karşı kesilmesinin diğerlerine sirayeti (m. 155/1) ve ifanın diğer borçluları kurtarması (m. 166/1) yönünden teklik görüşüne yaklaşan kurallara da yer vermiştir."
+            "Öğretide müteselsil borçluluğu açıklayan iki temel görüş vardır: Teklik görüşü borcun konusunda birlik ve karşılıklı temsil fikrine dayanırken; Türk-İsviçre hukukunda hakim olan çokluk görüşü, alacaklı ile her bir borçlu arasında aynı ifa amacına bağlı, ancak birbirinden bağımsız ayrı borç ilişkileri bulunduğunu kabul eder. 6098 sayılı TBK ağırlıklı olarak çokluk görüşünü benimsemiş (örneğin şahsi ve ortak def'iler m. 164, borcun bireysel sona ermesi m. 166/2), ancak zamanaşımının bir borçluya karşı kesilmesinin diğerlerine sirayeti (m. 155/1) ve ifanın diğer borçluları kurtarması (m. 166/1) yönünden teklik görüşüne yaklaşan kurallara da yer vermiştir."
           ]
         },
         {
           heading: "2. Eski Borçlar Kanunu'ndaki Ayrımın Kaldırılması (TBK m. 61)",
           paragraphs: [
             "818 sayılı eski Borçlar Kanunu, ortak kusurla zarara sebep olanlar için 'tam teselsül' (m. 50), farklı hukuki sebeplerle aynı zarardan sorumlu olanlar için 'eksik teselsül' (m. 51) ayrımı yapmaktaydı. Bu sistemde hafif kusurlu bir yardımcı failin ağır kusurlu asıl faille aynı tazminat yükü altında kalması ve rücu oranlarının belirsizliği uygulamada ciddi hakkaniyet sorunları doğuruyordu.",
-            "6098 sayılı TBK m. 61 bu ikili ayrımı kaldırarak iki hâli tek maddede birleştirmiştir: 'Birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanır.'"
+            "6098 sayılı TBK m. 61 bu ikili ayrımı kaldırarak iki hali tek maddede birleştirmiştir: 'Birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanır.'"
           ]
         },
         {
           heading: "3. Birlikte Zarara Sebebiyet Verme ve Çeşitli Sebeplerle Sorumluluk",
           paragraphs: [
-            "Birlikte zarara sebebiyet verme (ortak kusur), yalnızca ortak kastla değil ortak ihmalle de gerçekleşebilir. Birden fazla kişinin tedbirsiz davranışları veya ortak iradeyle hareket etmeleri sonucu tek bir zarar doğduğunda TBK m. 61 uygulanır. Buna karşılık birbirinden tamamen habersiz iki kişinin bağımsız eylemleriyle aynı zararın doğması veya bir kişinin haksız fiil sorumluluğu ile diğerinin kusursuz sorumluluğunun (örneğin çalışan ile adam çalıştıranın sorumluluğu) birleşmesi hâlinde 'çeşitli sebeplerle sorumluluk' ve 'taleplerin yarışması' söz konusu olur.",
+            "Birlikte zarara sebebiyet verme (ortak kusur), yalnızca ortak kastla değil ortak ihmalle de gerçekleşebilir. Birden fazla kişinin tedbirsiz davranışları veya ortak iradeyle hareket etmeleri sonucu tek bir zarar doğduğunda TBK m. 61 uygulanır. Buna karşılık birbirinden tamamen habersiz iki kişinin bağımsız eylemleriyle aynı zararın doğması veya bir kişinin haksız fiil sorumluluğu ile diğerinin kusursuz sorumluluğunun (örneğin çalışan ile adam çalıştıranın sorumluluğu) birleşmesi halinde 'çeşitli sebeplerle sorumluluk' ve 'taleplerin yarışması' söz konusu olur.",
             "Taleplerin yarışmasında amaç zarar görenin zenginleşmesi değil, tek bir zararın eksiksiz giderilmesidir ('tek zarar, tek tazminat' ilkesi)."
           ]
         },
@@ -424,12 +424,12 @@ window.SITE_DATA = {
         {
           heading: "2. İhtiyati Tedbirin Şartları ve Sebepleri (HMK m. 389)",
           paragraphs: [
-            "İhtiyati tedbir kararı verilebilmesi için iki temel unsurun yaklaşık ispat ölçüsünde ortaya konması gerekir: (1) ihtiyati tedbire esas olan uyuşmazlık konusu bir hakkın varlığı ve (2) ihtiyati tedbir sebebinin (gecikmesinde tehlike bulunan hâlin) varlığı. HMK m. 389 uyarınca tedbir sebepleri üç görünümde ortaya çıkar:"
+            "İhtiyati tedbir kararı verilebilmesi için iki temel unsurun yaklaşık ispat ölçüsünde ortaya konması gerekir: (1) ihtiyati tedbire esas olan uyuşmazlık konusu bir hakkın varlığı ve (2) ihtiyati tedbir sebebinin (gecikmesinde tehlike bulunan halin) varlığı. HMK m. 389 uyarınca tedbir sebepleri üç görünümde ortaya çıkar:"
           ],
           list: [
-            "Mevcut durumda değişme tehlikesi: Dava konusu malın devredilmesi, bozulması, aşırı kullanımla değer kaybetmesi veya üzerinde başka haklar kurulması nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacak ya da imkânsızlaşacak olması.",
+            "Mevcut durumda değişme tehlikesi: Dava konusu malın devredilmesi, bozulması, aşırı kullanımla değer kaybetmesi veya üzerinde başka haklar kurulması nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacak ya da imkansızlaşacak olması.",
             "Nihai hak kaybı riski: Yargılamanın uzaması yüzünden kesin vadeli veya zamana bağlı bir menfaatin dava sonunda artık elde edilemeyecek olması.",
-            "Hak sahibinin zaruret hâli: Asıl davanın sonucunu beklemenin hak sahibinin asgari geçimini veya zorunlu faaliyetini ciddi biçimde tehlikeye sokması (örneğin nafaka ihtiyacı, işten ayrılan işçinin çalışma belgesine acil ihtiyacı veya geçimini tek aracıyla sağlayan kişinin aracının alıkonulması)."
+            "Hak sahibinin zaruret hali: Asıl davanın sonucunu beklemenin hak sahibinin asgari geçimini veya zorunlu faaliyetini ciddi biçimde tehlikeye sokması (örneğin nafaka ihtiyacı, işten ayrılan işçinin çalışma belgesine acil ihtiyacı veya geçimini tek aracıyla sağlayan kişinin aracının alıkonulması)."
           ]
         },
         {
@@ -438,7 +438,7 @@ window.SITE_DATA = {
             "Amaçlarına göre ihtiyati tedbirler üç ana gruba ayrılır:",
             "Teminat amaçlı tedbirler, para alacakları dışındaki hakların (özellikle taşınır ve taşınmazlara ilişkin taleplerin) mevcut durumunu korur. HMK m. 391 uyarınca mahkeme; malın muhafaza altına alınmasına, yediemine tevdiine, tapuya ferağdan men (devir yasağı) şerhi konmasına veya bir işin yapılmasına/yapılmamasına karar verebilir.",
             "Düzenleme amaçlı tedbirler, sürekli borç ilişkilerinde veya çekişmeli hukuki durumlarda dava sonuna kadar geçici bir düzen kurar. Kira ilişkilerinde ortak alan kullanımı, boşanma davasında çocuğun geçici olarak taraflardan birine bırakılması veya ortaklıklarda yönetici ortağın temsil yetkisinin geçici sınırlandırılması bu kapsamdadır.",
-            "Eda amaçlı tedbirler ise istisnai ve zorunlu hâllerde (örneğin TMK m. 333 kapsamında nafaka veya ağır zaruret hâllerinde sınırlı acil ödeme) asıl dava sonucunu geçici olarak öne çeker. Para alacaklarında kural ihtiyati haciz olmakla birlikte, ağır zaruret hâlinin yaklaşık ispatı hâlinde yalnızca acil ihtiyacı giderecek tutarla sınırlı eda tedbiri tartışılmaktadır."
+            "Eda amaçlı tedbirler ise istisnai ve zorunlu hallerde (örneğin TMK m. 333 kapsamında nafaka veya ağır zaruret hallerinde sınırlı acil ödeme) asıl dava sonucunu geçici olarak öne çeker. Para alacaklarında kural ihtiyati haciz olmakla birlikte, ağır zaruret halinin yaklaşık ispatı halinde yalnızca acil ihtiyacı giderecek tutarla sınırlı eda tedbiri tartışılmaktadır."
           ]
         },
         {
@@ -447,9 +447,9 @@ window.SITE_DATA = {
             "İhtiyati tedbir kararı alındıktan sonra usul sürelerine uyulmaması, tedbirin kendiliğinden kalkmasına yol açar. Dava açılmadan önce alınan tedbirlerde tamamlayıcı merasim süreleri kesin ve hak düşürücü niteliktedir:"
           ],
           list: [
-            "1 haftalık uygulama süresi: İhtiyati tedbir kararının verildiği tarihten itibaren 1 hafta içinde kararın uygulanmasının (icrasının) talep edilmesi gerekir; aksi hâlde tedbir kendiliğinden kalkar.",
+            "1 haftalık uygulama süresi: İhtiyati tedbir kararının verildiği tarihten itibaren 1 hafta içinde kararın uygulanmasının (icrasının) talep edilmesi gerekir; aksi halde tedbir kendiliğinden kalkar.",
             "2 haftalık asıl dava süresi: Dava açılmadan önce alınan tedbirlerde, tedbirin uygulanmasının talep edilmesinden itibaren 2 hafta içinde esas hakkında davanın açılması ve dava açıldığına dair evrakın dosyaya sunulması zorunludur.",
-            "Mahkeme kararıyla kalkma: Karşı taraf dinlenilmeden verilen tedbire itiraz (HMK m. 394), karşı tarafın teminat göstermesi (HMK m. 395) veya durum ve şartların değişmesi (HMK m. 396) hâlinde mahkeme tedbiri değiştirebilir ya da kaldırabilir.",
+            "Mahkeme kararıyla kalkma: Karşı taraf dinlenilmeden verilen tedbire itiraz (HMK m. 394), karşı tarafın teminat göstermesi (HMK m. 395) veya durum ve şartların değişmesi (HMK m. 396) halinde mahkeme tedbiri değiştirebilir ya da kaldırabilir.",
             "Nihai kararın kesinleşmesi: Aksi belirtilmedikçe ihtiyati tedbirin etkisi asıl davada verilen nihai kararın kesinleşmesine kadar devam eder (HMK m. 397/2)."
           ],
           callout: {
@@ -468,20 +468,20 @@ window.SITE_DATA = {
       externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
-      excerpt: "Taşınır rehninde sıkı teslim ve kamuya açıklık ilkesi, hükmen teslimin neden geçersiz olduğu, art rehin, Lex Commissoria yasağı, alacaklının saklama–kullanmama borçları ve sona erme hâlleri.",
+      excerpt: "Taşınır rehninde sıkı teslim ve kamuya açıklık ilkesi, hükmen teslimin neden geçersiz olduğu, art rehin, Lex Commissoria yasağı, alacaklının saklama–kullanmama borçları ve sona erme halleri.",
       sections: [
         {
           heading: "1. Teslime Bağlı Taşınır Rehni Kavramı ve Sıkı Teslim İlkesi",
           paragraphs: [
-            "Taşınır rehni, bir alacağı teminat altına almak için ekonomik değeri bulunan ve paraya çevrilebilen bir taşınır eşya üzerinde kurulan sınırlı bir aynî haktır. Maddi değeri olmayan veya paraya çevrilemeyen eşyalar (örneğin diploma veya kişisel mektup) bu rehnin konusu olamaz.",
+            "Taşınır rehni, bir alacağı teminat altına almak için ekonomik değeri bulunan ve paraya çevrilebilen bir taşınır eşya üzerinde kurulan sınırlı bir ayni haktır. Maddi değeri olmayan veya paraya çevrilemeyen eşyalar (örneğin diploma veya kişisel mektup) bu rehnin konusu olamaz.",
             "Taşınmaz rehninde aleniyet tapu siciliyle sağlanırken, Türk Medeni Kanunu m. 939 taşınır rehnini kural olarak sıkı bir teslim şartına bağlamıştır: rehin konusu taşınırın dolaysız zilyetliğinin rehinli alacaklıya veya kararlaştırılan güvenilir bir üçüncü kişiye devredilmesi zorunludur. Eşya fiilen yalnızca rehneden malikin elinde kaldığı sürece (örneğin hükmen teslim yoluyla) geçerli bir rehin hakkı doğmaz. Bu kuralın amacı, üçüncü kişilerin borçlunun elindeki malların rehinsiz olduğuna dair güvenini korumak (kamuya açıklık ilkesi) olsa da, malikin eşyayı kullanıp gelir elde ederek borcunu ödemesini zorlaştırması uygulamadaki temel sakıncasını oluşturur."
           ]
         },
         {
           heading: "2. Kuruluş Aşamaları ve Art Rehin",
           paragraphs: [
-            "Teslime bağlı taşınır rehni iki aşamalı hukuki işlemle kurulur: (1) Borçlandırıcı işlem olan rehin sözleşmesi herhangi bir şekil şartına tabi değildir ve maliki eşyanın zilyetliğini devretme, alacaklıyı ise rehin sona erdiğinde eşyayı geri verme borcu altına sokar. (2) Tasarruf işlemi ise rehin kurma iradesiyle eşyanın zilyetliğinin malikin tek başına fiilî hâkimiyetinden çıkarılarak alacaklıya devredilmesidir.",
-            "Zilyetlik devri eşyanın veya hâkimiyet araçlarının doğrudan teslimiyle, alacaklı zaten zilyetse kısa elden teslimle ya da mal üçüncü bir kişinin (örneğin kiracının) elindeyse zilyetliğin havalesiyle gerçekleştirilebilir. Aynı taşınır üzerinde ikinci bir alacaklı lehine 'art rehin' kurulması da zilyetliğin havalesi yoluyla ve ilk rehinli alacaklıya bildirim yapılmasıyla mümkündür."
+            "Teslime bağlı taşınır rehni iki aşamalı hukuki işlemle kurulur: (1) Borçlandırıcı işlem olan rehin sözleşmesi herhangi bir şekil şartına tabi değildir ve maliki eşyanın zilyetliğini devretme, alacaklıyı ise rehin sona erdiğinde eşyayı geri verme borcu altına sokar. (2) Tasarruf işlemi ise rehin kurma iradesiyle eşyanın zilyetliğinin malikin tek başına fiili hakimiyetinden çıkarılarak alacaklıya devredilmesidir.",
+            "Zilyetlik devri eşyanın veya hakimiyet araçlarının doğrudan teslimiyle, alacaklı zaten zilyetse kısa elden teslimle ya da mal üçüncü bir kişinin (örneğin kiracının) elindeyse zilyetliğin havalesiyle gerçekleştirilebilir. Aynı taşınır üzerinde ikinci bir alacaklı lehine 'art rehin' kurulması da zilyetliğin havalesi yoluyla ve ilk rehinli alacaklıya bildirim yapılmasıyla mümkündür."
           ]
         },
         {
@@ -504,14 +504,14 @@ window.SITE_DATA = {
             "Saklama ve koruma borcu: Eşyayı TMK m. 2 ve TBK m. 563 vd. (vedia) ilkeleri çerçevesinde özenle korumalıdır; kendi kusuruyla doğan zararlardan sorumludur.",
             "Kullanmama borcu: Taraflarca açıkça izin verilmedikçe alacaklı eşyayı kullanamaz ve semerelerinden yararlanamaz; ayrılan ürünleri malike iade etmekle yükümlüdür (TMK m. 947).",
             "Tasarrufta bulunmama borcu: Alacaklı malı satamaz, bağışlayamaz veya izinsiz yeniden rehnedemez. İzinsiz tasarruftan doğan zararlardan TMK m. 945/2 uyarınca kusursuz olarak sorumludur; ancak emin sıfatıyla zilyet sayıldığından iyiniyetli üçüncü kişinin kazanımı korunabilir.",
-            "Geri verme borcu: Alacak tamamen ödendiğinde alacaklı eşyayı malike — art rehin varsa art rehinli alacaklıya — iade etmek zorundadır (TMK m. 944/1). Kısmi ödeme hâlinde malik eşyanın iadesini isteyemez."
+            "Geri verme borcu: Alacak tamamen ödendiğinde alacaklı eşyayı malike — art rehin varsa art rehinli alacaklıya — iade etmek zorundadır (TMK m. 944/1). Kısmi ödeme halinde malik eşyanın iadesini isteyemez."
           ]
         },
         {
           heading: "5. Teslime Bağlı Taşınır Rehninin Sona Ermesi",
           paragraphs: [
             "Taşınır rehni alacağa bağlı fer'i bir hak olduğundan; ödeme, ibra, takas veya alacaklı–borçlu sıfatlarının birleşmesiyle asıl alacak sona erdiğinde rehin hakkı da kendiliğinden sona erer. Ancak asıl alacağın zamanaşımına uğraması tek başına rehin hakkını düşürmez; borçlunun zamanaşımı def'i ileri sürmesi önem taşır.",
-            "Alacaktan bağımsız olarak ise rehinli malın tamamen yok olması (sigorta/tazminat bedeli varsa rehin bu bedel üzerinde devam eder), alacaklının rehin hakkından feragat etmesi, mülkiyet ile rehin hakkının aynı kişide birleşmesi (sonraki rehin alacaklılarına karşı malik lehine rehin istisnası saklı kalmak üzere) veya iyiniyetli üçüncü kişinin mülkiyeti kazanması hâllerinde rehin sona erer. Alacaklının malı geçici bir süre için rızasıyla malike bırakması hâlinde ise rehin sona ermez, yalnızca hükümleri askıya alınır."
+            "Alacaktan bağımsız olarak ise rehinli malın tamamen yok olması (sigorta/tazminat bedeli varsa rehin bu bedel üzerinde devam eder), alacaklının rehin hakkından feragat etmesi, mülkiyet ile rehin hakkının aynı kişide birleşmesi (sonraki rehin alacaklılarına karşı malik lehine rehin istisnası saklı kalmak üzere) veya iyiniyetli üçüncü kişinin mülkiyeti kazanması hallerinde rehin sona erer. Alacaklının malı geçici bir süre için rızasıyla malike bırakması halinde ise rehin sona ermez, yalnızca hükümleri askıya alınır."
           ]
         }
       ]
@@ -557,7 +557,7 @@ window.SITE_DATA = {
       body: [
         "Tacir sıfatını haiz taraflar bakımından \"cezai şart fahiş\" savunması tek başına indirim için yeterli kabul edilmemektedir.",
         "Yargıtay 3. Hukuk Dairesi'nin incelediği geç tahliye cezasına ilişkin dosyada ilk derece mahkemesi indirim yapmış, bölge adliye mahkemesi ise indirimi kaldırarak davayı reddetmiştir.",
-        "Daire ölçütü açıkça ortaya koymuştur: kararlaştırılan cezai şart, dava tarihi itibarıyla tacir şirketi iktisaden mahvedecek ve ticari hayatını eskisi gibi sürdüremeyecek hâle getirecek kadar ağır mıdır? Bu hususun tespiti için şirketin malvarlığı bir bütün olarak uzman bilirkişilerce incelenmelidir. Yapılan incelemede bu ağırlık tespit edilmediğinden davanın reddi kararı onanmıştır.",
+        "Daire ölçütü açıkça ortaya koymuştur: kararlaştırılan cezai şart, dava tarihi itibarıyla tacir şirketi iktisaden mahvedecek ve ticari hayatını eskisi gibi sürdüremeyecek hale getirecek kadar ağır mıdır? Bu hususun tespiti için şirketin malvarlığı bir bütün olarak uzman bilirkişilerce incelenmelidir. Yapılan incelemede bu ağırlık tespit edilmediğinden davanın reddi kararı onanmıştır.",
         "Uygulamada bu yöndeki savunmaların mali tablolar ve bilanço verileri hazırlanmadan kurulmaması; daha koruyucu bir yöntem olarak ceza hükümlerinin sözleşme imzalanmadan önce müzakere edilmesi önem taşır.",
         "Kaynak Karar: Yargıtay 3. Hukuk Dairesi, 2026/526 E., 2026/2532 K., 28.04.2026"
       ]
@@ -573,8 +573,8 @@ window.SITE_DATA = {
       excerpt: "Yargıtay Ceza Genel Kurulu, karar tarihinde yürürlükte olmayan hükme dayanılarak yorumla verilen ses ve görüntü kaydı iznini hukuka aykırı buldu.",
       body: [
         "Gizli soruşturmacıya ses ve görüntü kaydı izni, açık kanuni dayanak bulunmaksızın yorum yoluyla verilemez.",
-        "Yargıtay Ceza Genel Kurulu'nun incelediği dosyada sulh ceza hâkimliği 2021 yılında CMK m. 139 uyarınca gizli soruşturmacı görevlendirmiş, kayıt iznini de aynı maddenin 4. ve 7. fıkralarını yorumlayarak vermiştir.",
-        "Ceza Genel Kurulu bu kaydı hukuka aykırı bulmuştur: kayıt iznine açık dayanak oluşturan düzenleme 7445 sayılı Kanun m. 19 ile 2023 yılında yürürlüğe girmiş olup, dosyada CMK m. 140 kapsamında alınmış ayrı bir hâkim kararı da bulunmamaktadır. Bu nedenle kayıt hükme esas alınamamıştır.",
+        "Yargıtay Ceza Genel Kurulu'nun incelediği dosyada sulh ceza hakimliği 2021 yılında CMK m. 139 uyarınca gizli soruşturmacı görevlendirmiş, kayıt iznini de aynı maddenin 4. ve 7. fıkralarını yorumlayarak vermiştir.",
+        "Ceza Genel Kurulu bu kaydı hukuka aykırı bulmuştur: kayıt iznine açık dayanak oluşturan düzenleme 7445 sayılı Kanun m. 19 ile 2023 yılında yürürlüğe girmiş olup, dosyada CMK m. 140 kapsamında alınmış ayrı bir hakim kararı da bulunmamaktadır. Bu nedenle kayıt hükme esas alınamamıştır.",
         "Koruma tedbiri kararlarının denetiminde ilk kontrol edilmesi gereken husus, dayanak gösterilen kanun hükmünün tedbir kararının verildiği tarihte yürürlükte olup olmadığıdır.",
         "Kaynak Karar: Yargıtay Ceza Genel Kurulu, 2025/632 E., 2026/253 K., 22.04.2026 (Oy çokluğuyla)"
       ]
@@ -653,8 +653,8 @@ window.SITE_DATA = {
     },
     {
       slug: "kiraci-hangi-hallerde-tahliye-edilir",
-      title: "Ev sahibi kiracıyı hangi hâllerde evden çıkarabilir?",
-      seoTitle: "Kiracı Hangi Hâllerde Tahliye Edilir?",
+      title: "Ev sahibi kiracıyı hangi hallerde evden çıkarabilir?",
+      seoTitle: "Kiracı Hangi Hallerde Tahliye Edilir?",
       category: "Kira Hukuku",
       date: "19 Aralık 2026",
       lastmod: "2026-12-19",
@@ -690,7 +690,7 @@ window.SITE_DATA = {
       externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
-      excerpt: "Maaşın ne kadarı haczedilir, evdeki buzdolabı, televizyon ve çamaşır makinesi haczedilir mi? Emekli aylığı, istihkak ve şikâyet süreleri.",
+      excerpt: "Maaşın ne kadarı haczedilir, evdeki buzdolabı, televizyon ve çamaşır makinesi haczedilir mi? Emekli aylığı, istihkak ve şikayet süreleri.",
       body: []
     },
     {
@@ -732,7 +732,7 @@ window.SITE_DATA = {
       externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
-      excerpt: "Hakkınızda şikâyet var ve ifadeye çağrıldınız. Davetiye, zorla getirme, avukat ve susma hakkı, tutanak, uzlaşma ve şikâyet süreleri.",
+      excerpt: "Hakkınızda şikayet var ve ifadeye çağrıldınız. Davetiye, zorla getirme, avukat ve susma hakkı, tutanak, uzlaşma ve şikayet süreleri.",
       body: []
     },
     {
@@ -841,7 +841,7 @@ window.SITE_DATA = {
     },
     {
       q: "Hangi şehirlerdeki dosyalarla ilgileniyorsunuz?",
-      a: "Merkezimiz İstanbul Beyoğlu'ndadır. Başta İstanbul olmak üzere ihtiyaç hâlinde farklı illerdeki dava ve süreçlerin takibi de yürütülmektedir."
+      a: "Merkezimiz İstanbul Beyoğlu'ndadır. Başta İstanbul olmak üzere ihtiyaç halinde farklı illerdeki dava ve süreçlerin takibi de yürütülmektedir."
     },
     {
       q: "Sözleşme incelemesi veya önleyici danışmanlık alabilir miyim?",
