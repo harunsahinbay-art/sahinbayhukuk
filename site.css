@@ -328,3 +328,19 @@ h1,h2,.acilis h1{word-spacing:.05em}
 @media(max-width:1100px){.okul{grid-column:2}}
 @media(max-width:860px){.kisi__ic,.kisi__ic:has(.okul){grid-template-columns:minmax(0,1fr);gap:32px}.okul{grid-column:1}}
 .yazilar.tas,.yer.tas{background:var(--tas)}
+/* 25.12: beyaz yerine kırık beyaz zemin, dolu makaleler bölümü */
+:root{--zemin:#F8F5F1;--tas:#EBE4DC;--cizgi:#D2C8BE;--silver:#D2C8BE}
+body,.kisi,.yer,.form,.kapsam,.ilgili,.sorular.beyaz,.ust ul.acik{background:var(--zemin)}
+.form.tas{background:var(--tas);border-top:0}
+.yazilar.koyu{background:var(--navy);color:#fff;padding:clamp(56px,6vw,92px) var(--pad)}
+.yazilar.koyu h2{color:#fff}.yazilar.koyu .bas p{color:#CFC8C1}.yazilar.koyu .cizgi{color:#fff;border-color:#fff}
+#kartlar{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#kartlar a{height:100%;display:flex;flex-direction:column;padding:26px 28px 24px;border:1px solid #3A4865;color:#fff;text-decoration:none;transition:background .2s,color .2s}
+#kartlar h3{font-family:var(--b);font-weight:400;font-size:1.32rem;line-height:1.32;letter-spacing:-.01em;margin:12px 0 10px;color:inherit}
+#kartlar p{margin:0 0 22px;color:#CFC8C1;font-size:1rem;line-height:1.55;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+#kartlar span{color:#CFC8C1;font-size:.94rem}#kartlar span:last-child{margin-top:auto}
+#kartlar a:hover,#kartlar a:focus-visible{background:var(--zemin);color:var(--navy)}#kartlar a:hover :is(p,span),#kartlar a:focus-visible :is(p,span){color:var(--soft)}
+.konular{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:32px}
+.konular a{color:#fff;text-decoration:none;padding:6px 0;border-bottom:1px solid #5B6780}.konular a:hover{border-color:#fff}.konular span{color:#CFC8C1;margin-left:4px}
+@media(max-width:1000px){#kartlar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){#kartlar{grid-template-columns:minmax(0,1fr);gap:12px}#kartlar a{padding:20px}#kartlar p{display:none}#kartlar h3{margin:8px 0 12px;font-size:1.2rem}.konular{gap:8px 22px}}

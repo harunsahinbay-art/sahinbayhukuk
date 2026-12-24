@@ -11,3 +11,6 @@ const suz = () => {
 };
 dugmeler.forEach(d => d.addEventListener('click', () => { konu = d.dataset.g; dugmeler.forEach(x => x.setAttribute('aria-pressed', x === d)); suz(); }));
 ara.addEventListener('input', suz);
+// Ana sayfadaki konu bağlantıları: makaleler.html#konu-3
+const ac = () => { const m = location.hash.match(/^#konu-(\d)$/), d = m && dugmeler.find(x => x.dataset.g === m[1]); if (d) d.click(); };
+addEventListener('hashchange', ac); ac();
