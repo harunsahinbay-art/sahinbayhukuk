@@ -14,80 +14,76 @@
   <link rel="icon" href="assets/favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site.css?v=2" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand-logo" href="index.html"><img src="assets/yatay-lacivert.png" alt="Şahinbay Hukuk ve Danışmanlık" /></a>
-      <nav><ul class="nav-links">
-        <li><a href="index.html">Ana Sayfa</a></li>
-        <li><a class="active" href="calisma-alanlari.html">Çalışma Alanları</a></li>
-        <li><a href="hakkimizda.html">Hakkımızda</a></li>
-        <li><a href="makaleler.html">Makaleler</a></li>
-        <li><a href="iletisim.html">İletişim</a></li>
-      </ul></nav>
-      <div class="nav-actions">
-        <a class="btn btn-primary" href="randevu.html">Randevu Talebi</a>
-        <button class="menu-toggle" type="button">Menü</button>
-      </div>
-    </div>
+<a class="gizli" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+    <a class="hs logo" href="index.html"><img src="assets/yatay-lacivert.svg" alt="Şahinbay Hukuk ve Danışmanlık" /></a>
+    <button type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+    <ul id="menu">
+    <li><a href="index.html">Ana Sayfa</a></li>
+    <li><a href="calisma-alanlari.html" aria-current="page">Çalışma Alanları</a></li>
+    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+    <li><a href="makaleler.html">Makaleler</a></li>
+    <li><a href="iletisim.html">İletişim</a></li>
+  </ul>
   </header>
-
-  <main>
-    <section class="page-hero">
-      <div class="container page-hero__inner">
-        <span class="kicker">Çalışma Alanları</span>
-        <h1>Bireysel ve kurumsal hukuki destek.</h1>
-        <p class="lead">Günlük sözleşmelerden dava ve icra takiplerine kadar altı temel hukuk alanında planlı temsil ve danışmanlık hizmeti sunuyoruz.</p>
-        <div class="btn-group">
-          <a class="btn btn-primary" href="randevu.html">Randevu Talebi</a>
-          <a class="btn btn-outline" href="iletisim.html">İletişime Geçin</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="grid-2" id="services-detail-list"></div>
-      </div>
-    </section>
-
-    <section class="section section--sm">
-      <div class="container">
-        <div class="cta-banner">
-          <div>
-            <span class="kicker kicker--light">İletişim</span>
-            <h2>Konunuzun hangi alana girdiğinden emin değil misiniz?</h2>
-            <p>Kısa bir ön bilgi paylaşın; uygun hukuki yolu birlikte belirleyelim.</p>
-          </div>
-          <a class="btn btn-light" href="iletisim.html">İletişime Geçin</a>
-        </div>
-      </div>
-    </section>
-  
-    <section class="section section--cream">
-      <div class="container">
-        <div class="card">
-          <span class="kicker">Yol Gösterici</span>
-          <h2 style="margin:8px 0 14px;">Konunuz hangi alana giriyor?</h2>
-          <p style="margin-top:12px;">İşten ayrılma, tazminat ve işçilik alacakları <a href="calisma-alani/is-hukuku.html">İş Hukuku</a>; ödeme emri, haciz ve rehin <a href="calisma-alani/icra-iflas-hukuku.html">İcra ve İflas Hukuku</a>; soruşturma ve kovuşturma <a href="calisma-alani/ceza-hukuku.html">Ceza Hukuku</a> başlığı altındadır.</p>
-          <p style="margin-top:12px;">Tapu, kat mülkiyeti ve inşaat sözleşmeleri <a href="calisma-alani/kat-mulkiyeti-gayrimenkul.html">Kat Mülkiyeti ve Gayrimenkul Hukuku</a>; yapım, yayın ve eser hakları <a href="calisma-alani/medya-telif-produksiyon.html">Medya, Telif ve Prodüksiyon Hukuku</a>; ayıplı mal ve hizmet ile sözleşme uyuşmazlıkları <a href="calisma-alani/tuketici-sozlesmeler.html">Tüketici ve Sözleşmeler Hukuku</a> kapsamında ele alınır.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom" style="padding-top:0;">
-        <span>© 2026 Şahinbay Hukuk ve Danışmanlık · Hüseyinağa Mah. İstiklal Cd. No: 56/58 Kat: 3 Daire: 5, Beyoğlu / İstanbul</span>
-        <span><a href="tel:+905494895834">+90 (549) 489 58 34</a> · <a href="mailto:harunsahinbay@gmail.com">harunsahinbay@gmail.com</a></span>
-      </div>
+<main id="icerik">
+<section class="giris-ic giris-ic--foto">
+  <div><h1>Bireysel ve kurumsal hukuki destek.</h1><p>Günlük sözleşmelerden dava ve icra takiplerine kadar altı temel hukuk alanında planlı temsil ve danışmanlık hizmeti sunuyoruz.</p></div><img src="assets/panjur.jpg?v=3" alt="Ahşap panjurlu eski bir bina" />
+</section><section class="alan-liste"><ul><li>
+    <h2><a href="calisma-alani/is-hukuku.html">İş Hukuku</a></h2>
+    <div><p>Şirketlere, kurumlara ve çalışanlara iş sözleşmelerinin hazırlanması, fesih süreçlerinin yönetimi, işçilik alacakları ve zorunlu arabuluculuk aşamalarında hukuki destek sunulmaktadır.</p><ul><li>İş sözleşmeleri ve ek protokollerin hazırlanması ile revizyonu</li><li>Fesih ve savunma süreçlerinin hukuki değerlendirmesi</li><li>Kıdem, ihbar, fazla mesai ve yıllık izin alacakları</li><li>İşe iade ve hizmet tespiti davaları</li><li>İş hukuku nitelikli hesaplamaları ve zorunlu arabuluculuk</li></ul><a class="cizgi" href="calisma-alani/is-hukuku.html">İş Hukuku sayfası</a></div>
+  </li><li>
+    <h2><a href="calisma-alani/ceza-hukuku.html">Ceza Hukuku</a></h2>
+    <div><p>Ceza yargılamasının her aşamasında şüpheli, sanık veya müşteki sıfatıyla hukuki temsil, koruma tedbirlerine itiraz ve uzlaştırma süreçleri yürütülmektedir.</p><ul><li>İfade ve sorgu işlemlerinde hukuki temsil</li><li>Tutuklama ve adli kontrol kararlarına itiraz</li><li>Asliye ceza ve ağır ceza mahkemesi yargılamaları</li><li>İstinaf ve temyiz başvuruları</li><li>Ceza muhakemesinde uzlaştırma süreçleri</li></ul><a class="cizgi" href="calisma-alani/ceza-hukuku.html">Ceza Hukuku sayfası</a></div>
+  </li><li>
+    <h2><a href="calisma-alani/icra-iflas-hukuku.html">İcra ve İflas Hukuku</a></h2>
+    <div><p>İlamlı ve ilamsız icra takipleri, faktoring ve ticari alacakların tahsili, itiraz davaları ile iflas ve konkordato süreçlerinde hukuki danışmanlık verilmektedir.</p><ul><li>İlamlı, ilamsız ve kambiyo senetlerine özgü takipler</li><li>Ödeme emrine itiraz ve itirazın iptali davaları</li><li>Haciz, kıymet takdiri ve satış süreçleri</li><li>Menfi tespit ve istirdat davaları</li><li>İflas ve konkordato süreçlerinde hukuki danışmanlık</li></ul><a class="cizgi" href="calisma-alani/icra-iflas-hukuku.html">İcra ve İflas Hukuku sayfası</a></div>
+  </li><li>
+    <h2><a href="calisma-alani/kat-mulkiyeti-gayrimenkul.html">Kat Mülkiyeti ve Gayrimenkul Hukuku</a></h2>
+    <div><p>Site ve apartman yönetimlerinin günlük ve yıllık hukuki süreçlerinin yanı sıra kira tespiti, uyarlama ve tahliye uyuşmazlıklarında dava ve arabuluculuk takibi yapılmaktadır.</p><ul><li>Site ve apartman yönetimlerine sürekli hukuki danışmanlık</li><li>Genel kurul kararları ve yönetim planı değerlendirmesi</li><li>Aidat ve ortak gider alacaklarının icra takibi</li><li>Kira tespiti, uyarlama ve tahliye davaları</li><li>Kira uyuşmazlıklarında zorunlu arabuluculuk süreçleri</li></ul><a class="cizgi" href="calisma-alani/kat-mulkiyeti-gayrimenkul.html">Kat Mülkiyeti ve Gayrimenkul Hukuku sayfası</a></div>
+  </li><li>
+    <h2><a href="calisma-alani/medya-telif-produksiyon.html">Medya, Telif ve Prodüksiyon Hukuku</a></h2>
+    <div><p>10 yılı aşkın set ve prodüksiyon deneyimiyle reklam ajansları, yapım şirketleri ve içerik üreticileri için sözleşme, telif ve marka süreçlerinde danışmanlık sunulmaktadır.</p><ul><li>Yapım, yönetmen, oyuncu ve ekip sözleşmeleri</li><li>FSEK kapsamında telif ve mali hak devirleri</li><li>Mekan, kullanım ve çekim izinlerinin düzenlenmesi</li><li>Reklam ve sosyal medya mevzuatına uyum</li><li>Ticari marka tescil ve koruma süreçleri</li></ul><a class="cizgi" href="calisma-alani/medya-telif-produksiyon.html">Medya, Telif ve Prodüksiyon Hukuku sayfası</a></div>
+  </li><li>
+    <h2><a href="calisma-alani/tuketici-sozlesmeler.html">Tüketici ve Sözleşmeler Hukuku</a></h2>
+    <div><p>Tüketici Hakem Heyeti ve Tüketici Mahkemesi süreçleri ile ticari ve bireysel sözleşmelerin hazırlanması, incelenmesi ve uyuşmazlık takibi yürütülmektedir.</p><ul><li>Tüketici Hakem Heyeti ve Tüketici Mahkemesi başvuruları</li><li>Ayıplı mal ve hizmet kaynaklı tazminat talepleri</li><li>Ticari ve bireysel sözleşmelerin hazırlanması ve revizyonu</li><li>Tüketici ve borçlar mevzuatı nitelikli hesaplamaları</li><li>Aile ve miras hukukundan doğan uyuşmazlıklar</li></ul><a class="cizgi" href="calisma-alani/tuketici-sozlesmeler.html">Tüketici ve Sözleşmeler Hukuku sayfası</a></div>
+  </li></ul></section><section class="bilgi">
+  <h2>Konunuz hangi alana giriyor?</h2>
+  <div><p>İşten ayrılma, tazminat ve işçilik alacakları <a href="calisma-alani/is-hukuku.html">İş Hukuku</a>; ödeme emri, haciz ve rehin <a href="calisma-alani/icra-iflas-hukuku.html">İcra ve İflas Hukuku</a>; soruşturma ve kovuşturma <a href="calisma-alani/ceza-hukuku.html">Ceza Hukuku</a> başlığı altındadır.</p><p>Tapu, kat mülkiyeti ve inşaat sözleşmeleri <a href="calisma-alani/kat-mulkiyeti-gayrimenkul.html">Kat Mülkiyeti ve Gayrimenkul Hukuku</a>; yapım, yayın ve eser hakları <a href="calisma-alani/medya-telif-produksiyon.html">Medya, Telif ve Prodüksiyon Hukuku</a>; ayıplı mal ve hizmet ile sözleşme uyuşmazlıkları <a href="calisma-alani/tuketici-sozlesmeler.html">Tüketici ve Sözleşmeler Hukuku</a> kapsamında ele alınır.</p></div>
+</section><section class="soz cagri">
+  <div><h2>Konunuzun hangi alana girdiğinden emin değil misiniz?</h2><p>Kısa bir ön bilgi paylaşın; uygun hukuki yolu birlikte belirleyelim.</p></div>
+  <a class="dugme" href="iletisim.html">İletişime geçin</a>
+</section>
+</main>
+<footer>
+  <div class="alt">
+    <div>
+      <a class="telefon" href="tel:+905494895834">0549 489 58 34</a>
+      <address>Hüseyinağa Mah. İstiklal Cd. No: 56/58 Kat: 3 Daire: 5, Beyoğlu / İstanbul<br /><a href="mailto:harunsahinbay@gmail.com">harunsahinbay@gmail.com</a></address>
+      <a class="dugme" href="randevu.html">Randevu talebi</a>
     </div>
-  </footer>
-  <script src="data.js?v=6"></script>
-  <script src="app.js?v=6"></script>
+    <div><h2>Çalışma alanları</h2><ul>
+<li><a href="calisma-alani/is-hukuku.html">İş Hukuku</a></li>
+<li><a href="calisma-alani/ceza-hukuku.html">Ceza Hukuku</a></li>
+<li><a href="calisma-alani/icra-iflas-hukuku.html">İcra ve İflas Hukuku</a></li>
+<li><a href="calisma-alani/kat-mulkiyeti-gayrimenkul.html">Kat Mülkiyeti ve Gayrimenkul Hukuku</a></li>
+<li><a href="calisma-alani/medya-telif-produksiyon.html">Medya, Telif ve Prodüksiyon Hukuku</a></li>
+<li><a href="calisma-alani/tuketici-sozlesmeler.html">Tüketici ve Sözleşmeler Hukuku</a></li>
+    </ul></div>
+    <div><h2>Büro</h2><ul>
+<li><a href="hakkimizda.html">Hakkımızda</a></li>
+<li><a href="makaleler.html">Makaleler</a></li>
+<li><a href="iletisim.html">İletişim</a></li>
+<li><a href="https://www.linkedin.com/in/harun-%C5%9Fahinbay-32a99615a/" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul></div>
+  </div>
+  <div class="kunye"><p>© 2026 Şahinbay Hukuk ve Danışmanlık. Bu sitedeki içerikler genel bilgilendirme amaçlıdır; hukuki danışmanlık veya reklam niteliği taşımaz.</p></div>
+</footer>
+<script src="menu.js?v=2"></script>
+
 </body>
 </html>

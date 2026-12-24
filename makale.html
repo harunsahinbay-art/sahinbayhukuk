@@ -8,70 +8,52 @@
   <link rel="icon" href="assets/favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site.css?v=2" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand-logo" href="index.html"><img src="assets/yatay-lacivert.png" alt="Şahinbay Hukuk ve Danışmanlık" /></a>
-      <nav><ul class="nav-links">
-        <li><a href="index.html">Ana Sayfa</a></li>
-        <li><a href="calisma-alanlari.html">Çalışma Alanları</a></li>
-        <li><a href="hakkimizda.html">Hakkımızda</a></li>
-        <li><a class="active" href="makaleler.html">Makaleler</a></li>
-        <li><a href="iletisim.html">İletişim</a></li>
-      </ul></nav>
-      <div class="nav-actions">
-        <a class="btn btn-primary" href="randevu.html">Randevu Talebi</a>
-        <button class="menu-toggle" type="button">Menü</button>
-      </div>
-    </div>
+<a class="gizli" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+    <a class="hs logo" href="index.html"><img src="assets/yatay-lacivert.svg" alt="Şahinbay Hukuk ve Danışmanlık" /></a>
+    <button type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+    <ul id="menu">
+    <li><a href="index.html">Ana Sayfa</a></li>
+    <li><a href="calisma-alanlari.html">Çalışma Alanları</a></li>
+    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+    <li><a href="makaleler.html" aria-current="page">Makaleler</a></li>
+    <li><a href="iletisim.html">İletişim</a></li>
+  </ul>
   </header>
-
-  <main id="article-detail-page">
-    <section class="page-hero">
-      <div class="container page-hero__inner">
-        <a href="makaleler.html" style="display:inline-block; font-size:0.9rem; font-weight:600; color:var(--primary); margin-bottom:18px;">← Tüm Makaleler</a>
-        <div class="kicker" id="ad-meta" style="display:flex;"></div>
-        <h1 id="ad-title" style="font-size:clamp(2rem, 3.8vw, 3.1rem);"></h1>
-        <p class="lead" id="ad-excerpt"></p>
-        <p id="ad-author" style="margin-top:16px; font-weight:600; color:var(--primary);"></p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="prose" id="ad-body"></div>
-        <div class="disclaimer-box prose">
-          <strong>Bilgilendirme:</strong> Bu yazı yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımaz. Mevzuat ve içtihatlar zaman içinde değişebilir; her somut olay kendi koşulları içinde değerlendirilmelidir.
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--cream">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-header__copy">
-            <span class="kicker">Diğer Yazılar</span>
-            <h2>Okumaya devam edin.</h2>
-          </div>
-          <a class="btn btn-outline" href="makaleler.html">Tüm Makaleler</a>
-        </div>
-        <div class="grid-3" id="ad-more"></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom" style="padding-top:0;">
-        <span>© 2026 Şahinbay Hukuk ve Danışmanlık. Tüm hakları saklıdır.</span>
-        <span><a href="iletisim.html">İletişim</a></span>
-      </div>
+<main id="icerik">
+<section class="giris-ic">
+  <div><h1>Makaleler</h1><p>Sayfanın adresi değişti. <a href="makaleler.html">Bütün liste için buraya geçebilirsiniz.</a></p></div>
+</section><script>const s=new URLSearchParams(location.search).get("slug");if(["sosyal-medyada-kisisel-verilerin-korunmasi-ve-riza", "insaat-sozlesmesinde-temerrut-ve-muspet-zarar", "insaat-sozlesmesinden-donme-ucuncu-kisiler", "birden-cok-tasinmazin-rehni-toplu-rehin", "haksiz-fiillerde-teselsul-tbk-61-62", "ihtiyati-tedbir-gecici-hukuki-koruma", "teslime-bagli-tasinir-rehni", "saglik-hukukunda-sterilizasyon-ve-kastrasyon", "istifa-dilekcesi-yasal-haklarimi-alarak", "tacirlerde-cezai-sartin-indirilmesi", "gizli-sorusturmaciya-kayit-izni-cmk-139", "bozma-sonrasi-direnme-karari-hmk-297", "bosanmada-nafaka-ve-mal-paylasimi", "icra-takibine-itiraz-suresi", "mirasin-reddi-suresi", "kidem-tazminati-tavani-2027", "kiraci-hangi-hallerde-tahliye-edilir", "depozito-geri-verilmiyor", "maas-haczi-ve-ev-esyasi-haczi", "miras-kalan-evin-paylasimi-ve-satisi", "ayipli-arac-telefon-iade", "ifadeye-cagrilinca-ne-yapilmali", "fazla-mesai-nasil-ispatlanir", "bosanmada-ev-araba-ve-dugun-takilari", "ise-iade-davasi-sartlari-ve-suresi", "internet-dolandiriciliginda-para-iadesi", "trafik-kazasinda-maddi-ve-manevi-tazminat", "tuketici-hakem-heyetine-basvuru", "vasiyetname-ve-sakli-pay"].includes(s))location.replace("makale/"+s+".html")</script>
+</main>
+<footer>
+  <div class="alt">
+    <div>
+      <a class="telefon" href="tel:+905494895834">0549 489 58 34</a>
+      <address>Hüseyinağa Mah. İstiklal Cd. No: 56/58 Kat: 3 Daire: 5, Beyoğlu / İstanbul<br /><a href="mailto:harunsahinbay@gmail.com">harunsahinbay@gmail.com</a></address>
+      <a class="dugme" href="randevu.html">Randevu talebi</a>
     </div>
-  </footer>
-  <script src="data.js?v=5"></script>
-  <script src="app.js?v=5"></script>
+    <div><h2>Çalışma alanları</h2><ul>
+<li><a href="calisma-alani/is-hukuku.html">İş Hukuku</a></li>
+<li><a href="calisma-alani/ceza-hukuku.html">Ceza Hukuku</a></li>
+<li><a href="calisma-alani/icra-iflas-hukuku.html">İcra ve İflas Hukuku</a></li>
+<li><a href="calisma-alani/kat-mulkiyeti-gayrimenkul.html">Kat Mülkiyeti ve Gayrimenkul Hukuku</a></li>
+<li><a href="calisma-alani/medya-telif-produksiyon.html">Medya, Telif ve Prodüksiyon Hukuku</a></li>
+<li><a href="calisma-alani/tuketici-sozlesmeler.html">Tüketici ve Sözleşmeler Hukuku</a></li>
+    </ul></div>
+    <div><h2>Büro</h2><ul>
+<li><a href="hakkimizda.html">Hakkımızda</a></li>
+<li><a href="makaleler.html">Makaleler</a></li>
+<li><a href="iletisim.html">İletişim</a></li>
+<li><a href="https://www.linkedin.com/in/harun-%C5%9Fahinbay-32a99615a/" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul></div>
+  </div>
+  <div class="kunye"><p>© 2026 Şahinbay Hukuk ve Danışmanlık. Bu sitedeki içerikler genel bilgilendirme amaçlıdır; hukuki danışmanlık veya reklam niteliği taşımaz.</p></div>
+</footer>
+<script src="menu.js?v=2"></script>
+
 </body>
 </html>

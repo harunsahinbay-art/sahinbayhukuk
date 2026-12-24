@@ -14,79 +14,41 @@
   <link rel="icon" href="assets/favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site.css?v=2" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand-logo" href="index.html"><img src="assets/yatay-lacivert.png" alt="Şahinbay Hukuk ve Danışmanlık" /></a>
-      <nav><ul class="nav-links">
-        <li><a href="index.html">Ana Sayfa</a></li>
-        <li><a href="calisma-alanlari.html">Çalışma Alanları</a></li>
-        <li><a href="hakkimizda.html">Hakkımızda</a></li>
-        <li><a href="makaleler.html">Makaleler</a></li>
-        <li><a class="active" href="iletisim.html">İletişim</a></li>
-      </ul></nav>
-      <div class="nav-actions">
-        <a class="btn btn-primary" href="randevu.html">Randevu Talebi</a>
-        <button class="menu-toggle" type="button">Menü</button>
-      </div>
-    </div>
+<a class="gizli" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+    <a class="hs logo" href="index.html"><img src="assets/yatay-lacivert.svg" alt="Şahinbay Hukuk ve Danışmanlık" /></a>
+    <button type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+    <ul id="menu">
+    <li><a href="index.html">Ana Sayfa</a></li>
+    <li><a href="calisma-alanlari.html">Çalışma Alanları</a></li>
+    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+    <li><a href="makaleler.html">Makaleler</a></li>
+    <li><a href="iletisim.html" aria-current="page">İletişim</a></li>
+  </ul>
   </header>
-
-  <main>
-    <section class="page-hero">
-      <div class="container page-hero__inner">
-        <span class="kicker">İletişim</span>
-        <h1>Konunuzu kısaca paylaşın.</h1>
-        <p class="lead">Hukuki destek aradığınız konuyu ve iletişim bilgilerinizi iletebilirsiniz; en kısa sürede dönüş yapılır.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container grid-2" style="align-items:start;">
-        <div class="card" style="padding:32px; gap:18px;">
-          <h3>İletişim Bilgileri</h3>
-          <div>
-            <div style="font-size:0.8rem; font-weight:600; text-transform:uppercase; color:var(--text-secondary);">E-posta</div>
-            <a href="mailto:harunsahinbay@gmail.com" style="font-weight:600; color:var(--primary);">harunsahinbay@gmail.com</a>
-          </div>
-          <div>
-            <div style="font-size:0.8rem; font-weight:600; text-transform:uppercase; color:var(--text-secondary);">Telefon</div>
-            <a href="tel:+905494895834" style="font-weight:600; color:var(--primary);">+90 (549) 489 58 34</a>
-          </div>
-          <div>
-            <div style="font-size:0.8rem; font-weight:600; text-transform:uppercase; color:var(--text-secondary);">Ofis Adresi</div>
-            <p style="color:var(--text-primary);">Hüseyinağa Mah. İstiklal Cd. No: 56/58 Kat: 3 Daire: 5, Beyoğlu / İstanbul</p>
-          </div>
-          <div>
-            <div style="font-size:0.8rem; font-weight:600; text-transform:uppercase; color:var(--text-secondary);">Çalışma Saatleri</div>
-            <p style="color:var(--text-primary);">Pazartesi–Cuma, 09:00–18:00</p>
-          </div>
-          <div>
-            <div style="font-size:0.8rem; font-weight:600; text-transform:uppercase; color:var(--text-secondary);">Sosyal</div>
-            <a href="https://www.linkedin.com/in/harun-%C5%9Fahinbay-32a99615a/" target="_blank" rel="noopener" style="font-weight:600; color:var(--primary);">LinkedIn ↗</a>
-          </div>
-          <div class="form-note" style="margin:6px 0 0;">
-            <strong>Göndermeden önce:</strong> İletişim formu üzerinden mesaj gönderilmesi tek başına avukat-müvekkil ilişkisi kurmaz. Gizli belgeleri ilk aşamada paylaşmayınız.
-          </div>
-        </div>
-
-        <div class="form-card">
-          <h3 style="margin-bottom:20px;">Mesaj Gönderin</h3>
-          <form data-mailto="true" data-subject="Şahinbay Hukuk — İletişim Formu">
-            <div class="form-grid">
-              <div class="field"><label>Ad</label><input name="Ad" required placeholder="Adınız" /></div>
-              <div class="field"><label>Soyad</label><input name="Soyad" required placeholder="Soyadınız" /></div>
-            </div>
-            <div class="form-grid">
-              <div class="field"><label>E-posta</label><input type="email" name="E-posta" required placeholder="ornek@eposta.com" /></div>
-              <div class="field"><label>Telefon (isteğe bağlı)</label><input name="Telefon" placeholder="+90 5xx xxx xx xx" /></div>
-            </div>
-            <div class="field">
-              <label>Çalışma Alanı</label>
-              <select name="Alan">
+<main id="icerik">
+<section class="giris-ic giris-ic--foto">
+  <div><h1>Konunuzu kısaca paylaşın.</h1><p>Hukuki destek aradığınız konuyu ve iletişim bilgilerinizi iletebilirsiniz; en kısa sürede dönüş yapılır.</p></div><img src="assets/cumba.jpg?v=3" alt="Oymalı taş cumbalı eski bir bina" />
+</section>
+<section class="form form--ic">
+  <div class="bilgiler">
+    <h2>İletişim bilgileri</h2>
+    <dl>
+      <div><dt>Telefon</dt><dd><a href="tel:+905494895834">0549 489 58 34</a></dd></div>
+      <div><dt>E-posta</dt><dd><a href="mailto:harunsahinbay@gmail.com">harunsahinbay@gmail.com</a></dd></div>
+      <div><dt>Adres</dt><dd>Hüseyinağa Mah. İstiklal Cd. No: 56/58 Kat: 3 Daire: 5, Beyoğlu / İstanbul</dd></div>
+      <div><dt>Çalışma saatleri</dt><dd>Pazartesi–Cuma, 09.00–18.00</dd></div>
+      <div><dt>Sosyal</dt><dd><a href="https://www.linkedin.com/in/harun-%C5%9Fahinbay-32a99615a/" target="_blank" rel="noopener">LinkedIn</a></dd></div>
+    </dl>
+    <p class="not"><strong>Göndermeden önce:</strong> İletişim formu üzerinden mesaj gönderilmesi tek başına avukat-müvekkil ilişkisi kurmaz. Gizli belgeleri ilk aşamada paylaşmayınız.</p>
+  </div>
+  <div><h2>Mesaj gönderin</h2>
+  <form data-konu="İletişim formu">
+    <div class="alanlar-form"><div><label for="f1">Ad</label><input id="f1" name="Ad" required /></div><div><label for="f2">Soyad</label><input id="f2" name="Soyad" required /></div><div><label for="f3">E-posta</label><input autocomplete="email" id="f3" type="email" name="E-posta" required /></div><div><label for="f4">Telefon (isteğe bağlı)</label><input type="tel" autocomplete="tel" id="f4" name="Telefon" /></div><div class="tam"><label for="f5">Çalışma alanı</label><select id="f5" name="Alan">
                 <option>İş Hukuku</option>
                 <option>Ceza Hukuku</option>
                 <option>İcra ve İflas Hukuku</option>
@@ -94,41 +56,40 @@
                 <option>Medya, Telif ve Prodüksiyon Hukuku</option>
                 <option>Tüketici ve Sözleşmeler Hukuku</option>
                 <option>Diğer / Emin değilim</option>
-              </select>
-            </div>
-            <div class="field">
-              <label>Kısa Açıklama</label>
-              <textarea name="Açıklama" rows="4" required placeholder="Konuyu kısaca özetleyiniz..."></textarea>
-            </div>
-            <button class="btn btn-primary" type="submit" style="width:100%;">Gönder</button>
-            <div class="form-status"></div>
-          </form>
-        </div>
-      </div>
-    </section>
-  
-    <section class="section section--cream">
-      <div class="container">
-        <div class="card">
-          <span class="kicker">Bilgilendirme</span>
-          <h2 style="margin:8px 0 14px;">İlk mesajda neler yazılmalı?</h2>
-          <p style="margin-top:12px;">Konunun ne olduğunu, hangi tarihte başladığını ve size bir bildirim ya da tebligat ulaşıp ulaşmadığını birkaç cümleyle belirtmeniz yeterlidir. Tebligat aldıysanız tebliğ tarihini ayrıca yazın; hukuki süreler çoğu zaman bu tarihten işlemeye başlar.</p>
-          <p style="margin-top:12px;">Kimlik numarası, sağlık bilgisi veya özel belgeler gibi hassas bilgileri ilk mesaja eklemeyin. Hangi belgelerin gerektiği görüşme sırasında belirlenir.</p>
-          <p style="margin-top:12px;">Genel bilgi için <a href="calisma-alanlari.html">çalışma alanları</a> ve <a href="makaleler.html">makaleler</a> sayfalarına bakabilirsiniz.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-bottom" style="padding-top:0;">
-        <span>© 2026 Şahinbay Hukuk ve Danışmanlık. Tüm hakları saklıdır.</span>
-        <span>Beyoğlu / İstanbul</span>
-      </div>
+              </select></div><div class="tam"><label for="f6">Kısa açıklama</label><textarea id="f6" name="Açıklama" rows="4" required></textarea></div></div>
+    <button class="dugme" type="submit">Gönder</button>
+    <p class="durum" role="status"></p>
+  </form></div>
+</section><section class="bilgi">
+  <h2>İlk mesajda neler yazılmalı?</h2>
+  <div><p>Konunun ne olduğunu, hangi tarihte başladığını ve size bir bildirim ya da tebligat ulaşıp ulaşmadığını birkaç cümleyle belirtmeniz yeterlidir. Tebligat aldıysanız tebliğ tarihini ayrıca yazın; hukuki süreler çoğu zaman bu tarihten işlemeye başlar.</p><p>Kimlik numarası, sağlık bilgisi veya özel belgeler gibi hassas bilgileri ilk mesaja eklemeyin. Hangi belgelerin gerektiği görüşme sırasında belirlenir.</p><p>Genel bilgi için <a href="calisma-alanlari.html">çalışma alanları</a> ve <a href="makaleler.html">makaleler</a> sayfalarına bakabilirsiniz.</p></div>
+</section>
+</main>
+<footer>
+  <div class="alt">
+    <div>
+      <a class="telefon" href="tel:+905494895834">0549 489 58 34</a>
+      <address>Hüseyinağa Mah. İstiklal Cd. No: 56/58 Kat: 3 Daire: 5, Beyoğlu / İstanbul<br /><a href="mailto:harunsahinbay@gmail.com">harunsahinbay@gmail.com</a></address>
+      <a class="dugme" href="randevu.html">Randevu talebi</a>
     </div>
-  </footer>
-  <script src="data.js?v=3"></script>
-  <script src="app.js?v=3"></script>
+    <div><h2>Çalışma alanları</h2><ul>
+<li><a href="calisma-alani/is-hukuku.html">İş Hukuku</a></li>
+<li><a href="calisma-alani/ceza-hukuku.html">Ceza Hukuku</a></li>
+<li><a href="calisma-alani/icra-iflas-hukuku.html">İcra ve İflas Hukuku</a></li>
+<li><a href="calisma-alani/kat-mulkiyeti-gayrimenkul.html">Kat Mülkiyeti ve Gayrimenkul Hukuku</a></li>
+<li><a href="calisma-alani/medya-telif-produksiyon.html">Medya, Telif ve Prodüksiyon Hukuku</a></li>
+<li><a href="calisma-alani/tuketici-sozlesmeler.html">Tüketici ve Sözleşmeler Hukuku</a></li>
+    </ul></div>
+    <div><h2>Büro</h2><ul>
+<li><a href="hakkimizda.html">Hakkımızda</a></li>
+<li><a href="makaleler.html">Makaleler</a></li>
+<li><a href="iletisim.html">İletişim</a></li>
+<li><a href="https://www.linkedin.com/in/harun-%C5%9Fahinbay-32a99615a/" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul></div>
+  </div>
+  <div class="kunye"><p>© 2026 Şahinbay Hukuk ve Danışmanlık. Bu sitedeki içerikler genel bilgilendirme amaçlıdır; hukuki danışmanlık veya reklam niteliği taşımaz.</p></div>
+</footer>
+<script src="menu.js?v=2"></script>
+<script src="form.js?v=2"></script>
 </body>
 </html>
