@@ -1,3 +1,4 @@
+@font-face{font-family:'Libre Caslon Text';src:url(assets/libre-caslon.woff2) format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Hanken Grotesk';src:url(assets/hanken-grotesk.woff2) format('woff2');font-weight:400 500;font-display:swap}
 /* Sade ana sayfa: tek yazı ailesi, tek fotoğraf */
 :root{--navy:#14233F;--deep:#070F1F;--silver:#D3D7DC;--soft:#4A586D;--pad:clamp(20px,5vw,80px);--f:'Hanken Grotesk','Helvetica Neue',Arial,sans-serif}
@@ -283,7 +284,29 @@ footer{padding-top:clamp(44px,4.4vw,64px)}
 .buro .unvan{margin-bottom:20px}
 .form select{-webkit-appearance:none;appearance:none;padding-right:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%2314233F' stroke-width='2'%3E%3Cpath d='m1 1 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center}
 
-/* 24.12 düzeltme: harf aralığı ve profil fotoğrafının boyu */
-h1,.acilis h1{letter-spacing:-.012em}h2,h3,.telefon,.alan h3,#yazi-liste li:first-child b{letter-spacing:-.005em}
-@media(min-width:861px){.buro{grid-template-columns:minmax(0,1fr) 320px}.buro>img{max-width:320px}}
-@media(max-width:860px){.buro>img{width:min(100%,280px);justify-self:start}}
+/* 24.12: klasik başlık yazısı (Libre Caslon Text) */
+:root{--b:'Libre Caslon Text',Georgia,serif}
+h1,h2,.acilis h1,.alan h3,.nasil h3,.adimlar h3,.prose h3,#yazi-liste li:first-child b{font-family:var(--b);font-weight:400}
+h1,.acilis h1{letter-spacing:-.03em;font-size:clamp(2.1rem,4.4vw,4.05rem);line-height:1.14}
+.giris-ic h1{font-size:clamp(1.9rem,3.5vw,3.15rem);line-height:1.18}
+h2{letter-spacing:-.02em;font-size:clamp(1.45rem,2.05vw,1.9rem)}.soz h2,.yer h2{font-size:clamp(1.7rem,2.9vw,2.6rem)}
+.cagri h2{font-size:clamp(1.6rem,2.5vw,2.2rem)}.prose h2{font-size:clamp(1.4rem,1.95vw,1.7rem)}#liste h2{font-size:1.25rem;letter-spacing:-.01em}
+.alan h3,.nasil h3,.adimlar h3,.prose h3{font-size:1.18rem;letter-spacing:-.01em}#yazi-liste li:first-child b{font-size:clamp(1.45rem,2.2vw,2rem);letter-spacing:-.02em;line-height:1.25}
+.alt h2{font-family:var(--f);font-weight:500;font-size:1.0625rem;letter-spacing:0}
+/* menüde randevu ve ikinci düğme */
+.ust .randevu{margin-left:clamp(20px,2.6vw,40px);padding:12px 22px;white-space:nowrap}
+.ikinci{display:inline-block;padding:14px 25px;border:1px solid var(--navy);color:var(--navy);text-decoration:none;font-weight:500;transition:background .2s,color .2s}.ikinci:hover{background:var(--navy);color:#fff}
+.acilis .ikinci{margin-left:12px}
+@media(max-width:1040px){.ust .randevu{display:none}}@media(max-width:400px){.acilis .ikinci{margin:12px 0 0;display:table}}
+/* kurucu bölümü */
+.kisi{background:#fff;padding:clamp(56px,6vw,92px) var(--pad)}
+.kisi__bas{display:flex;justify-content:space-between;align-items:center;gap:20px 40px;flex-wrap:wrap;padding-bottom:26px;border-bottom:1px solid var(--cizgi)}
+.kisi__bas h2{margin:0;font-size:clamp(1.7rem,2.9vw,2.6rem)}
+.kisi__ic{display:grid;grid-template-columns:280px minmax(0,1fr);gap:clamp(32px,4.5vw,72px);align-items:start;padding-top:36px}
+.kisi img{display:block;width:100%;aspect-ratio:1;object-fit:cover;padding:9px;border:1px solid var(--cizgi);background:#fff}
+.kisi p{color:var(--soft);font-size:1.0625rem;line-height:1.7;margin:0 0 18px;max-width:52em}
+.kisi .unvan{color:var(--navy);margin-bottom:16px}.kisi .unvan b{font-family:var(--b);font-weight:400;font-size:1.3rem;margin-bottom:4px}
+.okul{list-style:none;margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--cizgi);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px;color:var(--soft);font-size:1rem}
+.okul b{display:block;color:var(--navy);font-weight:500}
+@media(max-width:860px){.kisi__ic{grid-template-columns:minmax(0,1fr);padding-top:28px}.kisi img{width:220px}.okul{grid-template-columns:minmax(0,1fr)}}
+h1,h2,.acilis h1{word-spacing:.05em}
