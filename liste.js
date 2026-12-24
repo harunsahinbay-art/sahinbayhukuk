@@ -1,5 +1,5 @@
 // Makale listesi: konu düğmeleri ve arama
-const kucuk = s => s.toLocaleLowerCase('tr'), ara = document.getElementById('ara');
+const kucuk = s => s.toLocaleLowerCase('tr').replace(/['’]/g, ''), ara = document.getElementById('ara');
 const satirlar = [...document.querySelectorAll('#liste li')].map(li => [li, kucuk(li.textContent)]);
 const dugmeler = [...document.querySelectorAll('.suz button')];
 let konu = '0';

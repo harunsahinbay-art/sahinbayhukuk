@@ -1,3 +1,4 @@
+@font-face{font-family:'Hanken Grotesk';src:url(assets/hanken-grotesk.woff2) format('woff2');font-weight:400 500;font-display:swap}
 /* Sade ana sayfa: tek yazı ailesi, tek fotoğraf */
 :root{--navy:#14233F;--deep:#070F1F;--silver:#D3D7DC;--soft:#4A586D;--pad:clamp(20px,5vw,80px);--f:'Hanken Grotesk','Helvetica Neue',Arial,sans-serif}
 *{box-sizing:border-box}
@@ -281,3 +282,8 @@ footer{padding-top:clamp(44px,4.4vw,64px)}
 @media(max-width:600px){.nasil.dort ol,.alanlar-form{grid-template-columns:minmax(0,1fr)}}
 .buro .unvan{margin-bottom:20px}
 .form select{-webkit-appearance:none;appearance:none;padding-right:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%2314233F' stroke-width='2'%3E%3Cpath d='m1 1 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center}
+
+/* 24.12 düzeltme: harf aralığı ve profil fotoğrafının boyu */
+h1,.acilis h1{letter-spacing:-.012em}h2,h3,.telefon,.alan h3,#yazi-liste li:first-child b{letter-spacing:-.005em}
+@media(min-width:861px){.buro{grid-template-columns:minmax(0,1fr) 320px}.buro>img{max-width:320px}}
+@media(max-width:860px){.buro>img{width:min(100%,280px);justify-self:start}}
