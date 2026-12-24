@@ -310,3 +310,21 @@ h2{letter-spacing:-.02em;font-size:clamp(1.45rem,2.05vw,1.9rem)}.soz h2,.yer h2{
 .okul b{display:block;color:var(--navy);font-weight:500}
 @media(max-width:860px){.kisi__ic{grid-template-columns:minmax(0,1fr);padding-top:28px}.kisi img{width:220px}.okul{grid-template-columns:minmax(0,1fr)}}
 h1,h2,.acilis h1{word-spacing:.05em}
+/* 25.12: özgeçmiş simetrik: fotoğraf ve okul sütunu eş, düğme okul sütunuyla aynı hizada */
+.kisi__ic{grid-template-columns:280px minmax(0,1fr);gap:56px}
+.kisi__ic p:last-child{margin-bottom:0}
+.okul{margin:0;padding:0;border:0;grid-template-columns:minmax(0,1fr);gap:0}
+.okul li{padding:16px 0;border-top:1px solid var(--cizgi)}
+@media(min-width:1101px){
+.kisi__ic:has(.okul){grid-template-columns:280px minmax(0,1fr) 280px}
+.kisi__bas .ikinci{width:280px;text-align:center}
+.okul{height:280px;grid-template-rows:repeat(3,1fr)}
+.okul li{padding:0;display:flex;flex-direction:column;justify-content:center}
+.okul li:last-child{border-bottom:1px solid var(--cizgi)}
+.kisi__ic:not(:has(.okul))>div{columns:2;column-gap:56px}
+.kisi__ic:not(:has(.okul)) .unvan{column-span:all}
+.kisi__ic:not(:has(.okul)) p{break-inside:avoid}
+}
+@media(max-width:1100px){.okul{grid-column:2}}
+@media(max-width:860px){.kisi__ic,.kisi__ic:has(.okul){grid-template-columns:minmax(0,1fr);gap:32px}.okul{grid-column:1}}
+.yazilar.tas,.yer.tas{background:var(--tas)}
