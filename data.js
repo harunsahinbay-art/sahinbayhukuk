@@ -7,7 +7,7 @@ window.SITE_DATA = {
     phone: "+90 (549) 489 58 34",
     phoneHref: "tel:+905494895834",
     address: "Hüseyinağa Mah. İstiklal Cd. No: 56/58 Kat: 3 Daire: 5, Beyoğlu / İstanbul",
-    hours: "Pazartesi–Cuma, 09:00–18:00",
+    hours: "Pazartesi–Cuma, 09:00–18:00; Cumartesi, 09:30–15:30",
     linkedin: "https://www.linkedin.com/in/harun-%C5%9Fahinbay-32a99615a/"
   },
   services: [
