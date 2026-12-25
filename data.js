@@ -272,7 +272,7 @@ window.SITE_DATA = {
       externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
-      excerpt: "Müteahhite inşaat bitmeden devredilen 'avans' arsa paylarını satın alan üçüncü kişilerin tapuları neden iptal edilebiliyor? TMK m. 1023, öğretideki 4 dönme görüşü ve Yargıtay uygulaması.",
+      excerpt: "İnşaat bitmeden müteahhitten arsa payı veya daire alan kişinin tapusu iptal edilebilir mi? 2025 tarihli içtihadı birleştirme kararı, TMK m. 1023 ve öğretideki 4 dönme görüşü.",
       sections: [
         {
           heading: "1. Sorunun Kaynağı: İnşaat Bitmeden Yapılan 'Avans' Tapu Devirleri",
@@ -282,11 +282,11 @@ window.SITE_DATA = {
           ]
         },
         {
-          heading: "2. Yargıtay'ın Yerleşik Çizgisi ve TMK m. 1023'ün Sınırı",
+          heading: "2. Yargıtay'ın 2025 Tarihli İçtihat Değişikliği ve TMK m. 1023",
           paragraphs: [
-            "Yargıtay'ın yerleşik içtihatlarına göre, inşaat başlamadan veya tamamlanmadan yükleniciye yapılan arsa payı devirleri gerçek bir mülkiyet geçişi değil, 'avans' niteliğindedir. Yüklenici bu payların kesin mülkiyetini ancak inşaatı sözleşmeye uygun ve eksiksiz biçimde tamamlayıp teslim ettiğinde kazanır.",
-            "Bu nedenle arsa sahibi sözleşmeden döndüğünde sözleşme hiç yapılmamış gibi geçmişe etkili biçimde ortadan kalkar; yükleniciye yapılan devir hukuki sebepten yoksun kalır ve tescilin sebebe bağlılığı (illilik) ilkesi gereği tapu kaydı baştan itibaren yolsuz tescile dönüşür.",
-            "Yargıtay, yalnızca yükleniciden doğrudan pay alan ilk alıcıların değil, bu alıcılardan pay devralan sonraki üçüncü kişilerin kazanımlarının da TMK m. 1023 (tapu siciline güven / iyiniyet) kapsamında korunamayacağını kabul etmektedir. Gerekçe nettir: tapu kütüğündeki kayıtları inceleyen makul bir alıcı, taşınmazın arsa payı karşılığı inşaat ilişkisine tabi olduğunu ve yüklenicinin hak kazanmasının inşaatın tamamlanmasına bağlı bulunduğunu bilebilecek durumdadır."
+            "Yargıtay uzun süre, inşaat tamamlanmadan yükleniciye yapılan bu devirleri 'avans' saydı. Buna göre yüklenici edimini tamamlamadan paylara hak kazanamıyor, sözleşmeden dönülünce ondan pay alan üçüncü kişinin tapusu da iptal edilebiliyordu. Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu, 16.05.2025 tarihli ve E. 2024/1, K. 2025/2 sayılı kararıyla (Resmi Gazete, 18.07.2025, sayı 32959) bu içtihattan döndü.",
+            "Sözleşmenin sona ermesinin etkisi bakımından ise kural değişmedi: Dönme kural olarak geriye etkilidir. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 25.01.1984 tarihli ve E. 1983/3, K. 1984/1 sayılı kararına göre, yüklenici kendi kusuruyla işi zamanında bitirmeyip temerrüde düşmüşse ve olayın niteliği ile özelliği haklı gösteriyorsa, dürüstlük kuralı (TMK m. 2) gözetilerek fesih ileriye etkili sonuç doğurur.",
+            "2025 tarihli karara göre, sözleşme geriye etkili olarak feshedilse ya da geçersizliği tespit edilse bile, yükleniciden arsa payı veya bağımsız bölüm satın alan ya da lehine ipotek kurulan üçüncü kişinin iyiniyet iddiası dinlenir ve tapuya güvenerek iyiniyetle kazandığı hak korunur (TMK m. 1023). İyiniyet asıldır; aksini arsa sahibi ispat eder. Üçüncü kişinin iyiniyetli olmadığı anlaşılırsa taşınmaz arsa sahibine dönebilir. Yükleniciyle yakın akrabalık, düşük bedel veya taşınmazın kısa sürede el değiştirmesi kötüniyetin ispatında dikkate alınabilir. Arsa sahibi, sözleşmeyi tapuya şerh ettirerek üçüncü kişilerin iyiniyet iddiasını önleyebilir."
           ],
           callout: {
             title: "Daire Alıcıları İçin Kritik Uyarı",
@@ -308,7 +308,7 @@ window.SITE_DATA = {
         {
           heading: "4. Değerlendirme ve Uygulama Sonucu",
           paragraphs: [
-            "Yargıtay'ın yerleşik kararları, sonuçları itibarıyla ayni etkili dönme görüşüyle örtüşmektedir. Sözleşmeden geriye etkili dönüldüğünde, inşaat tamamlanmadığı için hak edilmemiş avans tapuların arsa sahibine iadesi ve üçüncü kişiler üzerindeki yolsuz tescillerin iptali yoluna gidilmektedir.",
+            "Yargıtay'ın 2025 öncesi kararları, sonuç bakımından ayni etkili dönme görüşüne yakındı. 16.05.2025 tarihli içtihadı birleştirme kararından sonra ise iyiniyetli üçüncü kişinin kazanımı korunmaktadır; tapunun iptali için üçüncü kişinin iyiniyetli olmadığının anlaşılması gerekir.",
             "Hem arsa sahipleri hem de projeden konut edinen alıcılar bakımından bu riskin yönetimi, sözleşmede aşamalı tapu devri (hakedişe bağlı devir) öngörülmesi ve alıcıların ödeme planını inşaatın gerçek ilerleme seviyesine bağlamasıyla mümkündür."
           ]
         }
@@ -354,16 +354,16 @@ window.SITE_DATA = {
           heading: "4. Toplu Rehnin Paraya Çevrilmesi ve Satış Sırası (TMK m. 873/3)",
           paragraphs: [
             "Alman hukukunda toplu rehin alacaklısı dilediği taşınmazı seçip sattırabildiği için doktrinde 'ipotek paşası' olarak anılır. Türk hukuku ise TMK m. 873/3 ile alacaklıya önemli bir sınır koymuştur: alacaklı, toplu rehne konu taşınmazların tamamı için aynı anda satış talep etmek zorundadır. Amaç, alacaklının bazı maliklerle anlaşıp diğer malikleri zarara uğratmasını engellemektir.",
-            "İcra memuru ise tüm taşınmazlar için satış istense dahi yalnızca alacağı karşılamaya zorunlu olanları satar. Uygulamada üç ayrı senaryo ortaya çıkar:"
+            "İcra memuru ise tüm taşınmazlar için satış istense dahi bunlardan ancak gerektiği kadarını paraya çevirir. Uygulamada üç ayrı senaryo ortaya çıkar:"
           ],
           list: [
             "Taşınmazlar aynı malike aitse: İcra memuru borcu karşılayacak kadar taşınmazı, malikin menfaatini gözeterek satar (sonraki sırada rehin/haciz alacaklısı varsa tümünün satışı gerekebilir).",
             "Taşınmazlar farklı maliklere aitse: Herkesin çıkarını korumak için tüm taşınmazlar satılır, alacak ödendikten sonra kalan bedel taşınmaz değerleri oranında maliklere dağıtılır. Ancak kefalet veya teminat amaçlı taşınmaz verenler varsa, öncelikle asıl borçluya ait taşınmazların satılması gerekir.",
-            "Sonraki sıradaki alacaklı satış isterse: Toplu rehin yükü tek taşınmazın değerini aşabildiğinden, Yargıtay rüçhanlı alacağın belirlenmesinde satışı istenen taşınmazın gerçek değerine orantılı rehin yükünün esas alınması gerektiğini kabul etmektedir."
+            "Sonraki sıradaki alacaklı satış isterse: Toplu rehin yükü tek taşınmazın değerini aşabildiğinden, sonraki sıradaki alacaklının satış istemesi zorlaşır."
           ],
           callout: {
             title: "İcra Takibinde Yargıtay Ölçütü (E. 2018/97, K. 2018/756, 05.02.2018)",
-            text: "Kredi sözleşmesinde şirket ve müteselsil kefillere ait birden fazla taşınmaz üzerinde toplu ipotek kurulduğu bir dosyada, takibin yalnızca bir kısım taşınmaz yerine tüm taşınmazlar hakkında birlikte yürütülmesi gerektiği (TMK m. 873/3) ve satış aşamasında asıl borçlunun taşınmazlarına öncelik verilmesi gerektiği vurgulanmıştır."
+            text: "Kredi sözleşmesinde şirket ve müteselsil kefillere ait birden fazla taşınmaz üzerinde toplu ipotek kurulduğu bir dosyada, tüm taşınmazlar hakkında aynı anda takibe girişilip birlikte satışlarının istenmesi gerektiği (TMK m. 873/3) belirtilmiş, şikayeti reddeden karar bozulmuştur."
           }
         }
       ]
