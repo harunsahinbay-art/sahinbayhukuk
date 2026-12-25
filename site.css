@@ -403,3 +403,9 @@ footer{padding:44px var(--pad) 26px}
 /* 25.12: C1, numara düğmede */.genis .satir2{position:relative;z-index:1;width:min(620px,50vw);margin-top:46px;grid-template-columns:1fr 1fr;gap:0 32px}.satir2 b{display:block;font-family:var(--b);font-weight:400;font-size:1.3rem;line-height:1.35;margin-bottom:4px}
 @media(max-width:1250px) and (min-width:861px){.genis .satir2{width:41vw;grid-template-columns:1fr 1fr;gap:0 20px}}
 @media(max-width:860px){.genis .satir2{width:auto;margin:0;grid-template-columns:1fr 1fr;gap:0 20px}.genis .satir2 p{display:block;font-size:1rem}.satir2 b{font-size:1.15rem}}@media(max-width:860px){.genis__a>div{display:flex;gap:8px}.genis__a>div>a{padding-left:16px;padding-right:16px;white-space:nowrap}.genis .ikinci{margin-left:0}}
+/* 25.12: logo daha büyük; üst menü ve ana sayfa açılışı kenara yaslı, aynı hizada */
+.logo img{width:clamp(228px,19.5vw,350px);margin-left:-12px}
+@media(min-width:861px){header.ust,.genis{--pad:clamp(28px,2.6vw,56px)}}
+@media(min-width:861px) and (max-width:1200px){.ust ul{gap:24px}}
+@media(max-width:359px){.logo img{width:204px}}
+@media(max-width:359px){.genis__a>div>a{padding-left:11px;padding-right:11px;font-size:.95rem}}
