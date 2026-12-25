@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://sahinbayhukuk.com/randevu.html" />
   <meta name="description" content="Şahinbay Hukuk ve Danışmanlık ön görüşme ve randevu talebi formu; İstanbul’daki büroyla iletişim bilgileri." />
   <link rel="icon" href="assets/favicon.ico" />
-  <link rel="stylesheet" href="site.css?v=11" />
+  <link rel="stylesheet" href="site.css?v=12" />
   <link rel="preload" href="assets/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="assets/libre-caslon.woff2" as="font" type="font/woff2" crossorigin />
 </head>
@@ -38,7 +38,7 @@
   <div class="adimlar"><h2>Üç adımda randevu</h2><ol><li><span>01</span><h3>Bilgilerinizi paylaşın</h3><p>İletişim bilgilerinizi ve konunun kısa özetini iletin.</p></li><li><span>02</span><h3>Konuyu değerlendirelim</h3><p>Ön inceleme yapılarak uygun görüşme şekli (ofis veya çevrim içi) belirlenir.</p></li><li><span>03</span><h3>Tarih ve saati netleştirelim</h3><p>Seçtiğiniz iletişim kanalından randevu teyidi paylaşılır.</p></li></ol></div>
   <div><h2>Randevu formu</h2>
   <form data-konu="Randevu talebi">
-    <div class="alanlar-form"><div class="tam"><label for="f1">Ad soyad</label><input autocomplete="name" id="f1" name="Ad Soyad" required /></div><div><label for="f2">E-posta</label><input autocomplete="email" id="f2" type="email" name="E-posta" required /></div><div><label for="f3">Telefon</label><input type="tel" autocomplete="tel" id="f3" name="Telefon" required /></div><div><label for="f4">Tercih edilen tarih</label><input id="f4" type="date" name="Tercih Edilen Tarih" /></div><div><label for="f5">Tercih edilen saat</label><input id="f5" type="time" name="Tercih Edilen Saat" /></div><div class="tam"><label for="f6">Çalışma alanı</label><select id="f6" name="Çalışma Alanı">
+    <div class="alanlar-form"><div class="tam"><label for="f1">Ad soyad</label><input autocomplete="name" id="f1" name="Ad Soyad" required /></div><div><label for="f2">E-posta (isteğe bağlı)</label><input autocomplete="email" id="f2" type="email" name="E-posta" /></div><div><label for="f3">Telefon</label><input type="tel" autocomplete="tel" id="f3" name="Telefon" required /></div><div><label for="f4">Tercih edilen tarih</label><input id="f4" type="date" name="Tercih Edilen Tarih" /></div><div><label for="f5">Tercih edilen saat</label><input id="f5" type="time" name="Tercih Edilen Saat" /></div><div class="tam"><label for="f6">Çalışma alanı</label><select id="f6" name="Çalışma Alanı">
                 <option>İş Hukuku</option>
                 <option>Ceza Hukuku</option>
                 <option>İcra ve İflas Hukuku</option>
@@ -48,7 +48,7 @@
                 <option>Aile ve Miras Hukuku</option>
                 <option>Diğer / Emin değilim</option>
               </select></div><div class="tam"><label for="f7">Kısa özet</label><textarea id="f7" name="Kısa Özet" rows="4" required></textarea></div></div>
-    <button class="dugme" type="submit">Randevu talep et</button>
+    <div class="gonder"><button class="dugme" type="submit">WhatsApp’tan yaz</button><button class="ikinci" type="submit" value="posta">E-postayla gönder</button></div>
     <p class="durum" role="status"></p>
   </form></div>
 </section><section class="bilgi">
@@ -71,6 +71,6 @@
   <div class="kunye"><p>© 2026 Şahinbay Hukuk ve Danışmanlık. Bu sitedeki içerikler genel bilgilendirme amaçlıdır; hukuki danışmanlık veya reklam niteliği taşımaz.</p></div>
 </footer>
 <script src="menu.js?v=11"></script>
-<script src="form.js?v=11"></script>
+<script src="form.js?v=12"></script>
 </body>
 </html>
