@@ -378,3 +378,28 @@ footer{padding:44px var(--pad) 26px}
 @media(max-width:860px){.sorular.iki{grid-template-columns:minmax(0,1fr);gap:0}.sorular.iki h2{margin-bottom:20px}.sorular.iki>div+div details:first-child{border-top:0}}
 @media(min-width:861px){.gorusme .form{padding-right:clamp(28px,5vw,80px)}}
 .sor{font-size:1.125rem;line-height:1.4;padding:18px 0}
+
+/* 25.12: açılış: tek geniş fotoğraf, solda ad ve görevler */
+.genis{position:relative;background:#B29C8D;color:var(--navy);min-height:clamp(640px,40vw,780px);padding:48px var(--pad);display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.genis picture,.genis picture img{position:absolute;inset:0;width:100%;height:100%}.genis picture img{object-fit:cover;object-position:100% 0}
+.genis__a,.genis nav{position:relative;z-index:1;width:min(620px,50vw)}
+.genis h1{font-size:min(86px,6.93vw);line-height:1.04;letter-spacing:-.03em;margin:0 0 20px;white-space:nowrap}.genis h1 span{display:block;font-size:.4em;letter-spacing:0;line-height:1.3;margin-bottom:.1em}
+.genis p{font-size:1.125rem;margin:0 0 26px;max-width:31em;text-wrap:pretty}.genis .ikinci{margin-left:12px;display:inline-block}
+.genis nav{margin-top:46px}.genis nav p{font-size:1rem;margin:0 0 10px;max-width:none}
+.genis ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.genis li{border-top:1px solid rgba(20,35,63,.38)}.genis li a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 0;color:inherit;text-decoration:none;font-family:var(--b);font-size:1.3rem;line-height:1.35}
+.genis li a::after{content:"\2192";font-family:var(--f);font-size:1.05rem}.genis li a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+@media(max-width:860px){.genis{display:block;padding:0;min-height:0;background:var(--zemin)}.genis picture{height:158vw;bottom:auto}.genis picture img{object-position:50% 100%}
+.genis__a{width:auto;height:158vw;padding:28px 20px 0}.genis h1{font-size:12.1vw;margin-bottom:12px}.genis p{display:none}.genis h1+p+div{margin-top:18px}.genis .ikinci{margin-left:8px}
+.genis nav{width:auto;margin:0;padding:22px 20px 14px}.genis nav p{display:block;color:var(--soft)}.genis ul{grid-template-columns:1fr}.genis li{border-color:var(--cizgi)}.genis li a{font-size:1.18rem;padding:13px 0}}
+@media(max-width:1250px) and (min-width:861px){.genis nav{width:41vw}.genis ul{gap:0 20px}.genis li a{font-size:1.1rem}}
+
+/* 25.12: açılışta iletişim satırı */
+.genis{min-height:clamp(680px,43vw,840px)}
+.genis .ilet{border-top:1px solid rgba(20,35,63,.38);padding-top:22px;display:grid;grid-template-columns:auto 1fr;gap:0 36px;align-items:start}.ilet a{font-family:var(--b);font-size:1.4rem;line-height:1.25;color:inherit;text-decoration:none;white-space:nowrap}.ilet a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}.genis .ilet p{font-size:1.0625rem;line-height:1.6;margin:0;max-width:none}
+@media(max-width:1250px) and (min-width:861px){.genis .ilet{grid-template-columns:1fr;gap:8px}}
+@media(max-width:860px){.genis{min-height:0}.genis .ilet{grid-template-columns:1fr;gap:6px;border:0;padding:24px 20px 26px}.genis .ilet p{color:var(--navy)}}
+
+/* 25.12: C1, numara düğmede */.genis .satir2{position:relative;z-index:1;width:min(620px,50vw);margin-top:46px;grid-template-columns:1fr 1fr;gap:0 32px}.satir2 b{display:block;font-family:var(--b);font-weight:400;font-size:1.3rem;line-height:1.35;margin-bottom:4px}
+@media(max-width:1250px) and (min-width:861px){.genis .satir2{width:41vw;grid-template-columns:1fr 1fr;gap:0 20px}}
+@media(max-width:860px){.genis .satir2{width:auto;margin:0;grid-template-columns:1fr 1fr;gap:0 20px}.genis .satir2 p{display:block;font-size:1rem}.satir2 b{font-size:1.15rem}}@media(max-width:860px){.genis__a>div{display:flex;gap:8px}.genis__a>div>a{padding-left:16px;padding-right:16px;white-space:nowrap}.genis .ikinci{margin-left:0}}
