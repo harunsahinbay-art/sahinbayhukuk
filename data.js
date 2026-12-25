@@ -566,11 +566,11 @@ window.SITE_DATA = {
       readTime: "3 dk okuma",
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
-      excerpt: "Yargıtay 3. HD, tacirler arasında kararlaştırılan cezai şartın tenkisi için malvarlığının bir bütün olarak uzman bilirkişilerce incelenmesi gerektiğini hatırlattı.",
+      excerpt: "Yargıtay 3. HD'nin dosyasında, cezai şartın tacir kiracıyı iktisaden mahvedip etmeyeceği, malvarlığı bir bütün olarak uzman bilirkişilere inceletilerek belirlendi.",
       body: [
-        "Tacir sıfatını haiz taraflar bakımından \"cezai şart fahiş\" savunması tek başına indirim için yeterli kabul edilmemektedir.",
+        "Tacir borçlu, cezai şartın yalnızca aşırı olduğunu ileri sürerek indirim isteyemez (TTK m. 22); Yargıtay, cezanın borçluyu iktisaden mahvedecek ağırlıkta olması halinde indirimi kabul etmektedir.",
         "Yargıtay 3. Hukuk Dairesi'nin incelediği geç tahliye cezasına ilişkin dosyada ilk derece mahkemesi indirim yapmış, bölge adliye mahkemesi ise indirimi kaldırarak davayı reddetmiştir.",
-        "Daire ölçütü açıkça ortaya koymuştur: kararlaştırılan cezai şart, dava tarihi itibarıyla tacir şirketi iktisaden mahvedecek ve ticari hayatını eskisi gibi sürdüremeyecek hale getirecek kadar ağır mıdır? Bu hususun tespiti için şirketin malvarlığı bir bütün olarak uzman bilirkişilerce incelenmelidir. Yapılan incelemede bu ağırlık tespit edilmediğinden davanın reddi kararı onanmıştır.",
+        "Daire 12.02.2025 tarihli ilamıyla bu kararı eksik inceleme nedeniyle bozmuş; cezai şartın dava tarihi itibarıyla tacir şirketi iktisaden mahvedecek ve ticari hayatını eskisi gibi sürdürmesine imkan tanımayacak derecede ağır olup olmadığının, malvarlığı bir bütün olarak uzman bilirkişilerce incelenerek belirlenmesini istemiştir. Bozmaya uyan bölge adliye mahkemesi, cezanın şirketin mahvına yol açmayacağını saptayıp davayı yeniden reddetmiş, Daire 28.04.2026 tarihli kararıyla bunu onamıştır.",
         "Uygulamada bu yöndeki savunmaların mali tablolar ve bilanço verileri hazırlanmadan kurulmaması; daha koruyucu bir yöntem olarak ceza hükümlerinin sözleşme imzalanmadan önce müzakere edilmesi önem taşır.",
         "Kaynak Karar: Yargıtay 3. Hukuk Dairesi, 2026/526 E., 2026/2532 K., 28.04.2026"
       ]
@@ -583,12 +583,12 @@ window.SITE_DATA = {
       readTime: "3 dk okuma",
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
-      excerpt: "Yargıtay Ceza Genel Kurulu, karar tarihinde yürürlükte olmayan hükme dayanılarak yorumla verilen ses ve görüntü kaydı iznini hukuka aykırı buldu.",
+      excerpt: "Yargıtay Ceza Genel Kurulu, 2021'de CMK m. 139'un yorumuyla verilen ses ve görüntü kaydı iznini kanuni dayanaktan yoksun, kaydı hukuka aykırı buldu.",
       body: [
         "Gizli soruşturmacıya ses ve görüntü kaydı izni, açık kanuni dayanak bulunmaksızın yorum yoluyla verilemez.",
         "Yargıtay Ceza Genel Kurulu'nun incelediği dosyada sulh ceza hakimliği 2021 yılında CMK m. 139 uyarınca gizli soruşturmacı görevlendirmiş, kayıt iznini de aynı maddenin 4. ve 7. fıkralarını yorumlayarak vermiştir.",
-        "Ceza Genel Kurulu bu kaydı hukuka aykırı bulmuştur: kayıt iznine açık dayanak oluşturan düzenleme 7445 sayılı Kanun m. 19 ile 2023 yılında yürürlüğe girmiş olup, dosyada CMK m. 140 kapsamında alınmış ayrı bir hakim kararı da bulunmamaktadır. Bu nedenle kayıt hükme esas alınamamıştır.",
-        "Koruma tedbiri kararlarının denetiminde ilk kontrol edilmesi gereken husus, dayanak gösterilen kanun hükmünün tedbir kararının verildiği tarihte yürürlükte olup olmadığıdır.",
+        "Ceza Genel Kurulu bu kaydı hukuka aykırı bulmuştur: uyuşturucu imal ve ticareti suçunda kamuya açık yerler ve işyerleri için kayıt iznine açık dayanak oluşturan düzenleme 7445 sayılı Kanun m. 19 ile 05.04.2023'te yürürlüğe girmiştir; dosyada CMK m. 140 kapsamında alınmış ayrı bir hakim kararı da bulunmamaktadır. Bu nedenle kayıt hükme esas alınamamıştır. Sanık beraat etmemiş; mahkemedeki ikrarı nedeniyle etkin pişmanlık indirimi (TCK m. 192/3) uygulanan mahkumiyet isabetli bulunmuştur.",
+        "Koruma tedbiri kararlarının denetiminde bakılması gereken noktalardan biri, tedbir kararının verildiği tarihte yürürlükteki kanunun o tedbire açıkça izin verip vermediğidir.",
         "Kaynak Karar: Yargıtay Ceza Genel Kurulu, 2025/632 E., 2026/253 K., 22.04.2026 (Oy çokluğuyla)"
       ]
     },
