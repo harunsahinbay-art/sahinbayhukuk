@@ -1,17 +1,18 @@
 # Şahinbay Hukuk ve Danışmanlık
 
-> Av. Harun Şahinbay, LL.M. — İş, ceza, icra-iflas, kat mülkiyeti, medya ve tüketici hukuku alanlarında avukatlık ve hukuki danışmanlık. Beyoğlu, İstanbul.
+> Av. Harun Şahinbay, LL.M. — İş, ceza, icra-iflas, kat mülkiyeti, medya, tüketici, aile ve miras hukuku alanlarında avukatlık ve hukuki danışmanlık. Beyoğlu, İstanbul.
 
 Site dili Türkçedir. Makaleler genel bilgilendirme amaçlıdır; hukuki danışmanlık yerine geçmez.
 
 ## Temel sayfalar
 - [Hakkımızda](https://sahinbayhukuk.com/hakkimizda.html): Av. Harun Şahinbay, LL.M. ve Şahinbay Hukuk ve Danışmanlık hakkında eğitim, sicil ve çalışma ilkeleri.
-- [Çalışma Alanları](https://sahinbayhukuk.com/calisma-alanlari.html): Şahinbay Hukuk ve Danışmanlık çalışma alanları: İş, Ceza, İcra-İflas, Kat Mülkiyeti, Medya ve Telif, Tüketici ve Sözleşmeler Hukuku.
+- [Çalışma Alanları](https://sahinbayhukuk.com/calisma-alanlari.html): Şahinbay Hukuk ve Danışmanlık çalışma alanları: İş, Ceza, İcra-İflas, Kat Mülkiyeti, Medya ve Telif, Tüketici ve Sözleşmeler, Aile ve Miras Hukuku.
 - [Makaleler](https://sahinbayhukuk.com/makaleler.html): Güncel Yargıtay kararları ve hukuki bilgilendirme notları — Şahinbay Hukuk ve Danışmanlık.
 - [İletişim](https://sahinbayhukuk.com/iletisim.html): Şahinbay Hukuk ve Danışmanlık iletişim bilgileri: Beyoğlu İstanbul adres, telefon ve e-posta.
 - [Randevu Talebi](https://sahinbayhukuk.com/randevu.html): Şahinbay Hukuk ve Danışmanlık ön görüşme ve randevu talebi.
 
 ## Çalışma alanları
+- [Aile ve Miras Hukuku](https://sahinbayhukuk.com/calisma-alani/aile-ve-miras-hukuku.html): Boşanma, nafaka, mal paylaşımı, vasiyetname ve miras uyuşmazlıkları. Beyoğlu, İstanbul — Av. Harun Şahinbay, LL.M.
 - [Ceza Hukuku](https://sahinbayhukuk.com/calisma-alani/ceza-hukuku.html): Soruşturma ve kovuşturma aşamalarında müdafilik, müşteki vekilliği ve uzlaştırma. Beyoğlu, İstanbul — Av. Harun Şahinbay, LL.M.
 - [İcra ve İflas Hukuku](https://sahinbayhukuk.com/calisma-alani/icra-iflas-hukuku.html): Alacak takibi, haciz ve faktoring süreçleri, iflas ve konkordato hukuku. Beyoğlu, İstanbul — Av. Harun Şahinbay, LL.M.
 - [İş Hukuku](https://sahinbayhukuk.com/calisma-alani/is-hukuku.html): İş sözleşmeleri, fesih süreçleri, işçilik alacakları ve kurumsal iş hukuku danışmanlığı. Beyoğlu, İstanbul — Av. Harun Şahinbay, LL.M.
@@ -46,7 +47,7 @@ Site dili Türkçedir. Makaleler genel bilgilendirme amaçlıdır; hukuki danı�
 - [Sosyal Medyada Kişilik Hakkı, Kişisel Verilerin Korunması ve Veri Sahibinin Rızası](https://sahinbayhukuk.com/makale/sosyal-medyada-kisisel-verilerin-korunmasi-ve-riza.html): Sosyal medyada izinsiz paylaşım, etiketleme, çerezler, 'ailevi istisna'nın sınırları, opt-in / opt-out rıza ayrımı ve KVKK ile TCK kapsamındaki yaptırımlar.
 - [Tacirlerde Cezai Şartın İndirilmesi: "İktisaden Mahvolma" Ölçütü](https://sahinbayhukuk.com/makale/tacirlerde-cezai-sartin-indirilmesi.html): Yargıtay 3. HD, tacirler arasında kararlaştırılan cezai şartın tenkisi için malvarlığının bir bütün olarak uzman bilirkişilerce incelenmesi gerektiğini hatırlattı.
 - [Teslime Bağlı Taşınır Rehni (TMK m. 939–949): Kuruluşu, Kapsamı, Haklar ve Sona Erme](https://sahinbayhukuk.com/makale/teslime-bagli-tasinir-rehni.html): Taşınır rehninde sıkı teslim ve kamuya açıklık ilkesi, hükmen teslimin neden geçersiz olduğu, art rehin, Lex Commissoria yasağı, alacaklının saklama–kullanmama borçları ve sona erme hâlleri.
-- [Tüketici hakem heyetine nasıl başvurulur?](https://sahinbayhukuk.com/makale/tuketici-hakem-heyetine-basvuru.html): 2026 parasal sınırı, yetkili heyet, e-Devlet başvurusu, gerekli belgeler, karar süresi, icra ve iki haftalık itiraz süresi adım adım.
+- [Tüketici hakem heyetine nasıl başvurulur?](https://sahinbayhukuk.com/makale/tuketici-hakem-heyetine-basvuru.html): 2026 ve 2027 parasal sınırı, yetkili heyet, e-Devlet başvurusu, gerekli belgeler, karar süresi, icra ve iki haftalık itiraz süresi adım adım.
 - [Vasiyetname nasıl yapılır, saklı pay nedir?](https://sahinbayhukuk.com/makale/vasiyetname-ve-sakli-pay.html): Resmi, el yazılı ve sözlü vasiyetname nasıl yapılır? Saklı pay kimlerin, tenkis ve iptal davası süreleri neler? Sayısal örnekli rehber.
 
 - [Trafik kazasında maddi ve manevi tazminat](https://sahinbayhukuk.com/makale/trafik-kazasinda-maddi-ve-manevi-tazminat.html): Trafik kazasında sürücü, araç sahibi, sigorta ve Güvence Hesabından neler istenir? Manevi tazminat, değer kaybı, kusur ve zamanaşımı rehberi.

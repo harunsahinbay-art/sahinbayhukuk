@@ -111,12 +111,29 @@ window.SITE_DATA = {
         "Tüketici Hakem Heyeti ve Tüketici Mahkemesi başvuruları",
         "Ayıplı mal ve hizmet kaynaklı tazminat talepleri",
         "Ticari ve bireysel sözleşmelerin hazırlanması ve revizyonu",
-        "Tüketici ve borçlar mevzuatı nitelikli hesaplamaları",
-        "Aile ve miras hukukundan doğan uyuşmazlıklar"
+        "Tüketici ve borçlar mevzuatı nitelikli hesaplamaları"
       ],
       faqs: [
         { q: "Tüketici uyuşmazlıklarında hangi merci görevlidir?", a: "Uyuşmazlık bedeline göre her yıl güncellenen parasal sınırlar dahilinde Tüketici Hakem Heyetleri, sınırın üzerindeki uyuşmazlıklarda ise zorunlu arabuluculuk sonrası Tüketici Mahkemeleri görevlidir." },
         { q: "İmzalanmadan önce sözleşme incelemesi yapılabilir mi?", a: "Evet. Cezai şart, fesih, yetki ve sorumluluk hükümlerinin imza öncesinde gözden geçirilmesi olası uyuşmazlık risklerini azaltır." }
+      ]
+    },
+    {
+      slug: "aile-ve-miras-hukuku",
+      name: "Aile ve Miras Hukuku",
+      summary: "Boşanma, nafaka, mal paylaşımı, vasiyetname ve miras uyuşmazlıkları.",
+      headline: "Aile ve miras uyuşmazlıklarında açık ve planlı hukuki destek.",
+      intro: "Boşanma, velayet, nafaka ve mal rejimi uyuşmazlıkları ile vasiyetname, mirasın reddi ve miras paylaşımı süreçlerinde danışmanlık ve dava takibi yapılmaktadır.",
+      items: [
+        "Anlaşmalı ve çekişmeli boşanma davaları",
+        "Velayet, nafaka ve kişisel ilişki uyuşmazlıkları",
+        "Mal rejiminin tasfiyesi ve ziynet alacağı",
+        "Mirasın reddi, vasiyetname ve tenkis davaları",
+        "Miras paylaşımı ve ortaklığın giderilmesi"
+      ],
+      faqs: [
+        { q: "Anlaşmalı boşanma için şartlar nelerdir?", a: "Evliliğin en az bir yıl sürmüş olması, eşlerin birlikte başvurması ya da birinin diğerinin davasını kabul etmesi gerekir. Hakim tarafları bizzat dinler ve mali sonuçlar ile çocukların durumuna ilişkin anlaşmayı uygun bulursa boşanmaya karar verir (TMK m. 166/3)." },
+        { q: "Mirası reddetme süresi ne kadardır?", a: "Kural olarak üç aydır. Yasal mirasçılar için süre, mirasçı olduklarını daha sonra öğrendikleri ispat edilmedikçe, mirasbırakanın ölümünü öğrendikleri tarihte başlar (TMK m. 606). Ret beyanı sulh hukuk mahkemesine yapılır (m. 609)." }
       ]
     }
   ],
@@ -713,7 +730,7 @@ window.SITE_DATA = {
       seoTitle: "Ayıplı Araç ve Telefon İadesi",
       category: "Tüketici Hukuku",
       date: "19 Aralık 2026",
-      lastmod: "2026-12-19",
+      lastmod: "2026-12-25",
       readTime: "10 dk okuma",
       externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
@@ -783,7 +800,7 @@ window.SITE_DATA = {
       seoTitle: "İnternet dolandırıcılığında para iadesi",
       category: "Ceza Hukuku",
       date: "22 Aralık 2026",
-      lastmod: "2026-12-22",
+      lastmod: "2026-12-25",
       readTime: "10 dk okuma",
       externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
@@ -811,12 +828,12 @@ window.SITE_DATA = {
       seoTitle: "Tüketici hakem heyetine başvuru",
       category: "Tüketici Hukuku",
       date: "22 Aralık 2026",
-      lastmod: "2026-12-22",
+      lastmod: "2026-12-25",
       readTime: "9 dk okuma",
       externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
-      excerpt: "2026 parasal sınırı, yetkili heyet, e-Devlet başvurusu, gerekli belgeler, karar süresi, icra ve iki haftalık itiraz süresi adım adım.",
+      excerpt: "2026 ve 2027 parasal sınırı, yetkili heyet, e-Devlet başvurusu, gerekli belgeler, karar süresi, icra ve iki haftalık itiraz süresi adım adım.",
       body: []
     },
     {
