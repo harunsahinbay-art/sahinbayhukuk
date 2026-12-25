@@ -550,17 +550,13 @@ window.SITE_DATA = {
       title: "İstifa Dilekçesinde \"Yasal Haklarımı Alarak\" İfadesi ve Kıdem Tazminatı",
       category: "İş Hukuku",
       date: "8 Aralık 2026",
-      readTime: "3 dk okuma",
+      lastmod: "2026-12-25",
+      readTime: "6 dk okuma",
+      externalFile: true,
       author: "Av. Harun Şahinbay, LL.M.",
       featured: false,
-      excerpt: "Yargıtay 9. HD'nin 2025/6890 E., 2026/406 K. sayılı kararında, savunma sonrası verilen el yazılı istifa dilekçesindeki \"yasal haklarımı alarak\" ibaresinin tek başına ikale icabı sayılmadığı vurgulandı.",
-      body: [
-        "İstifa dilekçesine \"yasal haklarımı alarak\" yazılması, kıdem ve ihbar tazminatını kendiliğinden doğurmamaktadır.",
-        "Yargıtay 9. Hukuk Dairesi'nin incelediği olayda işçiden belirli bir eylemi nedeniyle savunma istenmiş, işçi birkaç gün sonra el yazısıyla istifa dilekçesi sunmuştur. Bölge adliye mahkemesi, dilekçedeki bu ifadeyi ikale (bozma sözleşmesi) icabı olarak değerlendirmiştir.",
-        "Daire bu değerlendirmeye katılmamıştır: işçinin iradesinin baskı altında feshedildiği ispatlanmamış; eylem, savunma ve tüm dosya kapsamı birlikte değerlendirildiğinde söz konusu ifadenin sonuca etkisi bulunmadığı kabul edilerek kıdem ve ihbar tazminatı taleplerinin reddi gerektiği belirtilmiştir.",
-        "Uygulamada bu karar her benzer dilekçeye otomatik olarak genellenmemeli; ancak tazminat beklentisinin tek bir cümleye bağlanmasının riskli olduğu gözetilmelidir. Asıl belirleyici unsur, feshin gerçekte hangi iradeyle ve hangi olgusal zeminde gerçekleştiğinin somut delillerle ortaya konmasıdır.",
-        "Kaynak Karar: Yargıtay 9. Hukuk Dairesi, 2025/6890 E., 2026/406 K., 20.01.2026"
-      ]
+      excerpt: "İstifa dilekçesine \"yasal haklarımı alarak\" yazmak kıdem tazminatı kazandırır mı? İstifada istisnalar, baskıyla alınan dilekçe, ispat ve süreler.",
+      body: []
     },
     {
       slug: "tacirlerde-cezai-sartin-indirilmesi",
