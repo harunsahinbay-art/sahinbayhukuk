@@ -859,6 +859,34 @@ window.SITE_DATA = {
       featured: false,
       excerpt: "2027 aidat zammında %27,83 sınırı hangi projeye uygulanır? Genel kurul onayı, gider paylaşımı, itiraz süreleri ve ödenmeyen aidat.",
       body: []
+    },
+    {
+      slug: "ihbar-tazminati-kac-hafta",
+      title: "İhbar tazminatı kaç haftalık ücret, kim alır?",
+      seoTitle: "İhbar tazminatı kaç hafta?",
+      category: "İş Hukuku",
+      date: "26 Aralık 2026",
+      lastmod: "2026-12-26",
+      readTime: "7 dk okuma",
+      externalFile: true,
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "İhbar tazminatı kıdeme göre 2, 4, 6 ya da 8 haftalık ücrettir. Kim alır, istifada ne olur, nasıl hesaplanır, hangi kesintiler yapılır?",
+      body: []
+    },
+    {
+      slug: "nafaka-odenmezse-ne-olur",
+      title: "Nafaka ödenmezse ne olur?",
+      seoTitle: "Ödenmeyen nafaka: icra ve hapis",
+      category: "Aile Hukuku",
+      date: "26 Aralık 2026",
+      lastmod: "2026-12-26",
+      readTime: "7 dk okuma",
+      externalFile: true,
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Nafaka ödenmezse icra takibi, maaş haczi ve üç aya kadar tazyik hapsi gündeme gelir. Şikayet süreleri, itiraz yolları ve ödeyemeyenin davası.",
+      body: []
     }
   ],
   faqs: [
