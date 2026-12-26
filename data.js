@@ -845,6 +845,20 @@ window.SITE_DATA = {
       featured: false,
       excerpt: "Resmi, el yazılı ve sözlü vasiyetname nasıl yapılır? Saklı pay kimlerin, tenkis ve iptal davası süreleri neler? Sayısal örnekli rehber.",
       body: []
+    },
+    {
+      slug: "aidat-zammi-2027-siniri",
+      title: "2027’de aidat zammının sınırı var mı?",
+      seoTitle: "2027 aidat zammı sınırı",
+      category: "Kat Mülkiyeti Hukuku",
+      date: "26 Aralık 2026",
+      lastmod: "2026-12-26",
+      readTime: "7 dk okuma",
+      externalFile: true,
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "2027 aidat zammında %27,83 sınırı hangi projeye uygulanır? Genel kurul onayı, gider paylaşımı, itiraz süreleri ve ödenmeyen aidat.",
+      body: []
     }
   ],
   faqs: [
