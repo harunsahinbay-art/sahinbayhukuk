@@ -887,6 +887,20 @@ window.SITE_DATA = {
       featured: false,
       excerpt: "Nafaka ödenmezse icra takibi, maaş haczi ve üç aya kadar tazyik hapsi gündeme gelir. Şikayet süreleri, itiraz yolları ve ödeyemeyenin davası.",
       body: []
+    },
+    {
+      slug: "tutukluluga-itiraz-nasil-yapilir",
+      title: "Tutukluluğa nasıl itiraz edilir?",
+      seoTitle: "Tutukluluğa itiraz: süre ve merci",
+      category: "Ceza Hukuku",
+      date: "26 Aralık 2026",
+      lastmod: "2026-12-26",
+      readTime: "7 dk okuma",
+      externalFile: true,
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Tutuklama kararına iki hafta içinde itiraz edilebilir. Dilekçenin verileceği yer, inceleyen merci, başvurabilecek kişiler ve ret sonrası yollar.",
+      body: []
     }
   ],
   faqs: [
