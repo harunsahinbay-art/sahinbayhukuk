@@ -901,6 +901,20 @@ window.SITE_DATA = {
       featured: false,
       excerpt: "Tutuklama kararına iki hafta içinde itiraz edilebilir. Dilekçenin verileceği yer, inceleyen merci, başvurabilecek kişiler ve ret sonrası yollar.",
       body: []
+    },
+    {
+      slug: "faturayi-odemezsem-icra-takibi",
+      title: "Faturayı ödemezsem icra takibi yapılır mı?",
+      seoTitle: "Ödenmeyen faturada icra takibi",
+      category: "İcra ve İflas Hukuku",
+      date: "27 Aralık 2026",
+      lastmod: "2026-12-27",
+      readTime: "7 dk okuma",
+      externalFile: true,
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Ödenmeyen elektrik, su, doğalgaz ve telefon faturası için icra takibi yapılabilir. Yedi günlük süre, itiraz, haciz, hakem heyeti ve taksit.",
+      body: []
     }
   ],
   faqs: [
