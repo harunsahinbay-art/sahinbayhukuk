@@ -915,6 +915,20 @@ window.SITE_DATA = {
       featured: false,
       excerpt: "Ödenmeyen elektrik, su, doğalgaz ve telefon faturası için icra takibi yapılabilir. Yedi günlük süre, itiraz, haciz, hakem heyeti ve taksit.",
       body: []
+    },
+    {
+      slug: "banka-borcumu-odemezsem-ne-olur",
+      title: "Banka borcumu ödemezsem ne olur, haciz ne zaman gelir?",
+      seoTitle: "Banka borcunda takip ve haciz",
+      category: "İcra ve İflas Hukuku",
+      date: "28 Aralık 2026",
+      lastmod: "2026-12-28",
+      readTime: "8 dk okuma",
+      externalFile: true,
+      author: "Av. Harun Şahinbay, LL.M.",
+      featured: false,
+      excerpt: "Banka borcu ödenmezse muacceliyet uyarısı, icra takibi ve haciz gündeme gelir. Yedi günlük itiraz, emekli maaşı blokesi ve yapılandırma süresi.",
+      body: []
     }
   ],
   faqs: [
