@@ -68,7 +68,7 @@
     ]
   }
   </script>
-<link rel="stylesheet" href="site.css?v=13" />
+<link rel="stylesheet" href="site.css?v=14" />
 </head>
 <body>
 <a class="gizli" href="#icerik">İçeriğe geç</a>
@@ -92,8 +92,14 @@
     <p>Beyoğlu’nda hukuk bürosu. İş, ceza, icra, gayrimenkul ve medya hukukunda danışmanlık ve dava takibi.</p>
     <div><a class="dugme" href="tel:+905494895834">0549 489 58 34</a><a class="ikinci" href="#randevu">Randevu talebi</a></div>
   </div>
-  <div class="ilet satir2"><p><b>Büro</b>Hüseyinağa Mah. İstiklal Cd.<br />No: 56/58, Beyoğlu</p><p><b>Çalışma saatleri</b>Pazartesi–Cuma <span style="white-space:nowrap">09.00–18.00</span><br />Cumartesi <span style="white-space:nowrap">09.30–15.30</span></p></div>
+  <div class="bul">
+    <label for="bul">Hangi konuda bilgi arıyorsunuz?</label>
+    <input id="bul" type="search" placeholder="Örnek: nafaka, kira, haciz" autocomplete="off" aria-controls="bul-sonuc" />
+    <div id="bul-sonuc" aria-live="polite" hidden></div>
+    <nav aria-label="Makale konuları"><a href="makaleler.html#konu-1">İş</a><a href="makaleler.html#konu-2">İcra ve Borçlar</a><a href="makaleler.html#konu-3">Kira ve Gayrimenkul</a><a href="makaleler.html#konu-4">Aile ve Miras</a><a href="makaleler.html#konu-5">Ceza</a></nav>
+  </div>
 </div>
+<div class="serit"><p>Hüseyinağa Mah. İstiklal Cd. No: 56/58, Beyoğlu</p><p>Pazartesi–Cuma 09.00–18.00, Cumartesi 09.30–15.30</p></div>
 <section class="alanlar">
   <img src="assets/panjur.webp" alt="Ahşap panjurlu eski bir bina" loading="lazy" />
   <div>
@@ -180,6 +186,7 @@
 </footer>
 <script src="data.js?v=8"></script>
 <script src="anasayfa.js?v=4"></script>
+<script src="bul.js?v=1"></script>
 <script src="form.js?v=12"></script>
 </body>
 </html>
